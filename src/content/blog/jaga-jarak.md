@@ -8,7 +8,10 @@ draft: true
 tags:
   - JOURNAL
 description: Refleksi tentang jarak fisik dan emosional. Bagian terpotong dipertahankan.
+ogImage: /assets/header-jaga-jarak.png
 ---
+
+![Ilustrasi seseorang menjaga jarak di jembatan kota setelah hujan](/assets/header-jaga-jarak.png)
 
 **1 JUNI 2020 · by MANGGALA**
 Kategori: JOURNAL
