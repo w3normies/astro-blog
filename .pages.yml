@@ -7,11 +7,10 @@ content:
     type: collection
     path: src/content/blog
     view:
-      fields: [ title, draft, date ]
+      fields: [ title, draft, pubDatetime ]
     fields:
       - { name: author, label: Author, type: string }
-      - { name: pubDatetime, label: Date, type: date }
-      - { name: modDatetime, label: Date, type: date }
+      - { name: pubDatetime, label: Publication Date, type: date }
       - { name: title, label: Title, type: string, required: true }
       - { name: ogImage, label: OG Image, type: string }
       - { name: slug, label: Slug, type: string }
