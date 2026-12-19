@@ -11,10 +11,7 @@ tags:
   - BUDAYA
   - JEPANG
 description: Arsip transkrip; bagian terpotong dipertahankan.
-ogImage: /assets/header-siklus-ikigai.png
 ---
-
-![Ilustrasi siklus air, hujan, dan perubahan musim](/assets/header-siklus-ikigai.png)
 
 [Video: Discover Your Purpose in Life (Ikigai in 4 Steps)](https://www.youtube.com/watch?v=PXAk-LaNmW8)
 
