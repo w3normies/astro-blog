@@ -3,6 +3,7 @@ author: MANGGALA
 pubDatetime: 2018-06-08
 modDatetime: 2026-12-19
 title: Mengapa harus Manggala ?
+ogImage: https://blog.hartakarun.my.id/assets/og-mengapa-harus-manggala.jpg
 slug: mengapa-harus-manggala
 featured: false
 draft: false
@@ -12,7 +13,7 @@ description: >-
   Post pertama: perkenalan nama Manggala, dari kutipan "Apalah arti sebuah nama
   ?" sampai arti "manggala" di KBBI.
 ---
-![Header arsip “Mengapa harus Manggala ?”, dengan foto dan judul asli](/assets/archive-header-mengapa-harus-manggala.jpg)
+![Header arsip “Mengapa harus Manggala ?”, dengan foto dan judul asli](/assets/archive-header-mengapa-harus-manggala-full.jpg)
 
 ### Apalah Arti Sebuah Nama ?
 
