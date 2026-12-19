@@ -12,6 +12,8 @@ description: >-
   nama ?" sampai arti "manggala" di KBBI.
 ---
 
+![Header arsip “Mengapa harus Manggala ?”, dengan foto dan judul asli](/assets/archive-header-mengapa-harus-manggala.jpg)
+
 ### Apalah Arti Sebuah Nama ?
 
 Kutipan di atas cukup familiar bukan ? Atau jangan-jangan cuma saya yang sering dengar ? Tapi saya tidak suka kutipan di atas meskipun saya tipe orang yang selalu lupa nama orang. Oh ya nama kamu siapa ?[TERPOTONG]
