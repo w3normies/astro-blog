@@ -132,4 +132,9 @@
   .focus-outline {
     @apply outline-2 outline-offset-1 outline-skin-fill focus-visible:no-underline focus-visible:outline-dashed;
   }
+  /* Marker for passages cut off in the archived capture. */
+  .cut-mark {
+    @apply mx-1 inline-block select-none rounded-sm border border-dashed px-1 align-baseline font-mono text-[0.68em] uppercase tracking-wider opacity-60;
+    border-color: rgba(var(--color-accent), 0.4);
+  }
 }
