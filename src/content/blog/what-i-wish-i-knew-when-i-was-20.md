@@ -40,5 +40,5 @@ As we have seen, we can manufacture our own luck by working incredibly hard and 
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-> [Placeholder media: aset asli belum ditemukan.]
+![Banner asli What I Wish I Knew dari arsip](/assets/archive-capture-what-i-wish-i-knew-when-i-was-20.jpg)
 ---

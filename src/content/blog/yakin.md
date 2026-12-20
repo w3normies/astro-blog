@@ -109,4 +109,4 @@ Kalau Yakin, Selamat, kamu sudah setengah perjalanan, waktunya tetap persisten d
 
 Mangga
 
-<media-placeholder label="Media placeholder" note="Banner ungu arsip: JURNAL — YAKIN ? — Masih mau mengulang kesalahan yang sama lagi ?" />
+![Banner asli YAKIN ? dari arsip](/assets/archive-capture-yakin.jpg)

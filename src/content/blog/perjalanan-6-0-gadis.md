@@ -40,5 +40,5 @@ Setelah kemarin beruntung, mungkin memang hari ini waktunya aku mendapatkan kesi
 
 *bersambung*
 
-> [Placeholder media: aset asli belum ditemukan.]
+![Banner asli PERJALANAN 6.0 : Gadis dari arsip](/assets/archive-capture-perjalanan-6-0-gadis.jpg)
 ---

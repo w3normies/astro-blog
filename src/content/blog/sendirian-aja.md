@@ -29,19 +29,19 @@ Manusia dasarnya penuh kasih sayang, kita aja lahir dari sebuah bentuk kerja sam
 
 Sendiri gapapa, asal jangan merasa sendirian, terus sedih, terus lupa bersyukur, terus lupa menghargai hidup, terus lupa sama orang tua, terus memilih untuk bertemu tuhan lebih cepat dari seharusnya.
 
-> [Placeholder media: aset asli belum ditemukan.]
+![Kolase langit dari arsip Sendirian Aja](/assets/archive-capture-sendirian-aja-surga.jpg)
 Oleh karena itu sadar bahwa kamu tidak sendirian bakalan banget membantu, sadar bahwa kamu itu manusia si makhluk sosial, kamu itu penting, kamu punya banyak orang yang bisa dimintai tolong, itulah gu[...]
 
 Gue gak tau bagaimana budaya negara lain menanggapi “sendiri” ini, tapi di Indonesia emang kampret aja, kesannya kalo kemana mana sendiri = hidup mengenaskan, kasihan, jelek. *Mungkin beberapa mem[...] bukan berarti kita berhak menghakimi orang lain juga.* Terus karena kita sendiri juga bukan berarti kita perlu mendengarkan omongan orang lain yang gak kita kenal.
 
 Hidup emang kaya gini, menjadi manusia dewasa rasanya memang perihal memilih, perihal prioritas, perihal berkata tidak terutama pada pendapat orang lain yang bahkan tidak kenal beserta segala macam jer[...]
 
-> [Placeholder media: aset asli belum ditemukan.]
+![Kutipan Dian Sastro dari arsip Sendirian Aja](/assets/archive-capture-sendirian-aja-dian-sastro.jpg)
 Ini kalo kata Dian Sastro yang super cantik.
 
 “Bahagia itu caranya beragam, apapun kata orang lain.” *Hidup Aku, Kata Aku*
 
-> [Placeholder media: aset asli belum ditemukan.]
+![Cuplikan meme dari arsip Sendirian Aja](/assets/archive-capture-sendirian-aja-meme.jpg)
 **“Sendirian aja ?**
 
 Kalau ada yang nanya kaya gini, kamu udah punya banyak pilihan untuk bersikap biar gak baperan dan malah kesel sendiri, tapi kamu juga lebih baik menghindari pertanyaan ini kalau ketemu temen kamu di[...]

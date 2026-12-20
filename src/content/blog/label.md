@@ -31,5 +31,5 @@ Jadi secukupnya, sewajarnya dalam menyikapi apapun itu termasuk dalam melabeli.
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-> [Placeholder media: aset asli belum ditemukan.]
+![Banner asli LABEL dari arsip](/assets/archive-capture-label.jpg)
 ---

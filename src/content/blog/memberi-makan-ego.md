@@ -21,5 +21,5 @@ Ingat ketika pas, berarti butuh keseimbangan antara semua elemen. Ada istilah *q
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-> [Placeholder media: aset asli belum ditemukan.]
+![Meme Drake dari arsip Memberi Makan Ego](/assets/archive-capture-memberi-makan-ego.jpg)
 ---
