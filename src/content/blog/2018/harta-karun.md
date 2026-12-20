@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Itu penggalan lirik di lagu Keluarga Cemara yang jadi ost series Keluarga Cemara yang sangat legendaris. Menurut gue penggalan lirik lagu itu ada benarnya…"
 ---
 
 ### HARTA KARUN !

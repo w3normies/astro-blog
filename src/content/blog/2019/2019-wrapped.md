@@ -6,7 +6,7 @@ slug: 2019-wrapped
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "It has been a great year for me personally."
 ---
 
 > Jurnal

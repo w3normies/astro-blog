@@ -8,7 +8,7 @@ draft: true
 tags:
   - CERITA
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Sudah 2 hari sejak terakhir bertemu dengannya, diantara padat dan sesaknya gerbong nomor dua di jam pulang kerja, mata kami bertemu melalui celah punggung…"
 ---
 
 Sudah 2 hari sejak terakhir bertemu dengannya, diantara padat dan sesaknya gerbong nomor dua di jam pulang kerja, mata kami bertemu melalui celah punggung yang berdesakan. Dan hanya dia, hanya[...] membaca pikiranku. Rasa kantukku hilang seketika. Kaget, aku langsung memalingkan wajah dan tidak melihatnya sembari mencerna apa maksud semua ini.

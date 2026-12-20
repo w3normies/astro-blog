@@ -6,7 +6,7 @@ slug: kosong
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Wajarkah bila merasa hampa di tengah keramaian ? Wajarkah bila merasa sendiri di tengah keramaian ? Wajarkah bila merasa sedih di tengah keramaian ?…"
 ---
 
 Wajarkah bila merasa hampa di tengah keramaian ?

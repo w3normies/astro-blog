@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Masih ingat dengan pos tentang kalkulus ? Kalau belum coba baca lagi deh soalnya ini lanjutannya. Kalau udah baru kamu boleh lanjut baca [...]"
 ---
 
 Masih ingat dengan pos tentang [kalkulus](https://mangga.travel.blog/2019/04/24/belajar-hidup-dari-kalkulus/) ? Kalau belum coba baca lagi deh soalnya ini lanjutannya. Kalau udah baru kamu boleh lanjut baca [...]

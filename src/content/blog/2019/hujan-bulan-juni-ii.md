@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kata-kata ini tiba-tiba muncul beberapa detik setelah momen itu terjadi. Setelahnya entah mengapa saya menjadi lebih bahagia, belajar uas menjadi tidak…"
 ---
 
 > “Konspirasi Alam Semesta ?”

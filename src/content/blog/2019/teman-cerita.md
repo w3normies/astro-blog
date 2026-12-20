@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Aku suka cerita, pada isi ceritanya, pada si pencerita, pada ikatan emosi yang hadir, pada momen cerita itu, pada senyum yang hadir, pada tangis dan tawa…"
 ---
 
 > Jurnal

@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Tak ada yang abadi, semua berubah, semua bergerak, semua berpindah. Katanya tidak ada yang hilang, semua hanya berpindah, tidak berada di tempat…"
 ---
 
 ### YANG BERPINDAH

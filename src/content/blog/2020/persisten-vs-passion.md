@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Satu hal yang perlu dimiliki seorang milenial adalah persisten."
 ---
 
 Satu hal yang perlu dimiliki seorang milenial adalah persisten.

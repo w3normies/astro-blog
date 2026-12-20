@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Pagi ini tiba-tiba ada yang datang menghampiri dan bertanya"
 ---
 
 > Jurnal

@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Itulah salah satu dialog favorit yang selalu diucapkan Nyokap setiap gue berbuat kesalahan dan itu menyangkut dengan status ke-dewasa-an gue. Yang gue…"
 ---
 
 > “Kalau begini, kamu kapan dewasanya ? Makanya punya pacar sono !”

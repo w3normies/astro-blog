@@ -6,7 +6,7 @@ slug: menjadi-20
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Setelah satu bulan berumur 20 tahun, Gue semakin sadar bahwa “Waktu cepet banget berlalu” Perasaan baru berganti hari Minggu dan sekarang sudah tiba di…"
 ---
 
 > Jurnal

@@ -10,7 +10,7 @@ tags:
   - DIAN-SASTRO
   - LOVE
   - SENDIRI
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Siapa bilang sendirian, kamu gak lihat nih di samping aku sekarang ada siapa ? Ada bayanganku sendiri"
 ---
 
 Siapa bilang sendirian, kamu gak lihat nih di samping aku sekarang ada siapa ? *Ada bayanganku sendiri*

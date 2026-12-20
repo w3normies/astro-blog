@@ -6,7 +6,7 @@ slug: salah-sendiri-lingkaran
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Zona Nyaman – Zona Terlalu Nyaman – Zona Ilusi Nyaman."
 ---
 
 > Jurnal

@@ -6,7 +6,7 @@ slug: perjalanan-2-0-simple
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kami baru saja selesai mengerjakan quiz mata kuliah pengantar matematika siang ini tepat sebelum istirahat di hari jumat. Baik dia atau saya sama-sama…"
 ---
 
 > Cerita

@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Itu salah satu bait dari puisi berjudul “Hujan Bulan Juni” karya Maestro Sapardi Djoko Damono yang menurut opini saya soal cinta diam-diam, tapi ini hanya…"
 ---
 
 ### Mengapa Hujan ?

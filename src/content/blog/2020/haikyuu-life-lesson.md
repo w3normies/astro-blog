@@ -6,7 +6,7 @@ slug: haikyuu-life-lesson
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Draf arsip; isi artikel belum ditemukan pada sumber."
 ---
 
 ![Panel Haikyuu dari arsip, dicapture dari halaman JPG sumber](/assets/archive-capture-haikyuu-life-lesson.jpg)

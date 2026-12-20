@@ -6,7 +6,7 @@ slug: akhirnya
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Akhirnya kembali merasakan tidak tidur malam ini, terasa menyenangkan membuat PPT, eitsss bukan sembarang PPT, katanya sih PPTnya bakal dibawain sama…"
 ---
 
 > Jurnal

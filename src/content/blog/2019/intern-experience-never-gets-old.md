@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "“Experience Never Gets Old,” menjadi tagline dalam poster film The Intern yang tayang perdana 25 September 2015. Kalau kamu sedang mencari film yang…"
 ---
 
 > Jurnal

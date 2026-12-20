@@ -6,7 +6,7 @@ slug: 0-garis-mula
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Ini bukan cerita soal seorang yang menginspirasi, bukan cerita kegagalan ataupun cerita kesuksesan. Yang pasti bukan cerita cinta-cintaan. Ini cerita…"
 ---
 
 > Cerita

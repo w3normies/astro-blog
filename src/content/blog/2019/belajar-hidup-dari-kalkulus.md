@@ -6,7 +6,7 @@ slug: belajar-hidup-dari-kalkulus
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kalkulus (n) adalah mata kuliah dengan kesulitan tingkat tinggi bagi kamu yang sudah muak dengan matematika. Khususnya mahasiswa IPergol tingkat satu."
 ---
 
 > Jurnal

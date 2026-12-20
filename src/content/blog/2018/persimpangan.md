@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Gue selalu lebih suka menganalogikan perpisahan sebagai sebuah persimpangan. Persimpangan adalah bagian dari jalan. Kadang kita bisa bertemu lagi dengan…"
 ---
 
 ### PERSIMPANGAN

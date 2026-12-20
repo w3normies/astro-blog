@@ -6,7 +6,7 @@ slug: donor-darah-tapibolehdicoba
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Setelah 20 tahun hidup, akhirnya gue berani untuk melakukan kegiatan yang hanya bisa dilakukan orang dewasa yaitu donor darah. Kegiatan yang seharusnya…"
 ---
 
 > Jurnal

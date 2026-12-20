@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Manusia lahir sebagai makhluk yang menjunjung tinggi perasaan. Sebagian Manusia. Kita suka menggunakan perasaan dalam merespon fenomena sehari-hari. Coba…"
 ---
 
 > Jurnal

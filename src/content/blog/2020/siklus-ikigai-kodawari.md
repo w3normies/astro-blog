@@ -10,7 +10,7 @@ tags:
   - ANIME
   - BUDAYA
   - JEPANG
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Pasti, ini pasti, dulu waktu sekolah pernah diajarin tentang siklus air, suatu kesatuan sistem ajaib yang bikin bumi kita gak bakal kekurangan air. Tapi…"
 ---
 
 [Video: Discover Your Purpose in Life (Ikigai in 4 Steps)](https://www.youtube.com/watch?v=PXAk-LaNmW8)

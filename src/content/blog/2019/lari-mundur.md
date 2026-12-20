@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Sudah empat tahun berlalu, dan gue masih belum bisa keluar dari zona ini. Hari ini dan empat tahun lalu gue melakukan hal yang sama."
 ---
 
 > Jurnal

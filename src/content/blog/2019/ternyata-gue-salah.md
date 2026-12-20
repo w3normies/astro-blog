@@ -6,7 +6,7 @@ slug: ternyata-gue-salah
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Yang membedakan sekolah dengan kehidupan, kalau di sekolah kita belajar lalu diuji, dalam hidup kita diuji lalu belajar. Ternyata gue salah pikir selama…"
 ---
 
 > Jurnal

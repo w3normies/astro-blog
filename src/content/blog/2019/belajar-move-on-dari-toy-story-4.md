@@ -6,7 +6,7 @@ slug: belajar-move-on-dari-toy-story-4
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Dalam tulisan ini gue bakal lanjutin apa yang terbengkalai dua bulan lalu, perihal perpisahan, yang terngiang kembali setelah menonton film ini…"
 ---
 
 Dalam tulisan ini gue bakal lanjutin apa yang terbengkalai dua bulan lalu, perihal perpisahan, yang terngiang kembali setelah menonton film ini. Tulisannya seperti ini :

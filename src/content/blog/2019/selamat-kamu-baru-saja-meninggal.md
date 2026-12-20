@@ -6,7 +6,7 @@ slug: selamat-kamu-baru-saja-meninggal
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Gimana kalau tiba-tiba kamu mendengar kalimat itu ? Gimana perasaanmu ?"
 ---
 
 > Jurnal

@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kamu pasti tanpa sadar pernah atau bahkan sering melakukan hal ini, \"melabeli\" apapun itu."
 ---
 
 *Tunggu.*

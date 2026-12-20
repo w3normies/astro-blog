@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "“Mas, ini kemungkinan IC Powernya yang rusak. Kalau service kena 400 ribu. Gimana mas ?”"
 ---
 
 > Jurnal

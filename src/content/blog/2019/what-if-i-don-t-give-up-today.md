@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kalimat ini mengusik gue sehari-harian. Bukan karena gue gak tau artinya."
 ---
 
 ### What If I Don’t Give Up Today ?

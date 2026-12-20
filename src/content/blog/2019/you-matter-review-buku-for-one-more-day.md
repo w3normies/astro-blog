@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Belum lama ini gue membaca buku berjudul “For One More Day” karyanya Mitch Albom. Ini adalah buku ketiga karya Mitch Albom yang menjadi suka sama gaya dan…"
 ---
 
 > Jurnal

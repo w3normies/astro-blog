@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Pasti banyak dari kalian yang sudah pernah dengar kata-kata diatas, atau bahkan sudah bosan mendengarnya, atau bahkan ada juga yang menjadikan hal ini…"
 ---
 
 > “Diam adalah Emas”

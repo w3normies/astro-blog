@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Orang bilang waktu = uang. Tapi ada yang bilang juga kita harus berkelana, karena uang bisa didapatkan kembali tetapi waktu tidak. Ada juga bilang kalau…"
 ---
 
 Orang bilang **waktu = uang.**  

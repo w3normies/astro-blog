@@ -9,7 +9,7 @@ tags:
   - JOURNAL
   - BUKU
   - REKOMENDASI
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Apakah dengan judul seperti itu membuat gue terlihat tua ? Sepertinya tidak ya, tidak ada yang peduli."
 ---
 
 Apakah dengan judul seperti itu membuat gue terlihat tua ? *Sepertinya tidak ya, tidak ada yang peduli.*

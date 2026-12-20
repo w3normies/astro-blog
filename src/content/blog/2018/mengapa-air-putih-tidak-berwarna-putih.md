@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kamu pasti tau dan sering mendengar fakta diatas, terutama saat mendekati bulan puasa. Tagline ini adalah favoritnya Ponari Sweet."
 ---
 
 > “Faktanya sekitar 70% tubuh kita terdiri dari cairan.”

@@ -8,7 +8,7 @@ draft: true
 tags:
   - HERO
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kalau 2020 adalah George Foreman. Kita adalah Muhammad Ali. 31 Desember adalah ronde 8."
 ---
 
 [EMBED Instagram: "View this post on Instagram" — post oleh pandji.pragiwaksono]

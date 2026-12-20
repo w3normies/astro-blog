@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Sarapan menjadi salah satu kebiasaan baik yang sedang gue bangun saat ini. Meskipun menu makanannya tidak bisa dibilang baik untuk kesehatan. Tapi sarapan…"
 ---
 
 > Jurnal

@@ -6,7 +6,7 @@ slug: bagaimana-mendengar-adalah-air
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "DIAM = EMAS, tapi MENDENGARKAN = AIR Masih ingat dengan kata-kata ini ?"
 ---
 
 > Jurnal

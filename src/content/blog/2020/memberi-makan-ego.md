@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Di tengah pandemi kaya gini, gue sadar berdiam diri dan tidak pulang merupakan salah satu bentuk ego buat gue pribadi. Gue memberi makannya setiap hari…"
 ---
 
 Di tengah pandemi kaya gini, gue sadar berdiam diri dan tidak pulang merupakan salah satu bentuk ego buat gue pribadi. Gue memberi makannya setiap hari dengan melakukan sesuatu hal kecil, berulang[...] besar ego, hidup rasanya jadi semakin banyak dirinya. Tidak bahagia.

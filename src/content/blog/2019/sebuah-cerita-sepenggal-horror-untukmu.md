@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Itu adalah dua kata pertama yang akan saya tulis cukup besar untuk mengawali sebuah surat untuk kamu, teman-teman saya yang tidak gentar dan memiliki…"
 ---
 
 ### “SAYA IRI”

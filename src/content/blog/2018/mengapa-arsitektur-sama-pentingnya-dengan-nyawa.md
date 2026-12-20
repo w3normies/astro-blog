@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Saya yakin diantara para pembaca tulisan ini yang jumlahnya tidak sampai seratus, pasti ada satu diantara kalian yang pernah ingin menjadi arsitek."
 ---
 
 Saya yakin diantara para pembaca tulisan ini yang jumlahnya tidak sampai seratus, pasti ada satu diantara kalian yang pernah ingin menjadi arsitek.

@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Banyak orang yang setuju dengan kalimat diatas, saya yakin kamu adalah salah satunya. Betul kan ? Tapi, Saya tidak setuju dengan kalimat diatas."
 ---
 
 > “Rambut adalah Mahkota”

@@ -8,7 +8,7 @@ draft: true
 tags:
   - HERO
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kemarin ada yang pergi, namun tak kembali lagi. Katanya tak akan lama, tapi dia membawa semua kebaikan bersamanya. Tidak semuanya deh, ia berikan padaku…"
 ---
 
 Kemarin ada yang pergi, namun tak kembali lagi. Katanya tak akan lama, tapi dia membawa semua kebaikan bersamanya. Tidak semuanya deh, ia berikan padaku satu kotak berlapis emas. Katanya itu kotak fa[vorit] [...] kotak favoritnya. "Orang hebat ini", ucapku dalam hati.

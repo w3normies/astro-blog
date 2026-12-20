@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Balada ya bukan Balado. Tenang ini bukan typo, bukan juga salah kaya post ini ."
 ---
 
 > Jurnal

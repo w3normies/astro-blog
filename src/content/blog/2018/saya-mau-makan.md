@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Setelah menyelesaikan 14 minggu semester ganjil, gue mengakhirinya dengan menikmati satu film anime yang sudah gue tonton live actionnya lebih dulu."
 ---
 
 ### SAYA MAU MAKAN…

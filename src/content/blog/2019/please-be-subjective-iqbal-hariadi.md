@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Belakangan ini, saya lagi “keranjingan” dengan podcastnya Bang Iqbal Hariadi. Pertama kali saya dengar judulnya aja, ada gejolak di pikiran."
 ---
 
 *[Please Be Subjective](https://open.spotify.com/show/2GP1siZn03i4sPCPLyxGst?si=v2ZYTIOETjPCpP_uZBDtg).*

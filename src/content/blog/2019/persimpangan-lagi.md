@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Tahun 2018 jelas memberi banyak pelajaran buat gue pribadi, tahun itu memberi banyak peluang, banyak kesempatan, banyak ilmu baru, beberapa pertemanan…"
 ---
 
 > Jurnal

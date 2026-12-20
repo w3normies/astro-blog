@@ -6,7 +6,7 @@ slug: melupakan-dilupakan
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Malam ini pada sebuah acara budaya tahunan orang cina benteng, ada suara dari belakang yang berbunyi"
 ---
 
 > Jurnal

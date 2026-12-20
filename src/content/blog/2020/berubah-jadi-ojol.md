@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - TAK-BERKATEGORI
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Dunia berubah cepat, sangat cepat. Dulu gak pernah berpikir dan menyangka kalau akan ada satu strata sosial baru dalam masyarakat. Tulisan ini dibuat…"
 ---
 
 Dunia berubah cepat, sangat cepat. Dulu gak pernah berpikir dan menyangka kalau akan ada satu strata sosial baru dalam masyarakat. Tulisan ini dibuat murni opini tanpa maksud apapun.

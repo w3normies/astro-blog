@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "“Berjalan dengan kecepatanmu sendiri !” sudah seharusnya menjadi salah satu petuah yang harusnya lebih sering diterapkan saat ini. Karena"
 ---
 
 ### Berjalanlah dengan Kecepatanmu Sendiri

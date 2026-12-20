@@ -6,7 +6,7 @@ slug: terakhir
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kata “Terakhir” ini semakin bertambah usia, semakin jadi terasa maknanya. Seperti kata “Uang”, semakin bertambah usia, semakin terasa bermaknanya. Apalagi…"
 ---
 
 > Jurnal

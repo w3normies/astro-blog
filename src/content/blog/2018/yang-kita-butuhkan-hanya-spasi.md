@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Kamu percaya gak yang kita butuhkan itu saat ini sebenarnya adalah spasi di antara kata sehingga kita bisa memahami ny dengan lebih mudah, begitu juga…"
 ---
 
 ### YANG KITA BUTUHKAN HANYA [SPASI]

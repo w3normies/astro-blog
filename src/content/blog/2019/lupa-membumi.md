@@ -6,7 +6,7 @@ slug: lupa-membumi
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Setelah lebih dari 40 hari di desa, merasa bekerja lebih keras, merasa dibutuhkan, menjadi sombong, menjadi angkuh, merasa paling dibutuhkan. Namun."
 ---
 
 > Jurnal

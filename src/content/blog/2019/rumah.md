@@ -6,7 +6,7 @@ slug: rumah
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Tulisan ini sudah tersimpan sejak 12 Agustus 2018 dalam draft gue. Saat itu gue selalu merasa momentumnya belum ada dan kontennya belum pas. Akhirnya pos…"
 ---
 
 > Jurnal

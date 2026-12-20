@@ -6,7 +6,7 @@ slug: dilema-e-book-dan-buku
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Jengjengjengjeng. Waktunya Menyelesaikan Draf-draf pos terbengkalai. (fight) Judulnya sudah ada sejak 26 Agustus 2018. Sudah satu tahun lebih, hehehe."
 ---
 
 > Jurnal

@@ -6,7 +6,7 @@ slug: 5-hal-ini-yang-perlu-kamu-lakukan-ketika-temanmu-membahas-soal-percintaan
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Percintaan adalah menjadi topik yang selalu hangat dibicarakan, dari jaman Adam dan Hawa sampai saat ini, isu percintaan selalu punya ruangnya tersendiri…"
 ---
 
 > Jurnal

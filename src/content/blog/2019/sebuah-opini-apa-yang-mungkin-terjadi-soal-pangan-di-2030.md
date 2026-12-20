@@ -7,7 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Apa yang ada dipikiran kamu ketika mendengar pangan ? Pasti Makanan."
 ---
 
 Apa yang ada dipikiran kamu ketika mendengar pangan ? Pasti **Makanan.**

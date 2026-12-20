@@ -6,7 +6,7 @@ slug: perjalanan-1-0-arti-sebuah-nama
 featured: false
 draft: true
 tags: []
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: "Orang pertama yang menarik perhatiannya di kereta sore itu adalah seorang pemadam kebakaran. Bapak ini berjalan dengan bantuan tongkat, namanya pak…"
 ---
 
 > Cerita
