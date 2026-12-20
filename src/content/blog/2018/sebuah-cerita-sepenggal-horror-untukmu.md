@@ -1,13 +1,13 @@
 ---
 author: MANGGALA
-pubDatetime: 2019-01-01
+pubDatetime: 2018-07-17
 title: "SEBUAH CERITA : SEPENGGAL HORROR UNTUKMU"
 slug: sebuah-cerita-sepenggal-horror-untukmu
 featured: false
 draft: true
 tags:
   - JOURNAL
-  - "2019"
+  - "2018"
 description: "Itu adalah dua kata pertama yang akan saya tulis cukup besar untuk mengawali sebuah surat untuk kamu, teman-teman saya yang tidak gentar dan memiliki…"
 ---
 

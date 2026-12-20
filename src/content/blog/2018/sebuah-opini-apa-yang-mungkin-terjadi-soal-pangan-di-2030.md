@@ -1,13 +1,13 @@
 ---
 author: MANGGALA
-pubDatetime: 2019-01-01
+pubDatetime: 2018-07-16
 title: "SEBUAH OPINI, “APA YANG MUNGKIN TERJADI SOAL PANGAN DI 2030 ?”"
 slug: sebuah-opini-apa-yang-mungkin-terjadi-soal-pangan-di-2030
 featured: false
 draft: true
 tags:
   - JOURNAL
-  - "2019"
+  - "2018"
 description: "Apa yang ada dipikiran kamu ketika mendengar pangan ? Pasti Makanan."
 ---
 

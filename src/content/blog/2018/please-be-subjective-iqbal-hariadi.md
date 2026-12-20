@@ -1,13 +1,13 @@
 ---
 author: MANGGALA
-pubDatetime: 2019-01-01
+pubDatetime: 2018-07-06
 title: "Please Be Subjective : Iqbal Hariadi"
 slug: please-be-subjective-iqbal-hariadi
 featured: false
 draft: true
 tags:
   - JOURNAL
-  - "2019"
+  - "2018"
 description: "Belakangan ini, saya lagi “keranjingan” dengan podcastnya Bang Iqbal Hariadi. Pertama kali saya dengar judulnya aja, ada gejolak di pikiran."
 ---
 
