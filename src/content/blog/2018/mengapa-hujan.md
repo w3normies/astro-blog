@@ -4,11 +4,12 @@ pubDatetime: 2018-06-26
 title: "Mengapa Hujan ?"
 slug: mengapa-hujan
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
 description: "Itu salah satu bait dari puisi berjudul “Hujan Bulan Juni” karya Maestro Sapardi Djoko Damono yang menurut opini saya soal cinta diam-diam, tapi ini hanya…"
 ---
+![Header arsip “Mengapa Hujan ?”, dengan foto dan judul asli](/assets/archive-header-mengapa-hujan.jpg)
 
 ### Mengapa Hujan ?
 
@@ -45,7 +46,3 @@ Beberapa orang bisa merasa lebih bahagia saat mencium bau hujan. Mengapa demikia
 Sadar tidak sadar, hujan telah terjadi mungkin sejak bumi terbentuk, yang membuat bumi tetap memiliki ketersediaan air yang cukup sampai sekarang. Siklus Air ini yang membuat air menjadi salah satu sumber[TERPOTONG] secara sembarangan. Tetap harus dijaga karena tidak semua air bisa langsung layak untuk konsumsi dan pakai.
 
 ### Favorit saya: Bau Tanah Setelah Hujan
-
-& Berburu Pelangi
-
----
