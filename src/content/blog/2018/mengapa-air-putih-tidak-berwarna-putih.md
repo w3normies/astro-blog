@@ -4,11 +4,12 @@ pubDatetime: 2018-07-29
 title: "Mengapa Air Putih tidak Berwarna Putih ?"
 slug: mengapa-air-putih-tidak-berwarna-putih
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
 description: "Kamu pasti tau dan sering mendengar fakta diatas, terutama saat mendekati bulan puasa. Tagline ini adalah favoritnya Ponari Sweet."
 ---
+![Header arsip “Mengapa Air Putih tidak Berwarna Putih ?”, dengan foto dan judul asli](/assets/archive-header-mengapa-air-putih.jpg)
 
 > “Faktanya sekitar 70% tubuh kita terdiri dari cairan.”
 >
@@ -41,5 +42,3 @@ Air isi ulang juga meramaikan pasar per-air putih-an di Indonesia, yang selalu a
 Jadi sekarang kamu sudah tau kan mengapa air putih tidak berwarna putih, mengapa air minum disebut sebagai air putih, dan kondisi persaingan dalam industri per-air putih-an yang semakin memanas di dala[TERPOTONG]
 
 **Bagaimana menurutmu ? Menarik bukan air putih ini ?**
-
----
