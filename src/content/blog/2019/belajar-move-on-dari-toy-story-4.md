@@ -9,16 +9,6 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `10 OKTOBER 2019`
-
-**Byline:** by MANGGALA
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- FILM REVIEW
-- TINGGALKAN KOMENTAR
-
 Dalam tulisan ini gue bakal lanjutin apa yang terbengkalai dua bulan lalu, perihal perpisahan, yang terngiang kembali setelah menonton film ini. Tulisannya seperti ini :
 
 “Perpisahan akan selalu menyakitkan.
@@ -28,8 +18,6 @@ Sampai sekarang kadang masih flashback soal kegiatan KKN dan perpisahan yang tak
 menyikapi perpisahan dengan sangat baik.
 
 Tidak banyak yang bisa diceritakan, karena kamu perlu merasakannya sendiri dengan menonton filmnya. Pixar tidak pernah gagal dalam mendeliver sebuah cerita yang menarik, meski memasuki sekuel ke 4, T[TERPOTONG]
-
-**Gambar/poster film:** Poster *Toy Story 4*.
 
 > “To the infinity… and beyond!”
 

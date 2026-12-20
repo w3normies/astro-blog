@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `28 OKTOBER 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; REMINDER, RESAH  
-**Komentar:** TINGGALKAN KOMENTAR
-
 ### YANG BERPINDAH
 
 > “Energi dapat berubah dari satu bentuk ke bentuk yang lain tetapi tidak bisa diciptakan atau dimusnahkan.”

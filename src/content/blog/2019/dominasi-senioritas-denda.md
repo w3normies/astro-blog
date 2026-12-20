@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `26 SEPTEMBER 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; CURHAT, RANDOM  
-**Komentar:** TINGGALKAN KOMENTAR
-
 ### DOMINASI, SENIORITAS & DENDA
 
 > “Ayo ayo jangan sampe telat dateng, nanti ada denda !”

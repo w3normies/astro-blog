@@ -10,13 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `6 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** HERO; INSPIRASI  
-**Komentar:** TINGGALKAN KOMENTAR
-
-**[GAMBAR/EMBED: gambar header `Please Be Subjective : Iqbal Hariadi`, tulisan `Kitabisa.com`.]**
-
 *[Please Be Subjective](https://open.spotify.com/show/2GP1siZn03i4sPCPLyxGst?si=v2ZYTIOETjPCpP_uZBDtg).*
 
 Belakangan ini, saya lagi “keranjingan” dengan podcastnya Bang Iqbal Hariadi. Pertama kali saya dengar judulnya aja, ada gejolak di pikiran.
@@ -28,8 +21,6 @@ Merasa terpanggil rasa penasaran, gue dengar dari episode 0 dan lanjut sampai se
 > “Bener juga ya, gue selama ini kemana aja coba ? Gak pernah kepikiran.”
 
 Kita coba tarik mundur dulu, mengapa gue bisa tau Bang “Iqbal Hariadi” ini. Semua ini dimulai ketika gue surfing di Facebook dan menemukan bahwa ada satu platform dimana orang baik – orang baik terhubu[TERPOTONG] (`kitabisa.com`).
-
-**[VIDEO/EMBED: `Social Experiment: Bayarin Bensin Orang Lain di SPBU`]**
 
 Setelah nonton ini, gue merasa tergetar sungguh, cuma masih belum berani praktik langsung, Semua video social experiment sudah saya tonton semuanya. Dan mikir[TERPOTONG]
 
@@ -44,9 +35,5 @@ Gue melihat sosok ideal, sosok yang gue idam-idamkan di Bang Iqbal Hariadi, prib
 Gue sangat menyarankan lo denger podcastnya, follow social medianya, baca bukunya karena edisinya terbatas. Iqbal Hariadi adalah salah satu Hero yang membuat perspektif gue Bertumbuh. Bang Iqbal Hari[TERPOTONG]
 
 > “Please Be Subjective!”
-
-**[ARTEFAK EXPORT: potongan URL Cloudflare/jQuery, Polyfill, dan Brizy preview script.]**
-
-**[GAMBAR HEADER BERIKUTNYA: `Jurnal Hujan Bulan Juni/ii — Untungnya ketemu kamu`.]**
 
 ---

@@ -10,20 +10,10 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `17 FEBRUARI 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Dua orang duduk menghadap matahari terbenam, dengan teks:
-
 > Jurnal
 > TEMAN CERITA
 > Rangkaian penemuan baru !
 > Manggalaph
-
-**Judul:** TEMAN CERITA
-
-**Kategori yang terlihat:** JOURNAL; CERITA, TEMAN
 
 Aku suka cerita, pada isi ceritanya, pada si pencerita, pada ikatan emosi yang hadir, pada momen cerita itu, pada senyum yang hadir, pada tangis dan tawa diselanya.
 

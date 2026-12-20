@@ -9,21 +9,11 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `24 APRIL 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Papan tulis penuh rumus kalkulus, dengan teks:
-
 > Jurnal
 > Kalkulus
 > Meskipun susahnya setengah mati,
 > didalamnya ada pelajaran hidup yang berarti.
 > Manggalaph
-
-**Judul:** BELAJAR HIDUP DARI KALKULUS
-
-**Kategori:** JOURNAL; BELAJAR, REMINDER
 
 Kalkulus (n) adalah mata kuliah dengan kesulitan tingkat tinggi bagi kamu yang sudah muak dengan matematika. Khususnya mahasiswa IPergol tingkat satu.
 

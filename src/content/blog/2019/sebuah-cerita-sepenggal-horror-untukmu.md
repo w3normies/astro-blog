@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `17 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; CERITA, CHALLENGE, OPINI, RANDOM  
-**Komentar:** TINGGALKAN KOMENTAR
-
 ### “SAYA IRI”
 
 Itu adalah dua kata pertama yang akan saya tulis cukup besar untuk mengawali sebuah surat untuk kamu, teman-teman saya yang tidak gentar dan memiliki keberanian lebih besar dibandingkan dengan saya.
@@ -50,7 +45,5 @@ Hal yang saya ingat dari sinetron ini adalah lagunya meskipun saya lupa judul la
 Itu adalah empat hal yang berkaitan dengan pengalaman ketakutan saya, yang saya rasa sekarang ini sudah tidak masuk akal lagi. Alam semesta ini berputar karena ada semua hal itu baik yang tampak maupun[TERPOTONG]
 
 Sekian.
-
-**[GAMBAR HEADER BERIKUTNYA: `Challenge SEBUAH OPINI MENGAPA ARSITEKTUR SAMA PENTINGNYA DENGAN NYAWA ?`]**
 
 ---

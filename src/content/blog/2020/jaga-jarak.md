@@ -10,9 +10,6 @@ tags:
 description: Refleksi tentang jarak fisik dan emosional. Bagian terpotong dipertahankan.
 ---
 
-**1 JUNI 2020 · by MANGGALA**
-Kategori: JOURNAL
-
 Buat gue penerapan *jaga jarak* penting banget, bukan cuma karena virus, tapi karena berdesakan itu beneran gak enak.
 
 Pernah merasa begitu ? kalau belum pernah, mungkin kamu bisa coba nanti naik KRL dari atau menuju Stasiun Bogor di jam sibuk, pagi jam 7 atau sore jam 6. Rasakan sensasinya, kalau sudah pernah artinya ki[ta] [...]
@@ -40,9 +37,6 @@ Mangga
 
 ## 16. Terus apa ?
 
-**22 MEI 2020 · by MANGGALA**
-Kategori: TAK BERKATEGORI
-
 Setelah semhas terus apa ? Setelah revisi terus apa ? Setelah sidang terus apa ? Setelah revisi (lagi) terus apa ? Setelah lulus terus apa ? Setelah wisuda (kayanya) terus apa ? Setel[ah] [...]
 
 Setelah itu terus apa ?
@@ -54,13 +48,9 @@ Setelah mulis blog kaya gini terus apa ? Lah ngapain ya ? Kayanya gak perlu dila
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-
 ---
 
 ## 17. LABEL
-
-**1 MEI 2020 · by MANGGALA**
-Kategori: JOURNAL
 
 *Tunggu.*
 
@@ -83,13 +73,9 @@ Jadi secukupnya, sewajarnya dalam menyikapi apapun itu termasuk dalam melabeli.
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-
 ---
 
 ## 18. PERJALANAN 6.0 : Gadis
-
-**26 APRIL 2020 · by MANGGALA**
-Kategori: CERITA, JOURNAL
 
 Sudah 2 hari sejak terakhir bertemu dengannya, diantara padat dan sesaknya gerbong nomor dua di jam pulang kerja, mata kami bertemu melalui celah punggung yang berdesakan. Dan hanya dia, hanya[...] membaca pikiranku. Rasa kantukku hilang seketika. Kaget, aku langsung memalingkan wajah dan tidak melihatnya sembari mencerna apa maksud semua ini.
 
@@ -120,13 +106,9 @@ Setelah kemarin beruntung, mungkin memang hari ini waktunya aku mendapatkan kesi
 
 *bersambung*
 
-
 ---
 
 ## 19. Iterasi (lagi)
-
-**14 APRIL 2020 · by MANGGALA**
-Kategori: JOURNAL
 
 Masih ingat dengan pos tentang [kalkulus](https://mangga.travel.blog/2019/04/24/belajar-hidup-dari-kalkulus/) ? Kalau belum coba baca lagi deh soalnya ini lanjutannya. Kalau udah baru kamu boleh lanjut baca [...]
 
@@ -154,9 +136,6 @@ Mangga
 ---
 
 ## 20. Kehilangan Keris
-
-**9 APRIL 2020 · by MANGGALA**
-Kategori: HERO, JOURNAL
 
 [EMBED Instagram: "View this post on Instagram" — post oleh pandji.pragiwaksono]
 *(https://www.instagram.com/p/B-wYBqFlNMM/?utm_source=ig_embed&utm_campaign=loading)*
@@ -219,9 +198,6 @@ Mangga
 
 ## 21. Pergi
 
-**9 APRIL 2020 · by MANGGALA**
-Kategori: HERO, JOURNAL
-
 Kemarin ada yang pergi, namun tak kembali lagi. Katanya tak akan lama, tapi dia membawa semua kebaikan bersamanya. Tidak semuanya deh, ia berikan padaku satu kotak berlapis emas. Katanya itu kotak fa[vorit] [...] kotak favoritnya. "Orang hebat ini", ucapku dalam hati.
 
 Kala itu senja, ia bergegas pamit dan menitipkan kotaknya padaku. Katanya ku harus menyimpannya baik-baik, tak apa sesekali dibuka, namun pastikan isinya tetap terawat baik, ia teramat sayang. Dari ia[...] membuat bayangnya semakin panjang dan megah. Ke barat kakinya melangkah menjemput senja di ufuk barat.
@@ -245,5 +221,3 @@ Sampai momen terakhirnya, Glenn Fredly tetap menggaungkan nilai-nilai kemanusiaa
 Semasa hidupnya, Glenn Fredly dikenal sebagai musisi idola dan orang baik. Selain berkarya, Glenn juga aktif melakukan aksi baik untuk menolong sesama dan menyuarakan nilai kemanusiaan. Ia bahkan [...] corona . Hari ini, Glenn Fredly berpulang di usia yang ke-44 tahun . Selamanya, ia akan selalu kita kenang di hati. Terima kasih telah mewarnai dunia musik Tanah Air serta jutaan inspirasi yang telah ka[...]
 
 *[A post shared by Kitabisa](https://www.instagram.com/kitabisacom/?utm_source=ig_embed&utm_campaign=loading) (@kitabisacom) on Apr 8, 202[0]*
-
-

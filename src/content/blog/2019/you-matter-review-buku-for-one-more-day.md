@@ -10,20 +10,10 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `3 MARET 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Seseorang menunjuk ke arah kamera, dengan teks:
-
 > Jurnal
 > YOU MATTER
 > Review Buku : “For One More Day”
 > Manggalaph
-
-**Judul:** YOU MATTER – Review Buku : For One More Day
-
-**Kategori:** JOURNAL; BUKU, REMINDER, REVIEW
 
 > “When someone is in your heart, they’re never truly gone. They can come back to you, even at unlikely times.”
 

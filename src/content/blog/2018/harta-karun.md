@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `13 DESEMBER 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; KELUARGA, SEHAT, TEMAN  
-**Komentar:** TINGGALKAN KOMENTAR
-
 ### HARTA KARUN !
 
 > “Harta yg paling berharga adalah keluarga.”
@@ -24,8 +19,6 @@ Itu penggalan lirik di lagu *Keluarga Cemara* yang jadi ost series Keluarga Cema
 ### Kok urutannya begitu ? Mengapa ?
 
 *Hohohoho… Kita bakal bahas satu per satu.*
-
-**[GAMBAR: kutipan bergambar Dalai Lama dari azquotes.com.]**
 
 ### Kok Sehat ada di nomor 1 ?
 
@@ -46,8 +39,6 @@ Kita rela keluarin uang banyak buat kesehatan, kita bayar BPJS tiap bulan, kita 
 
 *Makanya, kamu jaga kesehatan ya. Yang lagi sakit, semoga kamu cepat kembali sehat. Jaga kesehatan ya buat kamu, keluarga kamu, jodoh kamu nanti. :*
 
-**[VIDEO/EMBED: `Opening Song Film "Keluarga Cemara"`]**
-
 ### Lahlahlah Keluarga kok ada di nomor 2 ?
 
 Setelah lahir sehat dan selamat, siapa manusia-manusia yang pertama kali kita lihat (bukan dokter dan suster atau bidan), ya pasti Keluarga. Sepanjang hidup kita, keluargalah tempat kita menghabiskan banyak dep[TERPOTONG] dengan membangun perspektif terhadap dunia, tempat berpulang, sumber kehidupan, makanan terenak sedunia, peluk terhangat, tempat belajar banyak hal, dll.
@@ -63,8 +54,6 @@ Menurut gue yang dulu, keluarga kadang menjadi beban, kamu harus bisa ini, kamu 
 Tapi, menurut gue sekarang, itu wajar. Gak ada yang salah dari mengharapkan semua yang terbaik buat anaknya dan mengharapkan anaknya menjadi kuat dalam hidup. Kita yang lebih mengerti seharusnya m[TERPOTONG]
 
 *Jaga keluargamu, tetap berkabar, jangan lupa pulang, nikmatin momen di rumah, we will miss it soon.*
-
-**[GAMBAR: kutipan dari *Cars 2*: `HE WHO FINDS A FRIEND FINDS A TREASURE.`, Mama Topolino.]**
 
 ### Mengapa Teman menjadi harta ketiga ?
 

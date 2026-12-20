@@ -10,13 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `26 JUNI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL  
-**Komentar:** TINGGALKAN KOMENTAR
-
-**[Catatan urutan: screenshot dimulai dengan penutup post sebelumnya: `Salam Hangat.` Setelah itu tampil header post ini.]**
-
 ### Mengapa Hujan ?
 
 > “Tak ada yang lebih tabah
@@ -31,13 +24,9 @@ Itu salah satu bait dari puisi berjudul “Hujan Bulan Juni” karya Maestro Sap
 
 Jadi hujan itu gak enak, kadang dia didoain dan dinanti kedatangannya, tapi kadang disumpahin dan dimarahin. Tapi hujan kan gak bisa milih-milih tempat. **Mengapa bisa terjadi Hujan ?** Kamu pasti udah tau[TERPOTONG] kerennya bisa lewat video **Kok Bisa ?** (`https://www.youtube.com/channel/UCu0yQD7NFMyLu_-TmKa4Hqg/featured`).
 
-**[VIDEO/EMBED: `Bagaimana Awan Bisa Terbentuk?`]**
-
 ### Mengapa membahas hujan dan awan ?
 
 Karena Bogor diguyur hujan selama beberapa hari belakangan, jadi saya kedinginan. Karena bulan Juni. Karena tiba-tiba saya teringat pelajaran IPA saat SD dulu tentang awan dan hujan. Karena tidak ada salah[TERPOTONG]
-
-**[GIF: `https://giphy.com/gifs/rain-window-still-life-l0MYAfxbg3fhqn1Ru` — rain window still life.]**
 
 Saya mempelajari soal hujan dan awan sejak saya kelas 4 SD, saat itu saya tertarik mengetahui beberapa awan karena dengan melihat awan kita bisa memprediksi cuaca hari itu. Dan sejak saat itu, saya menjadi[TERPOTONG] Dulu saya pikir ilmu ini akan sangat bermanfaat, jadi bisa memprediksi kapan saya punya kesempatan pulang sekolah bareng dia dibawah payung. Sayangnya momen itu tidak pernah datang *(T_T)*.
 
@@ -58,7 +47,5 @@ Sadar tidak sadar, hujan telah terjadi mungkin sejak bumi terbentuk, yang membua
 ### Favorit saya: Bau Tanah Setelah Hujan
 
 & Berburu Pelangi
-
-**[GAMBAR HEADER BERIKUTNYA: `JOURNAL Mengapa Kita harus Bersyukur bisa Meninggal ?`, dengan sosok berkostum/bertopeng.]**
 
 ---

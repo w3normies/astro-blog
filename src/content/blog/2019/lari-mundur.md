@@ -10,19 +10,9 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `19 JANUARI 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Siluet seseorang bergerak di pegunungan, dengan teks:
-
 > Jurnal
 > LARI MUNDUR
 > Manggalaph
-
-**Judul:** LARI MUNDUR
-
-**Kategori:** JOURNAL; LARI, REMINDER
 
 Sudah empat tahun berlalu, dan gue masih belum bisa keluar dari zona ini. Hari ini dan empat tahun lalu gue melakukan hal yang sama.
 
@@ -38,7 +28,5 @@ lagi.
 Ya, ketika melihat ke belakang sekali lagi. Meski ada beberapa yang disesali, tapi kondisi saat ini gak buruk-buruk amat. Gue yakin bisa melalui ini. Terima kasih kepada semua yang telah membentuk dan meng[TERPOTONG]
 
 Terima Kasih juga untukmu, iya kamu ! :*
-
-**Gambar lanjutan:** Potongan gambar anime/ilustrasi, bagian judul tidak terlihat penuh.
 
 ---

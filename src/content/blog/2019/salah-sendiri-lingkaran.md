@@ -9,20 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `14 MEI 2019 11 AGUSTUS 2019` `[tanggal tampak menyatu/duplikat]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Seseorang duduk sendiri di lapangan, dengan teks:
-
 > Jurnal
 > SALAH (SENDIRI) LINGKARAN
 > Lagian Kamu sih ! Sok-sokan
 > Manggalaph
-
-**Judul:** SALAH (SENDIRI) LINGKARAN
-
-**Kategori:** JOURNAL; TEMAN
 
 Zona Nyaman – Zona Terlalu Nyaman – Zona Ilusi Nyaman.
 

@@ -9,24 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `8 NOVEMBER 1928 NOVEMBER 2019` `[tanggal tampak menyatu/duplikat pada export]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Seseorang berdiri di peron di depan kereta yang melaju, dengan teks:
-
 > Cerita
 > SIMPLE
 > Journey 2.0
 > Manggalaph
-
-**Judul:** PERJALANAN 2.0 : SIMPLE
-
-**Kategori/tautan yang terlihat:**
-
-- TAK BERKATEGORI
-- SERI CERITA
-- TINGGALKAN KOMENTAR
 
 Kami baru saja selesai mengerjakan quiz mata kuliah pengantar matematika siang ini tepat sebelum istirahat di hari jumat. Baik dia atau saya sama-sama lemah di mata pelajaran yang memiliki perhitungan, ape[TERPOTONG]
 tidak bisa mengerjakan soal quiz tadi dengan baik. Seperti biasa, jika tidak ada kegiatan perkuliahan di kampus, ia akan langsung pulang.

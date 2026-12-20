@@ -9,25 +9,11 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `28 NOVEMBER 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Kereta dengan penumpang yang sedang membaca, dengan teks:
-
 > Cerita
 > BELAJAR
 > Journey 3.0
 > PERSISTEN
 > Manggalaph
-
-**Judul:** PERJALANAN 3.0 : Belajar
-
-**Kategori/tautan yang terlihat:**
-
-- CERITA
-- BELAJAR, KULIAH
-- TINGGALKAN KOMENTAR
 
 Perjalanan yang jauh dari rumah menuju kampus sering membuatnya mengeluh karena lelah di perjalanan. Namun, ia juga tidak diperbolehkan untuk kost di dekat kampus. Seperti 2 hari lalu, ia harus berangk[TERPOTONG]
 hari. Karena semalam bapak dosen memajukan jadwal karena ada keperluan siang harinya. Demi mempertahankan rekor kehadirannya, berangkatlah ia dalam kereta ter pagi hari itu.

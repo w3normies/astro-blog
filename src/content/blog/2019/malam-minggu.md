@@ -10,20 +10,10 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `2 MARET 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Pemandangan kota dari jendela dengan teks:
-
 > Jurnal
 > Malam Minggu
 > 130 itu mahal, lalu menyesal !
 > Manggalaph
-
-**Judul:** MALAM MINGGU
-
-**Kategori:** JOURNAL; CURHAT, REMINDER
 
 Pagi ini tiba-tiba ada yang datang menghampiri dan bertanya,
 

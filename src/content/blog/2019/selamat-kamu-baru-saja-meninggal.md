@@ -9,25 +9,11 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `26 MEI 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Rel kereta hitam-putih dengan teks:
-
 > Jurnal
 > SELAMAT !
 > KAMU BARU SAJA MENINGGAL
 > Gimana perasaannya ?
 > Manggalaph
-
-**Judul:** SELAMAT KAMU BARU SAJA MENINGGAL
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- MATI, REMINDER
-- TINGGALKAN KOMENTAR
 
 Gimana kalau tiba-tiba kamu mendengar kalimat itu ?
 Gimana perasaanmu ?

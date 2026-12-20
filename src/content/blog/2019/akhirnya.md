@@ -9,23 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `17 SEPTEMBER 2019 APRIL 2020` `[tanggal tampak menyatu/duplikat pada export]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Tiang lampu/tiang listrik dengan teks:
-
 > Jurnal
 > Akhirnya
 > ku menemukanmu...
 > Manggalaph
-
-**Judul:** Akhirnya
-
-**Kategori/tautan yang terlihat:**
-
-- TAK BERKATEGORI
-- TINGGALKAN KOMENTAR
 
 Akhirnya kembali merasakan tidak tidur malam ini, terasa menyenangkan membuat PPT, eitsss bukan sembarang PPT, katanya sih PPTnya bakal dibawain sama bapak rektor universitas lain. Katanya. Kalau[TERPOTONG]
 gue buat lalu menjawab tawaran. Bisa kaya gini lagi, setelah beberapa minggu terakhir selalu lari dari tanggung jawab. I feel alive for a while.
@@ -49,7 +36,5 @@ Tulisan ini ditulis langsung setelah selesai mengirim PPT yang rapi, ternyata ma
 tembok yg menganti untuk dilewati, didaki, ditembus. Perjalanannya akan sangat melelahkan pastinya, tapi terbayarkan pasti. Oleh karena itu waktunya gue tidur. Rehat. Kamu juga jangan lupa rehat ya.
 
 Salam asam manis buah Mangga !
-
-**Gambar lanjutan:** Rak buku.
 
 ---

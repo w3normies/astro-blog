@@ -10,19 +10,9 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `24 JANUARI 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Persimpangan kota hitam-putih, dengan teks:
-
 > Jurnal
 > Persimpangan (LAGI)
 > Manggalaph
-
-**Judul:** PERSIMPANGAN (LAGI)
-
-**Kategori:** JOURNAL; GOODBYE, PODCAST, REMINDER
 
 Tahun 2018 jelas memberi banyak pelajaran buat gue pribadi, tahun itu memberi banyak peluang, banyak kesempatan, banyak ilmu baru, beberapa pertemanan baru. Salah satu yang gue syukuri adalah dengan[TERPOTONG]
 wawasan khususnya buat orang yang gak hobi nongkrong kaya gue.

@@ -10,20 +10,10 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `27 FEBRUARI 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Uang dolar, dengan teks:
-
 > Jurnal
 > Service = Memperbaiki
 > Service itu Mahal!
 > Manggalaph
-
-**Judul:** Service
-
-**Kategori:** JOURNAL; SERVICE, UJANG
 
 “Mas, ini kemungkinan IC Powernya yang rusak. Kalau service kena 400 ribu. Gimana mas ?”
 

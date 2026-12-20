@@ -9,24 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `30 MEI 2019 11 AGUSTUS 2019` `[tanggal tampak menyatu/duplikat pada export]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Koridor rumah dengan teks:
-
 > Jurnal
 > RUMAH
 > Ini bukan perihal tempat semata.
 > Manggalaph
-
-**Judul:** RUMAH
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- PULANG, RUMAH
-- TINGGALKAN KOMENTAR
 
 Tulisan ini sudah tersimpan sejak 12 Agustus 2018 dalam draft gue. Saat itu gue selalu merasa momentumnya belum ada dan kontennya belum pas. Akhirnya pos ini akan gue rampungkan.
 

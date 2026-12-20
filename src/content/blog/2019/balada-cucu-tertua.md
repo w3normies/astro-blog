@@ -10,20 +10,10 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `6 FEBRUARI 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Hidangan telur balado dengan teks:
-
 > Jurnal
 > BALADA CUCU TERTUA
 > bukan Balado ya !
 > Manggalaph
-
-**Judul:** BALADA CUCU TERTUA
-
-**Kategori:** JOURNAL; IMLEK, KELUARGA, REMINDER
 
 Balada ya bukan Balado. Tenang ini bukan typo, bukan juga salah kaya post ini (`https://manggalaph.com/2018/08/14/sepotong-pr/`).
 

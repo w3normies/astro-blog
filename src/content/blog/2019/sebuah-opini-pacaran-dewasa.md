@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `31 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; CHALLENGE, OPINI, RANDOM  
-**Komentar:** 2 KOMENTAR
-
 > “Kalau begini, kamu kapan dewasanya ? Makanya punya pacar sono !”
 
 Itulah salah satu dialog favorit yang selalu diucapkan Nyokap setiap gue berbuat kesalahan dan itu menyangkut dengan status ke-dewasa-an gue. Yang gue akui kalau gue memang belum bisa disebut dewasa. [TERPOTONG]
@@ -77,7 +72,5 @@ Sekarang gue udah tau cara menjawabnya, gue bakalan diam dulu selama 5 detik. La
 **Balas di kolom komentar ya.**
 
 *Salam Single(t)*
-
-**[GAMBAR HEADER BERIKUTNYA: `Challenge SEBUAH OPINI MENGAPA AIR PUTIH TIDAK BERWARNA PUTIH ?`]**
 
 ---

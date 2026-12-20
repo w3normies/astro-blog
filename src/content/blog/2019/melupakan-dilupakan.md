@@ -9,25 +9,11 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `10 AGUSTUS 2019 18 AGUSTUS 2019` `[tanggal tampak menyatu/duplikat pada export]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Area pemakaman dengan teks:
-
 > Jurnal
 > MELUPAKAN
 > & DILUPAKAN
 > Mungkin memang sudah kodratnya.
 > Manggalaph
-
-**Judul:** MELUPAKAN & DILUPAKAN
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- REMINDER
-- TINGGALKAN KOMENTAR
 
 Malam ini pada sebuah acara budaya tahunan orang cina benteng, ada suara dari belakang yang berbunyi,
 

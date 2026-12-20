@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `11 SEPTEMBER 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; MOTIVATION, OPINI  
-**Komentar:** TINGGALKAN KOMENTAR
-
 ### Berjalanlah dengan Kecepatanmu Sendiri
 
 “Berjalan dengan kecepatanmu sendiri !” sudah seharusnya menjadi salah satu petuah yang harusnya lebih sering diterapkan saat ini. Karena[TERPOTONG]
@@ -38,8 +33,6 @@ Tetapi pikiran positifnya cuma bertahan kurang dari satu menit, dan berubah menj
 Tetapi semua berubah, ketika para kuman menyerang.  
 Bukan karena penyakit kok, yang gue maksud adalah anime yang bercerita tentang darah dan metabolisme tubuh, anime “Hataraku Saibou”. Bukan soal cerita animenya, tapi karena lagu ending anime itu Chee[TERPOTONG]
 
-**[VIDEO/EMBED: video YouTube.]**
-
 “Berjalanlah dengan Kecepatanmu Sendiri” menjadi kalimat pertama dari lagu ini.
 
 Tiap orang punya tempo perjalanannya masing-masing, punya ceritanya masing-masing, punya prioritas masing-masing. Lu gak harus selalu mengikuti orang lain dengan membanding-bandingkan pencapaian[TERPOTONG]
@@ -52,7 +45,5 @@ Oke ? Jadi berjalanlah dengan kecepatanmu sendiri.
 > *I am a slow walker, but I never walk back.*
 >
 > *Abraham Lincoln*
-
-**[GAMBAR: header berikutnya terlihat sebagian, bertuliskan `AKU MEMESAN SEPOTONG PR`, atribusi Manggalaph.]**
 
 ---

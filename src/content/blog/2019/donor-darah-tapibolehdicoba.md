@@ -9,28 +9,13 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `23 DESEMBER 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Lengan sedang melakukan donor darah, dengan teks:
-
 > Jurnal
 > DONOR DARAH
 > #tapibolehdicoba
 > Manggalaph
 > unsplash.com
 
-**Judul:** Donor Darah #tapibolehdicoba
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- TINGGALKAN KOMENTAR
-
 Setelah 20 tahun hidup, akhirnya gue berani untuk melakukan kegiatan yang hanya bisa dilakukan orang dewasa yaitu donor darah. Kegiatan yang seharusnya gue lakukan sejak 3 tahun lalu namun urung kare[TERPOTONG]
-
-**Embed video:** Judul yang terlihat: `MENCOBA DONOR DARAH UNTUK PERTAMA KALI | TAPI BOLEH DIC..` `[video tidak tampil penuh pada export]`
 
 Gara-gara video di atas, gue menargetkan diri gue harus donor darah sebelum 2019 berakhir nih, terima kasih akhirnya gue berhasil menunaikan target gue. Lalu gimana perasaannya?
 

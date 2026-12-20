@@ -9,23 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `30 MEI 2019 11 AGUSTUS 2019` `[tanggal tampak menyatu/duplikat pada export]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Sepotong makanan/pizza dengan teks:
-
 > Jurnal
 > TERAKHIR
 > Memang tidak ada yang tidak selesai.
 > Manggalaph
-
-**Judul:** TERAKHIR
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- TINGGALKAN KOMENTAR
 
 Kata “Terakhir” ini semakin bertambah usia, semakin jadi terasa maknanya.
 Seperti kata “Uang”, semakin bertambah usia, semakin terasa bermaknanya.
@@ -62,7 +49,5 @@ memang tak ada yang abadi pada awalnya.
 Terakhir. Terima kasih untuk semua yang hadir dan pergi, terima kasih untuk yang masih bertahan dan berjuang, terima kasih untuk yang pernah singgah juga, terima kasih untukmu diseberang sana yang suda[TERPOTONG]
 
 “Besok terakhir ketemu ya ?” Read 2:20 PM
-
-**Gambar lanjutan:** Koridor/teras rumah dengan teks besar `RUMAH` dan subteks `Ini bukan perihal tempat semata.`
 
 ---

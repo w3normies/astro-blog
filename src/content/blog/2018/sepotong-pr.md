@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `14 AGUSTUS 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; METAFORA, OPINI, REMINDER  
-**Komentar:** 2 KOMENTAR
-
 ### Sepotong PR
 
 > **“Bu saya mau kentang balado, bihun dan itu, tolong sepotong PR ya Bu.”**
@@ -28,8 +23,6 @@ Seketika percakapan ibu dan anak soal PR membawa gue mundur ke masa gue SD, beta
 Terbesit juga soal pendidikan di Indonesia, gue bukan seseorang yang berkecimpung di dunia pendidikan, gue masih merasa belum terdidik, gue masih merasa belum pantas mendidik orang lain, karena bantui[TERPOTONG] Indonesia yang menurut gue sekarang semakin membaik, semakin bertambah usia dan wawasan, gue semakin yakin pendidikan di Indonesia masih punya harapan cerah di masa datang, gue yakin karena seka[TERPOTONG] perpustakaan, patungan renovasi sekolah, dll.
 
 Ketidaksengajaan gue memesan PR di warung nasi tanpa sengaja juga membuat gue mikir kalau PR dengan jumlahnya yang terkadang tidak masuk akal itu sangat diperlukan dalam hidup.
-
-**[GAMBAR: beberapa gambar kecil di bawah paragraf pertama, terlihat rusak/tidak termuat pada export.]**
 
 ### PR
 
@@ -46,7 +39,5 @@ Selalu ada PR baru dalam hidup setiap PR lama telah kita selesaikan, tetapi akan
 Jadi, ketika lu merasa buntu dengan PR yang sedang lu kerjain sekarang, entah itu PR sekolah, kampus, atau PR-nya kehidupan. Tenang, lu enggak pernah sendirian. Selama gak malas mencari, kita akan mene[TERPOTONG] selesai duluan. Selama tidak menyerah.
 
 > **“Owh ya Bu, saya mau nambah PR-nya yang itu dong, yang ada kecapnya. Makasih ya Bu PR-nya.”**
-
-**[GAMBAR: header berikutnya terlihat sebagian, bertuliskan `JOURNAL SEBUAH OPINI WAKTU`, dengan jam bertanda London, New York, Tokyo, Moscow.]**
 
 ---

@@ -9,9 +9,6 @@ tags: []
 description: Post pendek dari arsip; bagian terpotong dipertahankan sesuai transkrip.
 ---
 
-**22 MEI 2020 · by MANGGALA**
-Kategori: TAK BERKATEGORI
-
 Setelah semhas terus apa ? Setelah revisi terus apa ? Setelah sidang terus apa ? Setelah revisi (lagi) terus apa ? Setelah lulus terus apa ? Setelah wisuda (kayanya) terus apa ? Setel[ah] [...]
 
 Setelah itu terus apa ?
@@ -23,8 +20,6 @@ Setelah mulis blog kaya gini terus apa ? Lah ngapain ya ? Kayanya gak perlu dila
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-
 ---
 
 > [Placeholder media: banner arsip asli belum ditemukan.]
-

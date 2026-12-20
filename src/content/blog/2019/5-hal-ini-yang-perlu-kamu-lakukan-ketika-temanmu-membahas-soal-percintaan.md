@@ -9,20 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `14 MEI 2019 11 AGUSTUS 2019` `[tanggal tampak menyatu/duplikat]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Dua orang sedang berbisik, dengan teks:
-
 > Jurnal
 > 5 Hal Wajib
 > YANG PERLU KAMU LAKUKAN KETIKA TEMANMU MEMBAHAS SOAL PERCINTAAN.
 > Manggalaph
-
-**Judul:** 5 HAL INI YANG PERLU KAMU LAKUKAN ketika temanmu membahas soal percintaan.
-
-**Kategori:** JOURNAL; 5HAL; CINTA
 
 Percintaan adalah menjadi topik yang selalu hangat dibicarakan, dari jaman Adam dan Hawa sampai saat ini, isu percintaan selalu punya ruangnya tersendiri, dan terkadang mengambil porsi paling besar dalam[TERPOTONG]
 perjalanan manusia itu sendiri.

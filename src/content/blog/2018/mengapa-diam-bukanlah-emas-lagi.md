@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `16 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; OPINI, QUOTE, RANDOM  
-**Komentar:** 3 KOMENTAR
-
 > “Diam adalah Emas”
 
 Pasti banyak dari kalian yang sudah pernah dengar kata-kata diatas, atau bahkan sudah bosan mendengarnya, atau bahkan ada juga yang menjadikan hal ini sebagai pedoman kehidupan atau motto hidup. Kali[TERPOTONG]
@@ -49,8 +44,6 @@ Kalau diam artinya ini, maka sudah jelas diam bukanlah emas lagi. Yang berusaha 
 
 Banyak orang yang **tidak berusaha** karena merasa takut gagal, takut buat kesalahan, seperti yang sering gue rasain saat mau memulai sesuatu. Tapi om *Albert Einstein* pernah bilang begini “*A person who never m[TERPOTONG]*
 
-**[VIDEO/EMBED: `SUAR AKSARA - Sudah Saatnya (Bandung)`]**
-
 Bukan lagi waktunya untuk terus DIAM, karena sekarang
 
 *Sudah Saatnya…*
@@ -64,9 +57,5 @@ Bukan lagi waktunya untuk terus DIAM, karena sekarang
 Mendengarkan itu seperti air, terlihat remeh tapi fungsinya beneran penting untuk kehidupan kita. Mendengarkan juga kebutuhan dalam sebuah percakapan, kalau saling tidak mendengarkan gimana pembica[TERPOTONG] opini lho. Setiap orang punya pendapat uniknya masing-masing, *kalau pepatah versi kamu gimana ?*
 
 Tulis di kolom komentar ya 😀
-
-**[ARTEFAK EXPORT: potongan URL Cloudflare/jQuery, Polyfill, dan Brizy preview script.]**
-
-**[GAMBAR HEADER BERIKUTNYA: `Hero Please Be Subjective : Iqbal Hariadi`, atribusi Kitabisa.com.]**
 
 ---

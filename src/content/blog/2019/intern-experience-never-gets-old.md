@@ -10,20 +10,10 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `8 MARET 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Adegan film *The Intern* di dalam mobil, dengan teks:
-
 > Jurnal
 > Experience Never Gets Old
 > Review Film : “The Intern”
 > Manggalaph
-
-**Judul:** Intern – Experience Never Gets Old
-
-**Kategori:** JOURNAL; FILM RECOMMENDED, REVIEW
 
 “Experience Never Gets Old,” menjadi tagline dalam poster film The Intern yang tayang perdana 25 September 2015. Kalau kamu sedang mencari film yang menginspirasi, maka The Intern adalah salah satu film[TERPOTONG]
 gue sangat “pas”, ada Robert Deniro sebagai Ben dan Anne Hathaway sebagai Jules.
@@ -38,8 +28,6 @@ Ben ditempatkan sebagai personal Intern si Jules, pada awalnya Jules merasa terg
 yang dimaksud bukan antara Ben dan Jules.
 
 Kalaupun memang benar, bukannya tidak boleh. Hanya saja sangat disayangkan itu akan merusak keseluruhan alur cerita. Ada pesan sosial soal kesetaraan gender, tentang paradigma masyarakat tentang wani[TERPOTONG]
-
-**Gambar kutipan/poster:** Gambar Ben dan Jules dengan teks pujian terhadap Anne Hathaway dan film *The Intern*.
 
 Gue paling setuju dengan testimonial di tengah, “Anne Hathaway has never been more charming,” ini bener banget. Sepanjang menonton film ini, selain dengan komedinya, gue dibuat senyum-senyum sendiri ka[TERPOTONG]
 jiwa.

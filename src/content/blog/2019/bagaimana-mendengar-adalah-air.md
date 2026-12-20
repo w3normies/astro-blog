@@ -9,21 +9,11 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `5 APRIL 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Air/buih biru dengan teks:
-
 > Jurnal
 > Mendengar = Air
 > Karena Air penting bagi kehidupan.
 > Begitupula mendengarkan.
 > Manggalaph
-
-**Judul:** Bagaimana Mendengar adalah Air ?
-
-**Kategori:** JOURNAL; CERITA, REMINDER
 
 DIAM = EMAS, tapi MENDENGARKAN = AIR
 Masih ingat dengan kata-kata ini ?

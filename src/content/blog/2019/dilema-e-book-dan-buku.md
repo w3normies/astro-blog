@@ -9,25 +9,11 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `1 SEPTEMBER 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Rak buku dengan teks:
-
 > Jurnal
 > Dilema
 > E-book & Buku
 > Yang penting dipraktekin.
 > Manggalaph
-
-**Judul:** Dilema E-book dan Buku
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- BUKU
-- TINGGALKAN KOMENTAR
 
 Jengjengjengjeng. Waktunya Menyelesaikan Draf-draf pos terbengkalai. (fight)
 Judulnya sudah ada sejak 26 Agustus 2018. Sudah satu tahun lebih, hehehe.

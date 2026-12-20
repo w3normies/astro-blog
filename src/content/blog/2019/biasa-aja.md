@@ -9,24 +9,11 @@ tags:
   - JOURNAL
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
-**Tanggal yang terlihat:** `31 MEI 2019 11 AGUSTUS 2019` `[tanggal tampak menyatu/duplikat pada export]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Latar hitam dengan teks:
 
 > Jurnal
 > biasa aja
 > Kita suka melebih-lebihkan sesuatu.
 > Manggalaph
-
-**Judul:** BIASA AJA
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- RANDOM
-- TINGGALKAN KOMENTAR
 
 Manusia lahir sebagai makhluk yang menjunjung tinggi perasaan. Sebagian Manusia.
 Kita suka menggunakan perasaan dalam merespon fenomena sehari-hari. Coba bandingkan reaksi kita saat melihat Angkot yang ugal-ugalan, kita akan merespon secara berbeda ketika perasaan kita baik dan sa[TERPOTONG]

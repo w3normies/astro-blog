@@ -9,24 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `9 AGUSTUS 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Dinding dengan gambar tangan/confetti dan teks:
-
 > Jurnal
 > TERNYATA GUE SALAH
 > Gue kira gue harusnya...
 > Manggalaph
-
-**Judul:** TERNYATA GUE SALAH
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- CHALLENGE
-- TINGGALKAN KOMENTAR
 
 Yang membedakan sekolah dengan kehidupan, kalau di sekolah kita belajar lalu diuji, dalam hidup kita diuji lalu belajar. Ternyata gue salah pikir selama ini. Dalam dua bulan terakhir, gue menyadari bahwa ke[TERPOTONG]
 

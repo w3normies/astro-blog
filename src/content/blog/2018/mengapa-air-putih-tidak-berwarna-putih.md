@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `29 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; CHALLENGE, OPINI, RANDOM  
-**Komentar:** TINGGALKAN KOMENTAR
-
 > “Faktanya sekitar 70% tubuh kita terdiri dari cairan.”
 >
 > “Faktanya sekitar 70% tubuh kita terdiri dari cairan.”
@@ -46,7 +41,5 @@ Air isi ulang juga meramaikan pasar per-air putih-an di Indonesia, yang selalu a
 Jadi sekarang kamu sudah tau kan mengapa air putih tidak berwarna putih, mengapa air minum disebut sebagai air putih, dan kondisi persaingan dalam industri per-air putih-an yang semakin memanas di dala[TERPOTONG]
 
 **Bagaimana menurutmu ? Menarik bukan air putih ini ?**
-
-**[GAMBAR HEADER BERIKUTNYA: `Challenge SEBUAH KONSPIRASI PANGKAS RAMBUT`, foto interior pangkas rambut.]**
 
 ---

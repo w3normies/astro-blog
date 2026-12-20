@@ -10,20 +10,10 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `17 MARET 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Pemandangan permukiman saat mendung dengan teks:
-
 > Jurnal
 > Teman Sarapan
 > Sarapan tidak harus selalu sendiri!
 > Manggalaph
-
-**Judul:** Teman Sarapan
-
-**Kategori:** JOURNAL; KEBIASAAN, REMINDER, SARAPAN
 
 Sarapan (`https://id.wikipedia.org/wiki/Sarapan`) menjadi salah satu kebiasaan baik yang sedang gue bangun saat ini. Meskipun menu makanannya tidak bisa dibilang baik untuk kesehatan. Tapi sarapan sebenar[TERPOTONG]
 bangun lebih pagi. Teman bangun pagi.

@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `19 NOVEMBER 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; GOODBYE, REMINDER, RESAH  
-**Komentar:** 1 KOMENTAR
-
 ### PERSIMPANGAN
 
 Gue selalu lebih suka menganalogikan perpisahan sebagai sebuah persimpangan. *Persimpangan* adalah bagian dari jalan.  

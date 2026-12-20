@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `16 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; CHALLENGE, OPINI, RANDOM  
-**Komentar:** TINGGALKAN KOMENTAR
-
 Apa yang ada dipikiran kamu ketika mendengar pangan ? Pasti **Makanan.**
 
 Lalu apalagi ? Pasti **Padi.**
@@ -34,9 +29,5 @@ Oke kita cukupkan pertanyaan soal pangan yang kelihatannya tidak berujung, tapi 
 **Tahun 2030 nanti,** saat saya menginjak usia 31 tahun, sudah tidak muda lagi karena harapan hidup yang semakin menurun di Indonesia. Saya berharap sudah memiliki keluarga kecil dengan pangan yang cuk[TERPOTONG] dimana orang-orang sehat bisa berkumpul, bisa mengobrol, bisa rehat dan menepi dari segala rutinitas untuk sekedar membaca buku atau mengobrol ringan dengan saya dan teman-teman lain. Entah itu sebuah[TERPOTONG] Saya berharap bisa hidup dengan memberi makan banyak orang dengan baik, bisa memastikan kesehatan keluarga dan mereka yang ingin menikmatinya. Saya berharap saya masih memiliki kesempatan untuk[TERPOTONG] ditempat yang saya rasa tepat, belajar mengembangkan diri untuk mewujudkan harapan-harapan diatas.
 
 Oh ya, saya baru ingat kalau saya ingin semakin dekat dengan alam, *back to nature*, entah itu di kaki gunung, di tepi danau, di tepi pantai, atau di tepian kota yang udaranya masih lebih baik. Entah itu di tahun[TERPOTONG] sendiri, karena saya yakin.
-
-**[ARTEFAK EXPORT: potongan URL Cloudflare/jQuery, Polyfill, dan Brizy preview script.]**
-
-**[GAMBAR HEADER BERIKUTNYA: `Opini MENGAPA DIAM BUKANLAH EMAS (lagi) ?`]**
 
 ---

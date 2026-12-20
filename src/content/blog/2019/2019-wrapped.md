@@ -9,25 +9,11 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `27 DESEMBER 2019 JANUARI 2020` `[tanggal tampak menyatu/duplikat pada export]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Foto dua orang di halaman rumah dengan teks:
-
 > Jurnal
 > 2019 dibungkus
 > #tapibolehdikenang
 > Manggalaph
 > unsplash.com
-
-**Judul:** 2019 Wrapped
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- KULIAH, REMINDER, TAPIBOLEHDIKENANG
-- TINGGALKAN KOMENTAR
 
 It has been a great year for me personally.
 

@@ -9,24 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `25 OKTOBER 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Kereta merah di peron, dengan teks:
-
 > Cerita
 > Arti Sebuah Nama
 > Journey 1.0
 > Manggalaph
-
-**Judul:** PERJALANAN 1.0 : ARTI SEBUAH NAMA
-
-**Kategori/tautan yang terlihat:**
-
-- CERITA
-- FIKSI, SERI CERITA
-- TINGGALKAN KOMENTAR
 
 Orang pertama yang menarik perhatiannya di kereta sore itu adalah seorang pemadam kebakaran. Bapak ini berjalan dengan bantuan tongkat, namanya pak Taruna. Terlihat dari pangkatnya ada 3 V warna pera[TERPOTONG]
 

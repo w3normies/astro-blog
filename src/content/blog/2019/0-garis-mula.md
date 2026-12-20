@@ -9,24 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `19 OKTOBER 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Kereta di stasiun dengan teks:
-
 > Cerita
 > Garis Mula
 > Seri 0 : Sebuah Prolog
 > Manggalaph
-
-**Judul yang terlihat:** `0 : Garis Mula` `[bagian kiri judul pada screenshot tampak terpotong]`
-
-**Kategori/tautan yang terlihat:**
-
-- CERITA
-- FIKSI, SERI CERITA
-- TINGGALKAN KOMENTAR
 
 Ini bukan cerita soal seorang yang menginspirasi, bukan cerita kegagalan ataupun cerita kesuksesan. Yang pasti bukan cerita cinta-cintaan. Ini cerita perihal orang-orang yang hanya lewat, mereka yang sekedar[TERPOTONG]
 kamu ingat, mungkin juga lupa atau bahkan tak sadar sama sekali.

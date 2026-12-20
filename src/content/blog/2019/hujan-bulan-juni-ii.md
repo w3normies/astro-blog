@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `1 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL  
-**Komentar:** TINGGALKAN KOMENTAR
-
 > “Konspirasi Alam Semesta ?”
 
 Kata-kata ini tiba-tiba muncul beberapa detik setelah momen itu terjadi. Setelahnya entah mengapa saya menjadi lebih bahagia, belajar uas menjadi tidak seberat sebelumnya, memang nasi goreng yang masakny[TERPOTONG] yang raut wajahnya muram menjadi semakin buntu satunya.
@@ -33,8 +28,6 @@ Tidak terasa bulan Juni sudah berakhir, bulan suci Ramadhan sudah berhasil dilal
 Perihal Konspirasi Alam Semesta tadi, Konspirasi Alam Semesta adalah salah satu judul buku yang ditulis Fiersa Besari, ini adalah album buku, dimana kamu bisa mendengar lagu di setiap akhir bab, dimana la[TERPOTONG] bagus, kamu wajib mencoba untuk membacanya. Kebetulan sekali, Bung Fiersa belum lama membuat video yang membacakan beberapa kutipan sajak dari buku *Hujan Bulan Juni* karya Sapardi Djoko Damono.
 
 Apakah ini Konspirasi Alam Semesta ? Saya pikir iya.
-
-**[VIDEO/EMBED: `Mencintaimu Dengan Sederhana (Sapardi Djoko Damono)`]**
 
 ### Mengapa saya bilang “Konspirasi Alam Semesta” ?
 

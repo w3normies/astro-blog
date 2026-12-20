@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal yang terlihat:** `6 DESEMBER 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; GIVE UP, MOTIVATION, REMINDER  
-**Komentar:** TINGGALKAN KOMENTAR
-
 ### What If I Don’t Give Up Today ?
 
 Kalimat ini mengusik gue sehari-harian.  

@@ -9,23 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `9 AGUSTUS 2019`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Pemandangan lampu kota malam hari dengan teks:
-
 > Jurnal
 > Lupa Membumi
 > Karena manusia sering lupa ada dimana.
 > Manggalaph
-
-**Judul:** LUPA MEMBUMI
-
-**Kategori/tautan yang terlihat:**
-
-- JOURNAL
-- TINGGALKAN KOMENTAR
 
 Setelah lebih dari 40 hari di desa, merasa bekerja lebih keras, merasa dibutuhkan, menjadi sombong, menjadi angkuh, merasa paling dibutuhkan. Namun.
 

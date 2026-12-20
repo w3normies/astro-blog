@@ -9,20 +9,10 @@ tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal:** `25 APRIL 2019` `[diikuti tanggal export 11 AGUSTUS 2019]`
-
-**Byline:** by MANGGALA
-
-**Gambar header:** Kamar gelap dengan teks:
-
 > Jurnal
 > Menjadi 20
 > Semakin bertambah tua, semakin sadar saya kalauu...
 > Manggalaph
-
-**Judul:** MENJADI 20
-
-**Kategori:** JOURNAL; REMINDER
 
 Setelah satu bulan berumur 20 tahun,
 Gue semakin sadar bahwa

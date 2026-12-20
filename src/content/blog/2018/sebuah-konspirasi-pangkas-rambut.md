@@ -10,11 +10,6 @@ tags:
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
-**Tanggal terlihat:** `27 JULI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL; CHALLENGE, OPINI, RANDOM  
-**Komentar:** TINGGALKAN KOMENTAR
-
 > “Rambut adalah Mahkota”
 
 Banyak orang yang setuju dengan kalimat diatas, saya yakin kamu adalah salah satunya. Betul kan ? *Tapi,* Saya tidak setuju dengan kalimat diatas.
@@ -54,7 +49,5 @@ Seperti Pangkas Rambut di dekat rumah gue, ada beberapa Pangkas Rambut yang nama
 Kalau Iya berarti keluarga mereka solid ya, fokus ke bisnis yang sama, tinggal di kota yang sama, Cuma tempat pangkasnya jauh-jauhan dikit, tapi kalau malem pulangnya ke satu rumah juga. Ini kan klise juga[TERPOTONG] teknik mereka sehingga meskipun ada persaingan, tetapi uang yang masuk akan selalu kembali ke mereka. Menurut istilah ekonomi, ini disebut memonopoli pasar, eh tapi kan ada persaingan. Berarti ini disebut[TERPOTONG]
 
 *Kalau Pangkas Rambut di kotamu bagaimana ?*
-
-**[GAMBAR HEADER BERIKUTNYA: `Sebuah Cerita Sepenggal Horror Untukmu`]**
 
 ---
