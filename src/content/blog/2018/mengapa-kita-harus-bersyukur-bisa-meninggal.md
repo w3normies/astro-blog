@@ -1,21 +1,15 @@
 ---
 author: MANGGALA
 pubDatetime: 2018-06-10
-title: "Mengapa Kita harus Bersyukur bisa Meninggal ?"
+title: Mengapa Kita harus Bersyukur bisa Meninggal ?
 slug: mengapa-kita-harus-bersyukur-bisa-meninggal
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
-description: Arsip transkrip; bagian terpotong dipertahankan.
+description: Catatan dari perayaan Waisak 2018 soal kematian, tujuan hidup, dan menghargai waktu.
 ---
-
-**Tanggal terlihat:** `10 JUNI 2018 11 AGUSTUS 2019`  
-**Byline:** MANGGALA  
-**Kategori/tag:** JOURNAL  
-**Komentar:** TINGGALKAN KOMENTAR
-
-**[Gambar di awal artikel terlihat rusak/tidak termuat.]**
+![Header arsip “Mengapa Kita harus Bersyukur bisa Meninggal ?”, dengan foto dan judul asli](/assets/archive-header-bersyukur-bisa-meninggal.jpg)
 
 Siapa yang tidak takut dengan kematian ? Saya yakin kamu takut. Layaknya mayoritas manusia di Bumi, kematian menjadi salah satu hal yang paling ditakuti. Tapi, perlukah kita sebegitu takutnya dengan ke[TERPOTONG]
 
@@ -52,7 +46,3 @@ Banyak hal yang saya lupa dalam acara kemarin, maklum saya manusia yang bisa lup
 Kamu bisa membaca kelanjutannya dengan membeli karyanya, menghormati dan menghargai sebuah karya juga bagian dari menghargai hidup.
 
 Saya Setuju dengan apa yang Fersa Besari tulis dalam bukunya, semua momen satu kali ini membuat kematian dan kehidupan seharusnya membuat kita menghargai waktu dan terus menerus belajar memperb[TERPOTONG]
-
-**[GAMBAR HEADER BERIKUTNYA: `JOURNAL Mengapa harus Manggala ? Apalah arti sebuah nama.`]**
-
----
