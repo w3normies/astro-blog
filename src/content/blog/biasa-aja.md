@@ -1,14 +1,14 @@
 ---
 author: MANGGALA
 pubDatetime: 2019-05-31
-title: "BIASA AJA"
+title: BIASA AJA
 slug: biasa-aja
 featured: false
 draft: true
-tags: []
+tags:
+  - JOURNAL
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
-
 **Tanggal yang terlihat:** `31 MEI 2019 11 AGUSTUS 2019` `[tanggal tampak menyatu/duplikat pada export]`
 
 **Byline:** by MANGGALA
