@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "JOURNAL"
+  - "2020"
 description: "Rasanya baru kemarin kenalan perihal nama. Masih inget gak siapa saya ?"
 ---
 

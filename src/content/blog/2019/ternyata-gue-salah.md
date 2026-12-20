@@ -5,7 +5,9 @@ title: "TERNYATA GUE SALAH"
 slug: ternyata-gue-salah
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Yang membedakan sekolah dengan kehidupan, kalau di sekolah kita belajar lalu diuji, dalam hidup kita diuji lalu belajar. Ternyata gue salah pikir selama…"
 ---
 

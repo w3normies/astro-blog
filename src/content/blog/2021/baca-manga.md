@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "TAK BERKATEGORI"
+  - "2021"
 description: "Padahal selalu nasihatin orang lain buat gak kebanyakan baca manga, karena itu cuma menghabiskan waktu. Sejauh ini, kayanya gue udah baca lebih dari 100"
 ---
 

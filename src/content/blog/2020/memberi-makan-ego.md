@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2020"
 description: "Di tengah pandemi kaya gini, gue sadar berdiam diri dan tidak pulang merupakan salah satu bentuk ego buat gue pribadi. Gue memberi makannya setiap hari…"
 ---
 

@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "Ada hening sejenak, Ibu penjaga warung nasi bingung, temen gue bingung, gue mikir sejenak. Ya, tawa langsung pecah. Untuk pertama kali dalam hidup gue…"
 ---
 

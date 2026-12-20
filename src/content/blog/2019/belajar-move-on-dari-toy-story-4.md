@@ -5,7 +5,9 @@ title: "Belajar Move On dari Toy Story 4"
 slug: belajar-move-on-dari-toy-story-4
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Dalam tulisan ini gue bakal lanjutin apa yang terbengkalai dua bulan lalu, perihal perpisahan, yang terngiang kembali setelah menonton film ini…"
 ---
 

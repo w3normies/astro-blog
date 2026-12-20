@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Kata-kata ini tiba-tiba muncul beberapa detik setelah momen itu terjadi. Setelahnya entah mengapa saya menjadi lebih bahagia, belajar uas menjadi tidak…"
 ---
 

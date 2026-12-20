@@ -5,7 +5,9 @@ title: "Donor Darah #tapibolehdicoba"
 slug: donor-darah-tapibolehdicoba
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Setelah 20 tahun hidup, akhirnya gue berani untuk melakukan kegiatan yang hanya bisa dilakukan orang dewasa yaitu donor darah. Kegiatan yang seharusnya…"
 ---
 

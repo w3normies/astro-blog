@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "Kamu percaya gak yang kita butuhkan itu saat ini sebenarnya adalah spasi di antara kata sehingga kita bisa memahami ny dengan lebih mudah, begitu juga…"
 ---
 

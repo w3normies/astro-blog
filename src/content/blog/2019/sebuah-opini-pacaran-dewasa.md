@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Itulah salah satu dialog favorit yang selalu diucapkan Nyokap setiap gue berbuat kesalahan dan itu menyangkut dengan status ke-dewasa-an gue. Yang gue…"
 ---
 

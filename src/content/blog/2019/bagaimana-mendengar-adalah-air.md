@@ -5,7 +5,9 @@ title: "Bagaimana Mendengar adalah Air ?"
 slug: bagaimana-mendengar-adalah-air
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "DIAM = EMAS, tapi MENDENGARKAN = AIR Masih ingat dengan kata-kata ini ?"
 ---
 

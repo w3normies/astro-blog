@@ -10,6 +10,7 @@ tags:
   - DIAN-SASTRO
   - LOVE
   - SENDIRI
+  - "2020"
 description: "Siapa bilang sendirian, kamu gak lihat nih di samping aku sekarang ada siapa ? Ada bayanganku sendiri"
 ---
 

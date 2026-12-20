@@ -5,7 +5,9 @@ title: "KOSONG"
 slug: kosong
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Wajarkah bila merasa hampa di tengah keramaian ? Wajarkah bila merasa sendiri di tengah keramaian ? Wajarkah bila merasa sedih di tengah keramaian ?…"
 ---
 

@@ -5,7 +5,9 @@ title: "PERJALANAN 1.0 : ARTI SEBUAH NAMA"
 slug: perjalanan-1-0-arti-sebuah-nama
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Orang pertama yang menarik perhatiannya di kereta sore itu adalah seorang pemadam kebakaran. Bapak ini berjalan dengan bantuan tongkat, namanya pak…"
 ---
 

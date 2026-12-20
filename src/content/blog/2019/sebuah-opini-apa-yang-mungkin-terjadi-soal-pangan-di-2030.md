@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Apa yang ada dipikiran kamu ketika mendengar pangan ? Pasti Makanan."
 ---
 

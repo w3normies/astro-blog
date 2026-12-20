@@ -5,7 +5,9 @@ title: "SELAMAT KAMU BARU SAJA MENINGGAL"
 slug: selamat-kamu-baru-saja-meninggal
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Gimana kalau tiba-tiba kamu mendengar kalimat itu ? Gimana perasaanmu ?"
 ---
 

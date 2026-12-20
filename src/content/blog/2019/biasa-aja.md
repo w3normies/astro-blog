@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Manusia lahir sebagai makhluk yang menjunjung tinggi perasaan. Sebagian Manusia. Kita suka menggunakan perasaan dalam merespon fenomena sehari-hari. Coba…"
 ---
 

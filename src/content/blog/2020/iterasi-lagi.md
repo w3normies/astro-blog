@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2020"
 description: "Masih ingat dengan pos tentang kalkulus ? Kalau belum coba baca lagi deh soalnya ini lanjutannya. Kalau udah baru kamu boleh lanjut baca [...]"
 ---
 

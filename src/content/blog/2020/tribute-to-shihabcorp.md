@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "HERO"
+  - "2020"
 description: "Hmmmm bingung mulai dari mana ceritanya."
 ---
 

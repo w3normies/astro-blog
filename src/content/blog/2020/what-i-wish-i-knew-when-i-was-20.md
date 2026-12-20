@@ -9,6 +9,7 @@ tags:
   - JOURNAL
   - BUKU
   - REKOMENDASI
+  - "2020"
 description: "Apakah dengan judul seperti itu membuat gue terlihat tua ? Sepertinya tidak ya, tidak ada yang peduli."
 ---
 

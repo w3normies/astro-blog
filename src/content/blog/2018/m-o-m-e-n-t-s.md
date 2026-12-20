@@ -8,6 +8,7 @@ draft: true
 tags:
   - JOURNAL
   - REMINDER
+  - "2018"
 description: Ajakan membuat "moment", dua kubu besar berdasarkan moment, dan kubu kecil tempat gue berada.
 ---
 

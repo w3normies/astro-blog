@@ -8,6 +8,7 @@ draft: true
 tags:
   - HERO
   - JOURNAL
+  - "2020"
 description: "Kemarin ada yang pergi, namun tak kembali lagi. Katanya tak akan lama, tapi dia membawa semua kebaikan bersamanya. Tidak semuanya deh, ia berikan padaku…"
 ---
 

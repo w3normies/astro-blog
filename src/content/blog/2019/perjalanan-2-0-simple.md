@@ -5,7 +5,9 @@ title: "PERJALANAN 2.0 : SIMPLE"
 slug: perjalanan-2-0-simple
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Kami baru saja selesai mengerjakan quiz mata kuliah pengantar matematika siang ini tepat sebelum istirahat di hari jumat. Baik dia atau saya sama-sama…"
 ---
 

@@ -5,7 +5,9 @@ title: "MELUPAKAN & DILUPAKAN"
 slug: melupakan-dilupakan
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Malam ini pada sebuah acara budaya tahunan orang cina benteng, ada suara dari belakang yang berbunyi"
 ---
 

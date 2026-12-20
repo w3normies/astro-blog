@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "TAK BERKATEGORI"
+  - "2020"
 description: "Itu yang gue pikirkan ketika merapikan berkas dan foto-foto semasa SMK, ada perasaan rindu dan nostalgia, ada perasaan sedih juga karena selalu malas"
 ---
 

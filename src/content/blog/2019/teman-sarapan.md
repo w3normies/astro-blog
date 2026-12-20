@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Sarapan menjadi salah satu kebiasaan baik yang sedang gue bangun saat ini. Meskipun menu makanannya tidak bisa dibilang baik untuk kesehatan. Tapi sarapan…"
 ---
 

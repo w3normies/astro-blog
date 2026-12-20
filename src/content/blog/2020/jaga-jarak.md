@@ -1,4 +1,4 @@
-﻿---
+---
 author: MANGGALA
 pubDatetime: 2020-06-01
 title: "Jaga Jarak"
@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2020"
 description: Refleksi tentang jarak fisik dan emosional. Bagian terpotong dipertahankan.
 ---
 

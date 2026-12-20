@@ -5,7 +5,9 @@ title: "Terus apa ?"
 slug: terus-apa
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2020"
 description: Post pendek dari arsip; bagian terpotong dipertahankan sesuai transkrip.
 ---
 

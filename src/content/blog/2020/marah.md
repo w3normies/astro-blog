@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2020"
 description: Refleksi tentang marah sendirian, menghakimi orang lain, dan bercermin pada diri sendiri.
 ---
 

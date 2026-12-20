@@ -5,7 +5,9 @@ title: "HARI MINGGU"
 slug: hari-minggu
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Draf arsip; isi artikel belum ditemukan pada sumber."
 ---
 

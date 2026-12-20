@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Pagi ini tiba-tiba ada yang datang menghampiri dan bertanya"
 ---
 

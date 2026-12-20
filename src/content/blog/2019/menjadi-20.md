@@ -5,7 +5,9 @@ title: "MENJADI 20"
 slug: menjadi-20
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Setelah satu bulan berumur 20 tahun, Gue semakin sadar bahwa “Waktu cepet banget berlalu” Perasaan baru berganti hari Minggu dan sekarang sudah tiba di…"
 ---
 

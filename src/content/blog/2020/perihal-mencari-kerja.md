@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "TAK BERKATEGORI"
+  - "2020"
 description: "Sebenarnya gue gak pernah kepikiran buat kerja, pengalaman 3 bulan waktu PKL dan rangkaian keputusan yang gue buat membawa gue ke titik berpikir buat apa"
 ---
 

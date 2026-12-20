@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "JOURNAL"
+  - "2020"
 description: "Banyak orang hebat mati awal tahun ini, tidak hanya mereka yang jauh, mereka yang dekat juga pergi tak kembali. Semakin menyayat hati karena menyadari"
 ---
 

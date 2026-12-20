@@ -5,7 +5,9 @@ title: "0 : Garis Mula"
 slug: 0-garis-mula
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Ini bukan cerita soal seorang yang menginspirasi, bukan cerita kegagalan ataupun cerita kesuksesan. Yang pasti bukan cerita cinta-cintaan. Ini cerita…"
 ---
 

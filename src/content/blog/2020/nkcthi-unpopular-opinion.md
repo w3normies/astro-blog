@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "JOURNAL"
+  - "2020"
 description: "NKCTHI: Nanti Kita Cerita Tentang Hari Ini sudah menjadi perbincangan cukup lama, mulai dari konten dengan storytelling yang unik, penyampaian yang"
 ---
 

@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Balada ya bukan Balado. Tenang ini bukan typo, bukan juga salah kaya post ini ."
 ---
 

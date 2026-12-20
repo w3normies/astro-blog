@@ -5,7 +5,9 @@ title: "LUPA MEMBUMI"
 slug: lupa-membumi
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Setelah lebih dari 40 hari di desa, merasa bekerja lebih keras, merasa dibutuhkan, menjadi sombong, menjadi angkuh, merasa paling dibutuhkan. Namun."
 ---
 

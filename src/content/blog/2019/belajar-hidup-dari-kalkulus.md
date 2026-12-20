@@ -5,7 +5,9 @@ title: "BELAJAR HIDUP DARI KALKULUS"
 slug: belajar-hidup-dari-kalkulus
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Kalkulus (n) adalah mata kuliah dengan kesulitan tingkat tinggi bagi kamu yang sudah muak dengan matematika. Khususnya mahasiswa IPergol tingkat satu."
 ---
 

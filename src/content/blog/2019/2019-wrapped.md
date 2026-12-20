@@ -5,7 +5,9 @@ title: "2019 Wrapped"
 slug: 2019-wrapped
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "It has been a great year for me personally."
 ---
 

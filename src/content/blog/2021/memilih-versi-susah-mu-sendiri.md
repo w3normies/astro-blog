@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "TAK BERKATEGORI"
+  - "2021"
 description: "Padahal versi bahasa inggrisnya lebih keren dan enak dibaca, “Choose your hard.”"
 ---
 

@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "JOURNAL"
+  - "2021"
 description: "Tahun 2020 udah penuh kejutan banget. Walau ada beberapa penyesalan, tahun ini mengingatkan bahwa gue sebenarnya masih punya segudang yang perlu"
 ---
 

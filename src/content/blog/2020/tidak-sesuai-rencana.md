@@ -8,6 +8,7 @@ draft: true
 tags:
   - "JOURNAL"
   - "REMINDER"
+  - "2020"
 description: "Tiba-tiba terlintas pertanyaan saat wawancara organisasi di tahun pertama kuliah. Entah mengapa, rasanya sangat membekas, hanya pertanyaan itu yang gue"
 ---
 

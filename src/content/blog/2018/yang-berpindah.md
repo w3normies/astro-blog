@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "Tak ada yang abadi, semua berubah, semua bergerak, semua berpindah. Katanya tidak ada yang hilang, semua hanya berpindah, tidak berada di tempat…"
 ---
 

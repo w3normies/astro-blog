@@ -8,6 +8,7 @@ draft: true
 tags:
   - CERITA
   - JOURNAL
+  - "2020"
 description: "Sudah 2 hari sejak terakhir bertemu dengannya, diantara padat dan sesaknya gerbong nomor dua di jam pulang kerja, mata kami bertemu melalui celah punggung…"
 ---
 

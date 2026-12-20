@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "JOURNAL"
+  - "2021"
 description: "Memang ya memang! Energi gak bisa bohong dan tetap ada. Seperti hukum kekekalan energi yang menyatakan bahwa energi tidak bisa diciptakan atau"
 ---
 

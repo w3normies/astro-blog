@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "TAK BERKATEGORI"
+  - "2021"
 description: "Ada kesempatan 2 bulan merantau lagi setelah sekian lama di dalam rumah membatu ditambah program yang sangat menantang membuat semua proses ini jadi"
 ---
 

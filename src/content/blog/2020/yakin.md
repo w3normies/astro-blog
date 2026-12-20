@@ -8,6 +8,7 @@ draft: true
 tags:
   - JOURNAL
   - REMINDER
+  - "2020"
 description: Pertanyaan-pertanyaan yang sama, dan pengingat untuk memaksimalkan saat ini.
 ---
 

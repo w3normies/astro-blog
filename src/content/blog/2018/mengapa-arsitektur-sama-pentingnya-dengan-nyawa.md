@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "Saya yakin diantara para pembaca tulisan ini yang jumlahnya tidak sampai seratus, pasti ada satu diantara kalian yang pernah ingin menjadi arsitek."
 ---
 

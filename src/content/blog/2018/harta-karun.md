@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "Itu penggalan lirik di lagu Keluarga Cemara yang jadi ost series Keluarga Cemara yang sangat legendaris. Menurut gue penggalan lirik lagu itu ada benarnya…"
 ---
 

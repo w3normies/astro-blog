@@ -7,6 +7,7 @@ featured: false
 draft: false
 tags:
   - JOURNAL
+  - "2018"
 description: "Kamu pasti tau dan sering mendengar fakta diatas, terutama saat mendekati bulan puasa. Tagline ini adalah favoritnya Ponari Sweet."
 ---
 ![Header arsip “Mengapa Air Putih tidak Berwarna Putih ?”, dengan foto dan judul asli](/assets/archive-header-mengapa-air-putih.jpg)

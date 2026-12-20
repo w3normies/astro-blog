@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2020"
 description: "Satu hal yang perlu dimiliki seorang milenial adalah persisten."
 ---
 

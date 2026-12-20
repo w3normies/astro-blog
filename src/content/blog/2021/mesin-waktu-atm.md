@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "TAK BERKATEGORI"
+  - "2021"
 description: "Time flies so fast, well sometimes too fast when you’re an unemployment adult."
 ---
 

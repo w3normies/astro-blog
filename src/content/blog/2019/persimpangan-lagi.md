@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Tahun 2018 jelas memberi banyak pelajaran buat gue pribadi, tahun itu memberi banyak peluang, banyak kesempatan, banyak ilmu baru, beberapa pertemanan…"
 ---
 

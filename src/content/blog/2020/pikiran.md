@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "CERITA"
+  - "2020"
 description: "Pagi ini luar biasa, sudah lama rasanya bersua dengan driver ojol. Manggala yang antusias dan optimis akhirnya keluar lagi mengambil alih pembicaraan,"
 ---
 

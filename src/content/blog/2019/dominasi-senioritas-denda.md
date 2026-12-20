@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Mendominasi, merupakan salah satu naluri bawaan manusia. Sejak jaman manusia masih hobi menggambar di dalam goa, umat manusia sudah mulai mendominasi…"
 ---
 

@@ -5,7 +5,9 @@ title: "Haikyuu Life Lesson"
 slug: haikyuu-life-lesson
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2020"
 description: "Draf arsip; isi artikel belum ditemukan pada sumber."
 ---
 

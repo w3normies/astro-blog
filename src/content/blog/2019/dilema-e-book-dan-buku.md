@@ -5,7 +5,9 @@ title: "Dilema E-book dan Buku"
 slug: dilema-e-book-dan-buku
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Jengjengjengjeng. Waktunya Menyelesaikan Draf-draf pos terbengkalai. (fight) Judulnya sudah ada sejak 26 Agustus 2018. Sudah satu tahun lebih, hehehe."
 ---
 

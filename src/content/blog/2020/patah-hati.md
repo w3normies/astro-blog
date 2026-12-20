@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - "TAK BERKATEGORI"
+  - "2020"
 description: "Bukan perihal romansa. Bukan perihal asmara. Bukan perihal cinta."
 ---
 

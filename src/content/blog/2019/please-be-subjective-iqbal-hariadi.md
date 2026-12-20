@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Belakangan ini, saya lagi “keranjingan” dengan podcastnya Bang Iqbal Hariadi. Pertama kali saya dengar judulnya aja, ada gejolak di pikiran."
 ---
 

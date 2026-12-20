@@ -10,6 +10,7 @@ tags:
   - ANIME
   - BUDAYA
   - JEPANG
+  - "2020"
 description: "Pasti, ini pasti, dulu waktu sekolah pernah diajarin tentang siklus air, suatu kesatuan sistem ajaib yang bikin bumi kita gak bakal kekurangan air. Tapi…"
 ---
 

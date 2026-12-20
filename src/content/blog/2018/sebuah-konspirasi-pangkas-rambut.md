@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "Banyak orang yang setuju dengan kalimat diatas, saya yakin kamu adalah salah satunya. Betul kan ? Tapi, Saya tidak setuju dengan kalimat diatas."
 ---
 

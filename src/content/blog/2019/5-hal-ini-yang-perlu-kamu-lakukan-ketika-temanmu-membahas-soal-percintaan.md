@@ -5,7 +5,9 @@ title: "5 HAL INI YANG PERLU KAMU LAKUKAN ketika temanmu membahas soal percintaa
 slug: 5-hal-ini-yang-perlu-kamu-lakukan-ketika-temanmu-membahas-soal-percintaan
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Percintaan adalah menjadi topik yang selalu hangat dibicarakan, dari jaman Adam dan Hawa sampai saat ini, isu percintaan selalu punya ruangnya tersendiri…"
 ---
 

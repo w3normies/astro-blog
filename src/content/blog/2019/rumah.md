@@ -5,7 +5,9 @@ title: "RUMAH"
 slug: rumah
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Tulisan ini sudah tersimpan sejak 12 Agustus 2018 dalam draft gue. Saat itu gue selalu merasa momentumnya belum ada dan kontennya belum pas. Akhirnya pos…"
 ---
 

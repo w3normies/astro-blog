@@ -8,6 +8,7 @@ draft: true
 tags:
   - HERO
   - JOURNAL
+  - "2020"
 description: "Kalau 2020 adalah George Foreman. Kita adalah Muhammad Ali. 31 Desember adalah ronde 8."
 ---
 

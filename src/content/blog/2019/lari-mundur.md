@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Sudah empat tahun berlalu, dan gue masih belum bisa keluar dari zona ini. Hari ini dan empat tahun lalu gue melakukan hal yang sama."
 ---
 

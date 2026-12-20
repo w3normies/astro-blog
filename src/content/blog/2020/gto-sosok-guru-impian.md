@@ -9,6 +9,7 @@ tags:
   - "JOURNAL"
   - "DRAMA"
   - "REKOMENDASI"
+  - "2020"
 description: "GTO atau Great Teacher Onizuka adalah judul yang manga karya Tooru Fujisawa yang dijadikan anime dan drama (bahkan sampai di remake). GTO adalah seri"
 ---
 

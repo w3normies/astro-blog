@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2020"
 description: "Kamu pasti tanpa sadar pernah atau bahkan sering melakukan hal ini, \"melabeli\" apapun itu."
 ---
 

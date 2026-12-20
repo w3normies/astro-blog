@@ -10,6 +10,7 @@ tags:
   - "ANIME"
   - "REKOMENDASI"
   - "REMINDER"
+  - "2021"
 description: "Apakah judulnya cukup clickbait ?"
 ---
 

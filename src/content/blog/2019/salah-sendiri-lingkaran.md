@@ -5,7 +5,9 @@ title: "SALAH (SENDIRI) LINGKARAN"
 slug: salah-sendiri-lingkaran
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Zona Nyaman – Zona Terlalu Nyaman – Zona Ilusi Nyaman."
 ---
 

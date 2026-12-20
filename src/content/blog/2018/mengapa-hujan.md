@@ -7,6 +7,7 @@ featured: false
 draft: false
 tags:
   - JOURNAL
+  - "2018"
 description: "Itu salah satu bait dari puisi berjudul “Hujan Bulan Juni” karya Maestro Sapardi Djoko Damono yang menurut opini saya soal cinta diam-diam, tapi ini hanya…"
 ---
 ![Header arsip “Mengapa Hujan ?”, dengan foto dan judul asli](/assets/archive-header-mengapa-hujan.jpg)

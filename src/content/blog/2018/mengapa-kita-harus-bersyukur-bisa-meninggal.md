@@ -7,6 +7,7 @@ featured: false
 draft: false
 tags:
   - JOURNAL
+  - "2018"
 description: Catatan dari perayaan Waisak 2018 soal kematian, tujuan hidup, dan menghargai waktu.
 ---
 ![Header arsip “Mengapa Kita harus Bersyukur bisa Meninggal ?”, dengan foto dan judul asli](/assets/archive-header-bersyukur-bisa-meninggal.jpg)

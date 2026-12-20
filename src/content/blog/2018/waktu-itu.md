@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "Orang bilang waktu = uang. Tapi ada yang bilang juga kita harus berkelana, karena uang bisa didapatkan kembali tetapi waktu tidak. Ada juga bilang kalau…"
 ---
 

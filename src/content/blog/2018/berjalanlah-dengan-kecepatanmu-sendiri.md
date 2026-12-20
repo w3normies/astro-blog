@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2018"
 description: "“Berjalan dengan kecepatanmu sendiri !” sudah seharusnya menjadi salah satu petuah yang harusnya lebih sering diterapkan saat ini. Karena"
 ---
 

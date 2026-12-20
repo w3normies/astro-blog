@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Kalimat ini mengusik gue sehari-harian. Bukan karena gue gak tau artinya."
 ---
 

@@ -9,6 +9,7 @@ featured: false
 draft: false
 tags:
   - JOURNAL
+  - "2018"
 description: >-
   Post pertama: perkenalan nama Manggala, dari kutipan "Apalah arti sebuah nama
   ?" sampai arti "manggala" di KBBI.

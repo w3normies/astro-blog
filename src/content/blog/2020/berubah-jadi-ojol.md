@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - TAK-BERKATEGORI
+  - "2020"
 description: "Dunia berubah cepat, sangat cepat. Dulu gak pernah berpikir dan menyangka kalau akan ada satu strata sosial baru dalam masyarakat. Tulisan ini dibuat…"
 ---
 

@@ -5,7 +5,9 @@ title: "TERAKHIR"
 slug: terakhir
 featured: false
 draft: true
-tags: []
+
+tags:
+  - "2019"
 description: "Kata “Terakhir” ini semakin bertambah usia, semakin jadi terasa maknanya. Seperti kata “Uang”, semakin bertambah usia, semakin terasa bermaknanya. Apalagi…"
 ---
 

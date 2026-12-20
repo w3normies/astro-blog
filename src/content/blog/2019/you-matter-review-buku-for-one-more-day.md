@@ -7,6 +7,7 @@ featured: false
 draft: true
 tags:
   - JOURNAL
+  - "2019"
 description: "Belum lama ini gue membaca buku berjudul “For One More Day” karyanya Mitch Albom. Ini adalah buku ketiga karya Mitch Albom yang menjadi suka sama gaya dan…"
 ---
 
