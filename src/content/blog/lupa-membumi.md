@@ -5,7 +5,7 @@ title: "LUPA MEMBUMI"
 slug: lupa-membumi
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

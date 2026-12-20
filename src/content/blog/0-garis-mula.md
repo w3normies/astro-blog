@@ -5,7 +5,7 @@ title: "0 : Garis Mula"
 slug: 0-garis-mula
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

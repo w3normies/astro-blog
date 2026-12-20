@@ -5,7 +5,7 @@ title: "SELAMAT KAMU BARU SAJA MENINGGAL"
 slug: selamat-kamu-baru-saja-meninggal
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

@@ -5,7 +5,7 @@ title: "2019 Wrapped"
 slug: 2019-wrapped
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

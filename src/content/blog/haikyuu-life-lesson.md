@@ -5,7 +5,7 @@ title: "Haikyuu Life Lesson"
 slug: haikyuu-life-lesson
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

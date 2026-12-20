@@ -5,7 +5,7 @@ title: "PERJALANAN 3.0 : Belajar"
 slug: perjalanan-3-0-belajar
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

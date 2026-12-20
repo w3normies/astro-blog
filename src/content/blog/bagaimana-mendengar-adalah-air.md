@@ -5,7 +5,7 @@ title: "Bagaimana Mendengar adalah Air ?"
 slug: bagaimana-mendengar-adalah-air
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

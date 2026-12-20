@@ -5,7 +5,7 @@ title: "Dilema E-book dan Buku"
 slug: dilema-e-book-dan-buku
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

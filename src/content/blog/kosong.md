@@ -5,7 +5,7 @@ title: "KOSONG"
 slug: kosong
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

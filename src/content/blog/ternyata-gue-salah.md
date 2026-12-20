@@ -5,7 +5,7 @@ title: "TERNYATA GUE SALAH"
 slug: ternyata-gue-salah
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

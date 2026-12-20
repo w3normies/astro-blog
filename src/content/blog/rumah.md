@@ -5,7 +5,7 @@ title: "RUMAH"
 slug: rumah
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

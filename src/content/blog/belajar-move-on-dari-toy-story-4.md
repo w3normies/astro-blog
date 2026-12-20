@@ -5,7 +5,7 @@ title: "Belajar Move On dari Toy Story 4"
 slug: belajar-move-on-dari-toy-story-4
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

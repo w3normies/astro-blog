@@ -5,7 +5,7 @@ title: "MENJADI 20"
 slug: menjadi-20
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

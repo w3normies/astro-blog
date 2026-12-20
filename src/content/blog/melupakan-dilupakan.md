@@ -5,7 +5,7 @@ title: "MELUPAKAN & DILUPAKAN"
 slug: melupakan-dilupakan
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

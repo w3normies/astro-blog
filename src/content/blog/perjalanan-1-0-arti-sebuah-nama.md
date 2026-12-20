@@ -5,7 +5,7 @@ title: "PERJALANAN 1.0 : ARTI SEBUAH NAMA"
 slug: perjalanan-1-0-arti-sebuah-nama
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

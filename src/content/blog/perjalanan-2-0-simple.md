@@ -1,11 +1,11 @@
-﻿---
+---
 author: MANGGALA
 pubDatetime: 2019-11-08
 title: "PERJALANAN 2.0 : SIMPLE"
 slug: perjalanan-2-0-simple
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

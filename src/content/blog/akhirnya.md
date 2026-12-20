@@ -5,7 +5,7 @@ title: "Akhirnya"
 slug: akhirnya
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 

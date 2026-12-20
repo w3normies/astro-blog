@@ -5,7 +5,7 @@ title: "BELAJAR HIDUP DARI KALKULUS"
 slug: belajar-hidup-dari-kalkulus
 featured: false
 draft: true
-tags:
+tags: []
 description: Arsip transkrip; bagian terpotong dipertahankan.
 ---
 
