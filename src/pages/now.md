@@ -1,6 +1,6 @@
 ---
 layout: ../layouts/AboutLayout.astro
-title: "Sekarang"
+title: "Now"
 nav: "now"
 ---
 
