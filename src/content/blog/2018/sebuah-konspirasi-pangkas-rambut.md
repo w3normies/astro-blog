@@ -4,12 +4,14 @@ pubDatetime: 2018-07-27
 title: "Sebuah Konspirasi Pangkas Rambut"
 slug: sebuah-konspirasi-pangkas-rambut
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Banyak orang yang setuju dengan kalimat diatas, saya yakin kamu adalah salah satunya. Betul kan ? Tapi, Saya tidak setuju dengan kalimat diatas."
 ---
+
+![Header arsip “Sebuah Konspirasi Pangkas Rambut”, foto interior pangkas rambut dengan judul asli](/assets/archive-header-sebuah-konspirasi-pangkas-rambut.jpg)
 
 > “Rambut adalah Mahkota”
 
