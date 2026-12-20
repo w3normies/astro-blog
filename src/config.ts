@@ -7,7 +7,7 @@ export const SITE: Site = {
   title: "Jurnal Mangga",
   ogImage: "/assets/archive-header-mengapa-harus-manggala-full.jpg",
   lightAndDarkMode: true,
-  postPerPage: 3,
+  postPerPage: 10,
   scheduledPostMargin: 15 * 60 * 1000, // 15 minutes
 };
 
