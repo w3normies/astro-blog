@@ -4,12 +4,14 @@ pubDatetime: 2018-08-14
 title: "Sepotong PR"
 slug: sepotong-pr
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Ada hening sejenak, Ibu penjaga warung nasi bingung, temen gue bingung, gue mikir sejenak. Ya, tawa langsung pecah. Untuk pertama kali dalam hidup gue…"
 ---
+
+![Header arsip post ini, tangan menulis di buku dengan judul asli](/assets/archive-header-sepotong-pr.jpg)
 
 ### Sepotong PR
 

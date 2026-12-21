@@ -4,12 +4,14 @@ pubDatetime: 2018-08-08
 title: "Waktu itu"
 slug: waktu-itu
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Orang bilang waktu = uang. Tapi ada yang bilang juga kita harus berkelana, karena uang bisa didapatkan kembali tetapi waktu tidak. Ada juga bilang kalau…"
 ---
+
+![Header arsip post ini, jam dinding dengan judul asli](/assets/archive-header-waktu-itu.jpg)
 
 Orang bilang **waktu = uang.**  
 Tapi ada yang bilang juga kita harus berkelana, karena uang bisa didapatkan kembali tetapi waktu tidak.  

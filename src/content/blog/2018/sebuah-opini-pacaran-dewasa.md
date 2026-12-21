@@ -4,12 +4,14 @@ pubDatetime: 2018-07-31
 title: "SEBUAH OPINI : PACARAN = DEWASA ?"
 slug: sebuah-opini-pacaran-dewasa
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Itulah salah satu dialog favorit yang selalu diucapkan Nyokap setiap gue berbuat kesalahan dan itu menyangkut dengan status ke-dewasa-an gue. Yang gue…"
 ---
+
+![Header arsip post ini, pasangan di taman dengan judul asli](/assets/archive-header-sebuah-opini-pacaran-dewasa.jpg)
 
 > “Kalau begini, kamu kapan dewasanya ? Makanya punya pacar sono !”
 
