@@ -4,12 +4,14 @@ pubDatetime: 2018-12-13
 title: "HARTA KARUN !"
 slug: harta-karun
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Itu penggalan lirik di lagu Keluarga Cemara yang jadi ost series Keluarga Cemara yang sangat legendaris. Menurut gue penggalan lirik lagu itu ada benarnya…"
 ---
+
+![Header arsip post ini, peta permainan harta karun dengan judul asli](/assets/archive-header-harta-karun.jpg)
 
 ### HARTA KARUN !
 

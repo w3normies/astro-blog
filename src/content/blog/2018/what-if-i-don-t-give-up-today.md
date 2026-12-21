@@ -4,12 +4,14 @@ pubDatetime: 2018-12-06
 title: "WHAT IF I DON’T GIVE UP TODAY ?"
 slug: what-if-i-don-t-give-up-today
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Kalimat ini mengusik gue sehari-harian. Bukan karena gue gak tau artinya."
 ---
+
+![Header arsip post ini, ruang kerja dengan topi dan peta dengan judul asli](/assets/archive-header-what-if-i-don-t-give-up-today.jpg)
 
 ### What If I Don’t Give Up Today ?
 

@@ -4,12 +4,14 @@ pubDatetime: 2018-12-21
 title: "SAYA MAU MAKAN…"
 slug: saya-mau-makan
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Setelah menyelesaikan 14 minggu semester ganjil, gue mengakhirinya dengan menikmati satu film anime yang sudah gue tonton live actionnya lebih dulu."
 ---
+
+![Header arsip post ini, karakter anime dengan judul asli](/assets/archive-header-saya-mau-makan.jpg)
 
 ### SAYA MAU MAKAN…
 
