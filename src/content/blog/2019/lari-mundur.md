@@ -4,12 +4,14 @@ pubDatetime: 2019-01-19
 title: "LARI MUNDUR"
 slug: lari-mundur
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2019"
 description: "Sudah empat tahun berlalu, dan gue masih belum bisa keluar dari zona ini. Hari ini dan empat tahun lalu gue melakukan hal yang sama."
 ---
+
+![Header arsip post ini, siluet pelari di awan dengan judul asli](/assets/archive-header-lari-mundur.jpg)
 
 > Jurnal
 > LARI MUNDUR

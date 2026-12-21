@@ -4,12 +4,14 @@ pubDatetime: 2019-02-06
 title: "BALADA CUCU TERTUA"
 slug: balada-cucu-tertua
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2019"
 description: "Balada ya bukan Balado. Tenang ini bukan typo, bukan juga salah kaya post ini ."
 ---
+
+![Header arsip post ini, mangkuk cilok dengan judul asli](/assets/archive-header-balada-cucu-tertua.jpg)
 
 > Jurnal
 > BALADA CUCU TERTUA

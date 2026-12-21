@@ -4,12 +4,14 @@ pubDatetime: 2019-01-24
 title: "PERSIMPANGAN (LAGI)"
 slug: persimpangan-lagi
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2019"
 description: "Tahun 2018 jelas memberi banyak pelajaran buat gue pribadi, tahun itu memberi banyak peluang, banyak kesempatan, banyak ilmu baru, beberapa pertemanan…"
 ---
+
+![Header arsip post ini, jalan kota hitam putih dengan judul asli](/assets/archive-header-persimpangan-lagi.jpg)
 
 > Jurnal
 > Persimpangan (LAGI)
