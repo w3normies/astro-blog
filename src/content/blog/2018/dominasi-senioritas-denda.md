@@ -4,12 +4,14 @@ pubDatetime: 2018-09-26
 title: "DOMINASI, SENIORITAS & DENDA"
 slug: dominasi-senioritas-denda
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Mendominasi, merupakan salah satu naluri bawaan manusia. Sejak jaman manusia masih hobi menggambar di dalam goa, umat manusia sudah mulai mendominasi…"
 ---
+
+![Header arsip post ini, kaki di atas gedung dengan judul asli](/assets/archive-header-dominasi-senioritas-denda.jpg)
 
 ### DOMINASI, SENIORITAS & DENDA
 

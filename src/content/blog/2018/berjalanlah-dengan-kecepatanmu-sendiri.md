@@ -4,12 +4,14 @@ pubDatetime: 2018-09-11
 title: "Berjalanlah dengan Kecepatanmu Sendiri"
 slug: berjalanlah-dengan-kecepatanmu-sendiri
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "“Berjalan dengan kecepatanmu sendiri !” sudah seharusnya menjadi salah satu petuah yang harusnya lebih sering diterapkan saat ini. Karena"
 ---
+
+![Header arsip post ini, pantai dan pegunungan dengan judul asli](/assets/archive-header-berjalanlah-dengan-kecepatanmu-sendiri.jpg)
 
 ### Berjalanlah dengan Kecepatanmu Sendiri
 

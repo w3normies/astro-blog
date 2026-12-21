@@ -4,7 +4,7 @@ pubDatetime: 2018-09-19
 title: M.O.M.E.N.T.S
 slug: m-o-m-e-n-t-s
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - REMINDER
