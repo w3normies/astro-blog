@@ -4,12 +4,14 @@ pubDatetime: 2018-07-16
 title: "Mengapa Diam Bukanlah Emas (lagi) ?"
 slug: mengapa-diam-bukanlah-emas-lagi
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Pasti banyak dari kalian yang sudah pernah dengar kata-kata diatas, atau bahkan sudah bosan mendengarnya, atau bahkan ada juga yang menjadikan hal ini…"
 ---
+
+![Header arsip post ini, foto gramofon dengan judul asli](/assets/archive-header-mengapa-diam-bukanlah-emas-lagi.jpg)
 
 > “Diam adalah Emas”
 

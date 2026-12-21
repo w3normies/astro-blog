@@ -4,12 +4,14 @@ pubDatetime: 2018-07-16
 title: "SEBUAH OPINI, “APA YANG MUNGKIN TERJADI SOAL PANGAN DI 2030 ?”"
 slug: sebuah-opini-apa-yang-mungkin-terjadi-soal-pangan-di-2030
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Apa yang ada dipikiran kamu ketika mendengar pangan ? Pasti Makanan."
 ---
+
+![Header arsip post ini, foto burger dengan judul asli](/assets/archive-header-sebuah-opini-apa-yang-mungkin-terjadi-soal-pangan-di-2030.jpg)
 
 Apa yang ada dipikiran kamu ketika mendengar pangan ? Pasti **Makanan.**
 

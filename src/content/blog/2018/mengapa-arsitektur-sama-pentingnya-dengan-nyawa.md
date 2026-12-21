@@ -4,12 +4,14 @@ pubDatetime: 2018-07-16
 title: "MENGAPA ARSITEKTUR SAMA PENTINGNYA DENGAN NYAWA ?"
 slug: mengapa-arsitektur-sama-pentingnya-dengan-nyawa
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Saya yakin diantara para pembaca tulisan ini yang jumlahnya tidak sampai seratus, pasti ada satu diantara kalian yang pernah ingin menjadi arsitek."
 ---
+
+![Header arsip post ini, foto gedung dengan judul asli](/assets/archive-header-mengapa-arsitektur-sama-pentingnya-dengan-nyawa.jpg)
 
 Saya yakin diantara para pembaca tulisan ini yang jumlahnya tidak sampai seratus, pasti ada satu diantara kalian yang pernah ingin menjadi arsitek.
 

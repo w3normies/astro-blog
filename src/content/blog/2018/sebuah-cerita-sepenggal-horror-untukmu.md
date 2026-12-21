@@ -4,12 +4,14 @@ pubDatetime: 2018-07-17
 title: "SEBUAH CERITA : SEPENGGAL HORROR UNTUKMU"
 slug: sebuah-cerita-sepenggal-horror-untukmu
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Itu adalah dua kata pertama yang akan saya tulis cukup besar untuk mengawali sebuah surat untuk kamu, teman-teman saya yang tidak gentar dan memiliki…"
 ---
+
+![Header arsip post ini, foto pintu jadul dengan judul asli](/assets/archive-header-sebuah-cerita-sepenggal-horror-untukmu.jpg)
 
 ### “SAYA IRI”
 
