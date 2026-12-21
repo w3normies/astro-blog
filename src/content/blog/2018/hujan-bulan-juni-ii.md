@@ -4,12 +4,14 @@ pubDatetime: 2018-07-01
 title: "Hujan Bulan Juni/ii"
 slug: hujan-bulan-juni-ii
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Kata-kata ini tiba-tiba muncul beberapa detik setelah momen itu terjadi. Setelahnya entah mengapa saya menjadi lebih bahagia, belajar uas menjadi tidak…"
 ---
+
+![Header arsip "Hujan Bulan Juni/ii", foto genangan hujan dengan judul asli](/assets/archive-header-hujan-bulan-juni-ii.jpg)
 
 > “Konspirasi Alam Semesta ?”
 
