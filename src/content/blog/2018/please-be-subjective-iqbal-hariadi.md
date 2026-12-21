@@ -4,12 +4,14 @@ pubDatetime: 2018-07-06
 title: "Please Be Subjective : Iqbal Hariadi"
 slug: please-be-subjective-iqbal-hariadi
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Belakangan ini, saya lagi “keranjingan” dengan podcastnya Bang Iqbal Hariadi. Pertama kali saya dengar judulnya aja, ada gejolak di pikiran."
 ---
+
+![Header arsip “Please Be Subjective : Iqbal Hariadi”, foto seseorang dengan headphone dan judul asli](/assets/archive-header-please-be-subjective.jpg)
 
 *[Please Be Subjective](https://open.spotify.com/show/2GP1siZn03i4sPCPLyxGst?si=v2ZYTIOETjPCpP_uZBDtg).*
 
