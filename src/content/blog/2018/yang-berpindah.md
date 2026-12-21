@@ -4,12 +4,14 @@ pubDatetime: 2018-10-28
 title: "YANG BERPINDAH"
 slug: yang-berpindah
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Tak ada yang abadi, semua berubah, semua bergerak, semua berpindah. Katanya tidak ada yang hilang, semua hanya berpindah, tidak berada di tempat…"
 ---
+
+![Header arsip post ini, tangan memegang kunci dengan judul asli](/assets/archive-header-yang-berpindah.jpg)
 
 ### YANG BERPINDAH
 

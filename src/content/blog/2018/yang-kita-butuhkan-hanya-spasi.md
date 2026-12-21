@@ -4,12 +4,14 @@ pubDatetime: 2018-10-14
 title: "YANG KITA BUTUHKAN HANYA [SPASI]"
 slug: yang-kita-butuhkan-hanya-spasi
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Kamu percaya gak yang kita butuhkan itu saat ini sebenarnya adalah spasi di antara kata sehingga kita bisa memahami ny dengan lebih mudah, begitu juga…"
 ---
+
+![Header arsip post ini, papan ketik dengan judul asli](/assets/archive-header-yang-kita-butuhkan-hanya-spasi.jpg)
 
 ### YANG KITA BUTUHKAN HANYA [SPASI]
 

@@ -4,12 +4,14 @@ pubDatetime: 2018-11-19
 title: "PERSIMPANGAN"
 slug: persimpangan
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2018"
 description: "Gue selalu lebih suka menganalogikan perpisahan sebagai sebuah persimpangan. Persimpangan adalah bagian dari jalan. Kadang kita bisa bertemu lagi dengan…"
 ---
+
+![Header arsip post ini, persimpangan jalan dari udara dengan judul asli](/assets/archive-header-persimpangan.jpg)
 
 ### PERSIMPANGAN
 
