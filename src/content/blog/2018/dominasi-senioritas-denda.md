@@ -1,13 +1,13 @@
 ---
 author: MANGGALA
-pubDatetime: 2019-01-01
+pubDatetime: 2018-09-26
 title: "DOMINASI, SENIORITAS & DENDA"
 slug: dominasi-senioritas-denda
 featured: false
 draft: true
 tags:
   - JOURNAL
-  - "2019"
+  - "2018"
 description: "Mendominasi, merupakan salah satu naluri bawaan manusia. Sejak jaman manusia masih hobi menggambar di dalam goa, umat manusia sudah mulai mendominasi…"
 ---
 

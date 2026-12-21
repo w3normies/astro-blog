@@ -1,13 +1,13 @@
 ---
 author: MANGGALA
-pubDatetime: 2019-01-01
+pubDatetime: 2018-07-01
 title: "Hujan Bulan Juni/ii"
 slug: hujan-bulan-juni-ii
 featured: false
 draft: true
 tags:
   - JOURNAL
-  - "2019"
+  - "2018"
 description: "Kata-kata ini tiba-tiba muncul beberapa detik setelah momen itu terjadi. Setelahnya entah mengapa saya menjadi lebih bahagia, belajar uas menjadi tidak…"
 ---
 

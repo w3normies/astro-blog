@@ -1,13 +1,13 @@
 ---
 author: MANGGALA
-pubDatetime: 2019-01-01
+pubDatetime: 2018-07-31
 title: "SEBUAH OPINI : PACARAN = DEWASA ?"
 slug: sebuah-opini-pacaran-dewasa
 featured: false
 draft: true
 tags:
   - JOURNAL
-  - "2019"
+  - "2018"
 description: "Itulah salah satu dialog favorit yang selalu diucapkan Nyokap setiap gue berbuat kesalahan dan itu menyangkut dengan status ke-dewasa-an gue. Yang gue…"
 ---
 
