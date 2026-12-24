@@ -4,7 +4,7 @@ pubDatetime: 2019-04-25
 title: "MENJADI 20"
 slug: menjadi-20
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
