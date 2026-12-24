@@ -4,7 +4,7 @@ pubDatetime: 2019-04-05
 title: "Bagaimana Mendengar adalah Air ?"
 slug: bagaimana-mendengar-adalah-air
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
