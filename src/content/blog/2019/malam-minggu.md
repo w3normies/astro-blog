@@ -4,7 +4,7 @@ pubDatetime: 2019-03-02
 title: "MALAM MINGGU"
 slug: malam-minggu
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2019"
