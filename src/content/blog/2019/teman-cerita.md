@@ -4,7 +4,7 @@ pubDatetime: 2019-02-17
 title: "TEMAN CERITA"
 slug: teman-cerita
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2019"
