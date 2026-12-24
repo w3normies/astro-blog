@@ -4,7 +4,7 @@ pubDatetime: 2019-04-24
 title: "BELAJAR HIDUP DARI KALKULUS"
 slug: belajar-hidup-dari-kalkulus
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
