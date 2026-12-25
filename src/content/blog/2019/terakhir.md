@@ -4,7 +4,7 @@ pubDatetime: 2019-05-30
 title: "TERAKHIR"
 slug: terakhir
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
