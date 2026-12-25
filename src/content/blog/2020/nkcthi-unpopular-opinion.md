@@ -11,6 +11,8 @@ tags:
 description: "NKCTHI: Nanti Kita Cerita Tentang Hari Ini sudah menjadi perbincangan cukup lama, mulai dari konten dengan storytelling yang unik, penyampaian yang"
 ---
 
+![Header arsip halaman 38](/assets/archive-screenshot-nkcthi-unpopular-opinion.jpg)
+
 NKCTHI: Nanti Kita Cerita Tentang Hari Ini sudah menjadi perbincangan cukup lama, mulai dari konten dengan storytelling yang unik, penyampaian yang berkarakter, serta community engagement yar[...] milenial dan punya instagram, kecil kemungkinan kamu gak tau NKCTHI. Setelah buku yang cetak ulang puluhan kali dalam satu tahun, NKCTHI akhirnya berpindah media ke layar lebar.
 
 Dan ini adalah pendapat gue soal film NKCTHI.

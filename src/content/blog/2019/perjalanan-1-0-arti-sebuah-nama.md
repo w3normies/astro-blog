@@ -11,6 +11,8 @@ tags:
 description: "Orang pertama yang menarik perhatiannya di kereta sore itu adalah seorang pemadam kebakaran. Bapak ini berjalan dengan bantuan tongkat, namanya pak…"
 ---
 
+![Header arsip halaman 50?51](/assets/archive-screenshot-perjalanan-1-0-arti-sebuah-nama.jpg)
+
 > Cerita
 > Arti Sebuah Nama
 > Journey 1.0

@@ -11,6 +11,8 @@ tags:
 description: "Zona Nyaman – Zona Terlalu Nyaman – Zona Ilusi Nyaman."
 ---
 
+![Header arsip halaman 60](/assets/archive-screenshot-salah-sendiri-lingkaran.jpg)
+
 > Jurnal
 > SALAH (SENDIRI) LINGKARAN
 > Lagian Kamu sih ! Sok-sokan

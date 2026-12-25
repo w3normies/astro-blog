@@ -11,6 +11,8 @@ tags:
 description: "Ini bukan cerita soal seorang yang menginspirasi, bukan cerita kegagalan ataupun cerita kesuksesan. Yang pasti bukan cerita cinta-cintaan. Ini cerita…"
 ---
 
+![Header arsip halaman 51](/assets/archive-screenshot-0-garis-mula.jpg)
+
 > Cerita
 > Garis Mula
 > Seri 0 : Sebuah Prolog

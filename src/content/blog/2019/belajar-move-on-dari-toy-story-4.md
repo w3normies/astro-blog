@@ -11,6 +11,8 @@ tags:
 description: "Dalam tulisan ini gue bakal lanjutin apa yang terbengkalai dua bulan lalu, perihal perpisahan, yang terngiang kembali setelah menonton film ini…"
 ---
 
+![Header arsip halaman 52?53](/assets/archive-screenshot-belajar-move-on-dari-toy-story-4.jpg)
+
 Dalam tulisan ini gue bakal lanjutin apa yang terbengkalai dua bulan lalu, perihal perpisahan, yang terngiang kembali setelah menonton film ini. Tulisannya seperti ini :
 
 “Perpisahan akan selalu menyakitkan.
