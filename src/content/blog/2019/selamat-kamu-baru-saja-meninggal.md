@@ -4,7 +4,7 @@ pubDatetime: 2019-05-26
 title: "SELAMAT KAMU BARU SAJA MENINGGAL"
 slug: selamat-kamu-baru-saja-meninggal
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
