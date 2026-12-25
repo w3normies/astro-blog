@@ -13,7 +13,7 @@ description: "Pagi ini luar biasa, sudah lama rasanya bersua dengan driver ojol.
 
 Pagi ini luar biasa, sudah lama rasanya bersua dengan driver ojol. Manggala yang antusias dan optimis akhirnya keluar lagi mengambil alih pembicaraan, rindu rasanya bertemu dengan Manggala dengan ver[...] ngobrol ngalor ngidul.
 
-Jadi hari ini setelah puluhan minggu mangkir dari kebutuhan spiritual yaitu beribadah, akhirnya beranikan diri. Tidak bersama seperti dulu memang, namun hanya berdua, naik angkot sudah tidak memungk[...]
+Jadi hari ini setelah puluhan minggu mangkir dari kebutuhan spiritual yaitu beribadah, akhirnya beranikan diri. Tidak bersama seperti dulu memang, namun hanya berdua, naik angkot sudah tidak memungk[...] 
 
 Gue lupa nama abang ojeknya, usianya 27 tahun, sudah punya anak dan istri, dia menikah karena merasa sudah cukup main-mainnya dan sudah merasa matang untuk itu, menikah di usia 24. Usia gue 20 tahun[...]
 

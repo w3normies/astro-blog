@@ -14,11 +14,11 @@ tags:
 description: "Siapa bilang sendirian, kamu gak lihat nih di samping aku sekarang ada siapa ? Ada bayanganku sendiri"
 ---
 
-Siapa bilang sendirian, kamu gak lihat nih di samping aku sekarang ada siapa ? _Ada bayanganku sendiri_
+Siapa bilang sendirian, kamu gak lihat nih di samping aku sekarang ada siapa ? *Ada bayanganku sendiri*
 
 Seorang teman pernah bilang kalau dia gak suka ditanya dengan pertanyaan gini sebagai pembuka sebuah percakapan. Gue akui kalau gue juga gak suka ditanyain hal ini karena gue sadar betul bahwa kata “se[...]”
 
-Gue dulu selalu berpikir bahwa berdiri sendiri di puncak adalah sebuah kebanggaan, sebuah prestasi, sebuah bukti. Tapi semakin bertambah usia malah semakin disadarkan bahwa kita manusia yang tidak bisa[...]
+Gue dulu selalu berpikir bahwa berdiri sendiri di puncak adalah sebuah kebanggaan, sebuah prestasi, sebuah bukti. Tapi semakin bertambah usia malah semakin disadarkan bahwa kita manusia yang tidak bisa[...] 
 
 Bukan berarti dulu gue gak punya temen, gue punya kok karena kita ketemu setiap hari di sekolah, dulu meski gak terlalu kenal bakal tetap saling sapa, tapi tidak lagi sekarang. Sepertinya memang proses m[...] yang terbatas. Beberapa teman memang perlu diprioritaskan.
 
@@ -33,14 +33,14 @@ Sendiri gapapa, asal jangan merasa sendirian, terus sedih, terus lupa bersyukur,
 ![Kolase langit dari arsip Sendirian Aja](/assets/archive-capture-sendirian-aja-surga.jpg)
 Oleh karena itu sadar bahwa kamu tidak sendirian bakalan banget membantu, sadar bahwa kamu itu manusia si makhluk sosial, kamu itu penting, kamu punya banyak orang yang bisa dimintai tolong, itulah gu[...]
 
-Gue gak tau bagaimana budaya negara lain menanggapi “sendiri” ini, tapi di Indonesia emang kampret aja, kesannya kalo kemana mana sendiri = hidup mengenaskan, kasihan, jelek. _Mungkin beberapa mem[...] bukan berarti kita berhak menghakimi orang lain juga._ Terus karena kita sendiri juga bukan berarti kita perlu mendengarkan omongan orang lain yang gak kita kenal.
+Gue gak tau bagaimana budaya negara lain menanggapi “sendiri” ini, tapi di Indonesia emang kampret aja, kesannya kalo kemana mana sendiri = hidup mengenaskan, kasihan, jelek. *Mungkin beberapa mem[...] bukan berarti kita berhak menghakimi orang lain juga.* Terus karena kita sendiri juga bukan berarti kita perlu mendengarkan omongan orang lain yang gak kita kenal.
 
 Hidup emang kaya gini, menjadi manusia dewasa rasanya memang perihal memilih, perihal prioritas, perihal berkata tidak terutama pada pendapat orang lain yang bahkan tidak kenal beserta segala macam jer[...]
 
 ![Kutipan Dian Sastro dari arsip Sendirian Aja](/assets/archive-capture-sendirian-aja-dian-sastro.jpg)
 Ini kalo kata Dian Sastro yang super cantik.
 
-“Bahagia itu caranya beragam, apapun kata orang lain.” _Hidup Aku, Kata Aku_
+“Bahagia itu caranya beragam, apapun kata orang lain.” *Hidup Aku, Kata Aku*
 
 ![Cuplikan meme dari arsip Sendirian Aja](/assets/archive-capture-sendirian-aja-meme.jpg)
 **“Sendirian aja ?**

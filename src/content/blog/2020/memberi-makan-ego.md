@@ -17,9 +17,10 @@ Tapi bukan berarti ego itu perlu kita buat kelaparan dan mati. Untuk kehidupan n
 
 Apalagi menjadi seorang laki-laki, yang kebutuhan dasarnya itu sandang, pangan, papan, dan ego. Dengan kadar ego yang pas, laki-laki bisa kasih kinerja lebih baik dan begitu sebaliknya kalau kurang atau ber[...]
 
-Ingat ketika pas, berarti butuh keseimbangan antara semua elemen. Ada istilah _quiet ego_ (https://blogs.scientificamerican.com/beautiful-minds/the-pressing-need-for-everyone-to-quiet-their-egos/) yang me[...]
+Ingat ketika pas, berarti butuh keseimbangan antara semua elemen. Ada istilah *quiet ego* (https://blogs.scientificamerican.com/beautiful-minds/the-pressing-need-for-everyone-to-quiet-their-egos/) yang me[...]
 
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-## ![Meme Drake dari arsip Memberi Makan Ego](/assets/archive-capture-memberi-makan-ego.jpg)
+![Meme Drake dari arsip Memberi Makan Ego](/assets/archive-capture-memberi-makan-ego.jpg)
+---

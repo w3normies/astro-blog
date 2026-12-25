@@ -18,15 +18,15 @@ Apakah judulnya cukup clickbait ?
 
 Kalau kamu mikir kaya gitu, itu juga hal yang pertama kali terlintas setelah gue tau arti dari judul seri ini. Mulai dari manga, anime dan adaptasi live action. Seri ini punya nama lain yaitu ERASED.
 
-_僕だけがいない街(Boku dake ga inai machi)_
+*僕だけがいない街(Boku dake ga inai machi)*
 
-Seri ini bercerita tentang pria berumur 28 tahun yang punya kemampuan unik bernama _"Revival"_ (versi anime) dan _"Rerun"_ (versi manga) dimana dia akan mengalami kejadian berulang sampai dia bertindak [...] anak kecil yang akan menyebrang dari truk yang pengemudinya mengalami serangan jantung.
+Seri ini bercerita tentang pria berumur 28 tahun yang punya kemampuan unik bernama *"Revival"* (versi anime) dan *"Rerun"* (versi manga) dimana dia akan mengalami kejadian berulang sampai dia bertindak [...] anak kecil yang akan menyebrang dari truk yang pengemudinya mengalami serangan jantung.
 
 Berkat kekuatan ini pula, dia berusaha menyelamatkan ibunya yang terbunuh oleh pembunuh berantai pada kasus 18 tahun ketika dirinya masih kelas 5 SD. Kekuatan ini membawanya kembali ke 18 tahun la[lu] [...] seumuran di kotanya.
 
 Singkat cerita, dia berhasil membatalkan 3 kasus pembunuhan namun harus dibayar dengan koma selama 15 tahun setelah dirinya dijatuhkan oleh si pembunuh dalam sungai es. Ingatannya hilang, namu[n] [...] menangkap pembunuhnya yang tak lain adalah wali kelasnya di kelas 5 SD.
 
-Meski versi manganya hanya memiliki 50 chapter dan hanya tayang dalam satu musim anime dengan 12 episode, cerita yang disampaikan tidak kehilangan isi dan tetap padat. Meski diakhir cerita, si pembunuh [...] manga si pembunuh ditangkap ketika camping, di anime pembunuh ditangkap setelah mencoba membunuh karakter utama di atap rumah sakit. Versi live action menghadirkan ending yang paling mengecewa[...] Jadi jangan berkespetasi ketika menikmati dari 3 platform berbeda, dinikmati saja karena ceritanya memang sebagus itu. Lebih tepat bila disebut sebagai ceritanya memang _se-relate_ itu dengan gue. Gue nonton [...] _karakter utamanya_.
+Meski versi manganya hanya memiliki 50 chapter dan hanya tayang dalam satu musim anime dengan 12 episode, cerita yang disampaikan tidak kehilangan isi dan tetap padat. Meski diakhir cerita, si pembunuh [...] manga si pembunuh ditangkap ketika camping, di anime pembunuh ditangkap setelah mencoba membunuh karakter utama di atap rumah sakit. Versi live action menghadirkan ending yang paling mengecewa[...] Jadi jangan berkespetasi ketika menikmati dari 3 platform berbeda, dinikmati saja karena ceritanya memang sebagus itu. Lebih tepat bila disebut sebagai ceritanya memang *se-relate* itu dengan gue. Gue nonton [...] *karakter utamanya*.
 
 Pantang menyerah, pura-pura sampai bisa, menghargai pertemanan, mengejar mimpi, sayang orang tua, dan masih banyak lagi.
 

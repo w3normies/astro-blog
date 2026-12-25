@@ -13,17 +13,17 @@ description: "Kalau 2020 adalah George Foreman. Kita adalah Muhammad Ali. 31 Des
 ---
 
 [EMBED Instagram: "View this post on Instagram" — post oleh pandji.pragiwaksono]
-_(https://www.instagram.com/p/B-wYBqFlNMM/?utm_source=ig_embed&utm_campaign=loading)_
+*(https://www.instagram.com/p/B-wYBqFlNMM/?utm_source=ig_embed&utm_campaign=loading)*
 
 Kalau 2020 adalah George Foreman. Kita adalah Muhammad Ali. 31 Desember adalah ronde 8.
 
-_[A post shared by pandji.pragiwaksono](https://www.instagram.com/pandji.pragiwaksono/?utm_source=ig_embed&utm_campaign=loading) (@pandji.pragiwaksono)_
+*[A post shared by pandji.pragiwaksono](https://www.instagram.com/pandji.pragiwaksono/?utm_source=ig_embed&utm_campaign=loading) (@pandji.pragiwaksono)*
 
 Mendengar kabar duka dari Glenn Fredly langsung membuat gue mengecek update terbaru dari Bang Pandji. Gue mengenal lebih jauh Glenn Fredly dari Bang Pandji, dari stand upnya pun penonton pasti t[...] semua stand upnya, pasti ada cerita tentang Glenn Fredly.
 
 Indonesia sedang berduka, mereka yang kehilangan anggota keluarga, mereka yang kehilangan teman, mereka yang kehilangan pekerjaan, mereka yang kehilangan penghasilan, dan masih banyak lagi. Tapi, g[ue] [...] menyakitkan.
 
-_I've been there._
+*I've been there.*
 
 Gue akan menulis blog saat ini, dengan segala pengetahuan dan pengalaman baru yang seru dan beraneka ragam tanpa orang ini, tanpa teman gue yang satu ini. Berteman dari kelas satu SD sampai SM[k] [...] banyaknya kenangan semasa SD, dengannya salah satu yang berkesan, tentang kerennya dia menjadi orang pertama yang bawa hp dengan tv ke sekolah, waktu itu gue masih pake esia. Tentang keberhasi[lan] [...] kepintaran yang rendah hati.
 
@@ -34,11 +34,11 @@ Masa SMK, walau sudah gak sekelas, kesamaan kita tetap sama, punya referensi yan
 Waktu itu sekolah ikut lomba film cerita pendek, sekolah hanya kirim perwakilan satu tim. Rival gue ini terpilih sebagai anggota tim, gue tidak. Tau apa yang gue lakukan ? Gue gak tau waktu itu kesambet apa,[...] daftar, ikut technical meeting, belajar banyak hal baru, punya pengalaman seru main jauh, pulang malem, kenal lebih deket orang-orang hebat ini. Filmnya rampung, tapi gak pernah disubmit.
 
 [EMBED Instagram: "Lihat postingan ini di Instagram"]
-_(https://www.instagram.com/p/BaLYdZWlkr-/...)_
+*(https://www.instagram.com/p/BaLYdZWlkr-/...)*
 
 [ INILAH JALAN NI JAKU ] Ini scene favorit saya. Ini lomba film pertama saya. Kami membuat ini untuk lomba film pendek di salah satu universitas di Jakarta. Saya sangat senang dengan project ini, mesk[i] [...] banyak hal, saya semakin dekat dengan teman-teman saya. Saya mendapat bantuan banyak sekali dalam project ini dan merasakan persahabatan yang menyenangkan. Ini salah satu kenangan terbaik SMK d[an] [...] suka bergaul dulu, sampai sekarang pun masih. Saya ini tipe kupu-kupu dari sekolah dulu. Tapi dengan project ini, saya keluar dari Zona Nyaman, saya jadi tau banyak hal. Kami bersenang-senang, kam[i] [...] take, kami merendahkan ego, kami kerjasama. Saat itu cuma modal nekat, kamera saja minjam sana-sini. Bahkan kami bukan utusan sekolah. Tapi sungguh sangat menyenangkan. Oh iya ini si tokoh utama y[aitu] [...] Naruto. Terimakasih teman-teman (yay) 😊 #ceritabalikfoto Edit : 19/06/2018
 
-_[Sebuah kiriman dibagikan oleh Manggala Putra Halim](https://www.instagram.com/manggalaph/?utm_source=ig_embed&utm_campaign=loading) (@manggalaph)_
+*[Sebuah kiriman dibagikan oleh Manggala Putra Halim](https://www.instagram.com/manggalaph/?utm_source=ig_embed&utm_campaign=loading) (@manggalaph)*
 
 Sungguh sangat menyenangkan.
 
@@ -58,9 +58,9 @@ Bayangin apa jadinya kalau cerita naruto pas tau sasuke meninggal.
 
 Dia juga yang memperkenalkan gue sama anime selain naruto, walau sampai saat ini naruto masih yang terbaik. Gue tau dia suka banget sama one piece, dan sekarang setiap gue baca manga one piece, gue selal[u] [...] anime [Boku dake ga inai machi](https://mangga.travel.blog/2020/04/09/kota-tanpa-adanya-diriku/) 3 kali dan nangis.
 
-_If I wish i could turn back time and save him. At least spend more time._
+*If I wish i could turn back time and save him. At least spend more time.*
 
-_I've been there._
+*I've been there.*
 
 Tapi bodohnya adalah gue belum berubah sepenuhnya, gue masih belum bisa sepenuhnya menerapkan keberanian yang sama kaya dia. Masih lalai dan jarang banget menghargai waktu. Masih banyak yang be[...] baik. Tulisan ini untuk diri gue dan untukmu, teman baik gue baru gue yang sedang membaca ini.
 

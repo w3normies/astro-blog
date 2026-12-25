@@ -37,7 +37,7 @@ Seragam kantor itu sebenarnya seragam untuk hari rabu waktu SMK. Ini foto untuk 
 
 Ini baru sebagian ceritanya, masih banyak yang bisa diceritakan. Tapi bukan disini tempatnya. Nanti aja kita ceritanya kalau ketemu. Nanti kita cerita tentang SMK dulu. Yang sekarang gue selalu mikir jelek banget sih sekolah gue dulu, gue ngapain aja selama SMK, sebagian gurunya begitu, dan sejuta keluhan lainnya. Tapi beneran, ada perasaan senang pernah berada disana.
 
-Kuliah udah selesai, empat tahun berasa cepet kaya SMK, lagi di masa bingung, tapi kita semua juga bingung, dulu bingung dari SMP mau masuk SMK atau SMA, lalu lulus SMK, bingung mau kuliah atau kerja, mau kuliah negeri atau swasta, mau jurusan A atau B atau C, dan lain-lain. Karena bingung cuma satu proses yang perlu dirasakan, dikerjakan, dan dilalui. **_Sementara._**
+Kuliah udah selesai, empat tahun berasa cepet kaya SMK, lagi di masa bingung, tapi kita semua juga bingung, dulu bingung dari SMP mau masuk SMK atau SMA, lalu lulus SMK, bingung mau kuliah atau kerja, mau kuliah negeri atau swasta, mau jurusan A atau B atau C, dan lain-lain. Karena bingung cuma satu proses yang perlu dirasakan, dikerjakan, dan dilalui. ***Sementara.***
 
 Semua bingung dinikmati, diajak bicara, ditemani, dirangkul. Karena bingung bisa pergi kapan saja jadi sadari dan syukuri setiap perasaan yang ada. Karena pada akhirnya, kita akan melalui semuanya.
 

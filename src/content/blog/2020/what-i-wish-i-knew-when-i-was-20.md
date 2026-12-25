@@ -13,7 +13,7 @@ tags:
 description: "Apakah dengan judul seperti itu membuat gue terlihat tua ? Sepertinya tidak ya, tidak ada yang peduli."
 ---
 
-Apakah dengan judul seperti itu membuat gue terlihat tua ? _Sepertinya tidak ya, tidak ada yang peduli._
+Apakah dengan judul seperti itu membuat gue terlihat tua ? *Sepertinya tidak ya, tidak ada yang peduli.*
 
 Ini adalah judul buku karya Tina Seelig, bukunya terbitan tahun 2009 dan gue baru baca buku ini tahun 2018. Gue pribadi suka sama penyampaian cerita lewat buku ini, meski banyak yang udah lupa tapi unt[uk] memasuki dekade 20an.
 
@@ -32,7 +32,7 @@ The world is full of doors through which we can find a staggering array of oppor
 
 ### 4. Act like a Foreign Traveler.
 
-Echoing this point, Tom Kelley, author of _The Art of Innovation_, says that every day you should act like a foreign traveler by being acutely aware of your environment. In everyday, life we tend to put on blinders[...] traveler in foreign country, you see the world with fresh eyes and dramatically increase the density of your experiences. By tuning in, you find fascinating things around you. (Page 125)
+Echoing this point, Tom Kelley, author of *The Art of Innovation*, says that every day you should act like a foreign traveler by being acutely aware of your environment. In everyday, life we tend to put on blinders[...] traveler in foreign country, you see the world with fresh eyes and dramatically increase the density of your experiences. By tuning in, you find fascinating things around you. (Page 125)
 
 ### 5. Push your own Luck.
 
@@ -41,4 +41,5 @@ As we have seen, we can manufacture our own luck by working incredibly hard and 
 **Peluk hangat** ⊂(・▽・⊂)
 Mangga
 
-## ![Banner asli What I Wish I Knew dari arsip](/assets/archive-capture-what-i-wish-i-knew-when-i-was-20.jpg)
+![Banner asli What I Wish I Knew dari arsip](/assets/archive-capture-what-i-wish-i-knew-when-i-was-20.jpg)
+---

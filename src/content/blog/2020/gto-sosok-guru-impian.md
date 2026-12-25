@@ -15,7 +15,7 @@ description: "GTO atau Great Teacher Onizuka adalah judul yang manga karya Tooru
 
 GTO atau Great Teacher Onizuka adalah judul yang manga karya Tooru Fujisawa yang dijadikan anime dan drama (bahkan sampai di remake). GTO adalah seri lanjutan dari judul pendahulunya Shonan Jun[...] Gue belum membaca manga ataupun animenya secara utuh, gue mengenalnya pertama lewat seri drama live action.
 
-_Jika masih belum pernah mendengarnya,_
+*Jika masih belum pernah mendengarnya,*
 
 mungkin kamu melewatkan membaca judul dan paragraf pertama, coba baca lagi deh. Ini adalah salah satu karya yang gue harap gue tonton sebelum masuk SMP, sama seperti karya Assasination Classroom[...] gue) + asmara cinta monyet + ekstrakulikuler yang bikin iri selalu berhasil menarik buat gue.
 
@@ -32,7 +32,7 @@ Bagi-bagi kutipan di GTO
 [GAMBAR kutipan: “AKU PERCAYA PADAMU. JADI BERJUANGLAH!”]
 [GAMBAR kutipan: “MENANGIS, MARAH & BERTENGKAR. AKU INGIN KALIAN TERUS HIDUP!”]
 
-_Kita mungkin sering melakukan kesalahan. Tapi kita selalu bisa melakukan kembali apa yang benar. Kita selalu bisa melakukannya kembali. Terkadang sulit untuk mengakui jika seseorang melakukan kesalahan. Tampaknya tugas yang sulit untuk mengembalikan apa yang benar. Tapi kau paham sekarang. Kau tidak sendirian. Saat kau memiliki kepercayaan pada teman temanmu. Itu baik sekali untuk memulai awal yang baru._
+*Kita mungkin sering melakukan kesalahan. Tapi kita selalu bisa melakukan kembali apa yang benar. Kita selalu bisa melakukannya kembali. Terkadang sulit untuk mengakui jika seseorang melakukan kesalahan. Tampaknya tugas yang sulit untuk mengembalikan apa yang benar. Tapi kau paham sekarang. Kau tidak sendirian. Saat kau memiliki kepercayaan pada teman temanmu. Itu baik sekali untuk memulai awal yang baru.*
 
 [GAMBAR kutipan: “MASA DEPAN ADA DI TANGANMU SENDIRI, TIDAK ADA YANG AKAN MEMBUKAKANNYA UNTUKMU.”]
 [GAMBAR kutipan: “HIDUP DENGAN SENYUMAN ADALAH CARA TERBAIK UNTUK MENIKMATINYA.”]
@@ -53,6 +53,5 @@ Mangga
 [GAMBAR/EMBED: GTO Great Teacher Onizuka — Opening (2012)]
 
 Sumber Referensi:
-
 - Rizkipedia – Kata Mutiara dari Film GTO remake (http://rizki-pedia.blogspot.com/2014/07/kata-mutiara-dari-film-gto-remake.html)
 - DarkFlash21 (http://darkflash21.blogspot.com/2014/09/beberapa-kutipan-menarik-dalam-dorama.html)
