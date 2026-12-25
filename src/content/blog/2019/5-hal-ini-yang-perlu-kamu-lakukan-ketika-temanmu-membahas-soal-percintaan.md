@@ -4,7 +4,7 @@ pubDatetime: 2019-05-14
 title: "5 HAL INI YANG PERLU KAMU LAKUKAN ketika temanmu membahas soal percintaan."
 slug: 5-hal-ini-yang-perlu-kamu-lakukan-ketika-temanmu-membahas-soal-percintaan
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
