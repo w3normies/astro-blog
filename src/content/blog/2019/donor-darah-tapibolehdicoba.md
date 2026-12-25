@@ -11,6 +11,8 @@ tags:
 description: "Setelah 20 tahun hidup, akhirnya gue berani untuk melakukan kegiatan yang hanya bisa dilakukan orang dewasa yaitu donor darah. Kegiatan yang seharusnya…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 48](/assets/archive-screenshot-donor-darah-tapibolehdicoba.jpg)
+
 > Jurnal
 > DONOR DARAH
 > #tapibolehdicoba

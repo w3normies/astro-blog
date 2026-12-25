@@ -11,6 +11,8 @@ tags:
 description: "It has been a great year for me personally."
 ---
 
+![Header dipotong dari screenshot arsip halaman 48](/assets/archive-screenshot-2019-wrapped.jpg)
+
 > Jurnal
 > 2019 dibungkus
 > #tapibolehdikenang
