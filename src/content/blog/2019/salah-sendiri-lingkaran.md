@@ -4,7 +4,7 @@ pubDatetime: 2019-05-14
 title: "SALAH (SENDIRI) LINGKARAN"
 slug: salah-sendiri-lingkaran
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
