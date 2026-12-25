@@ -22,14 +22,14 @@ description: "Pasti, ini pasti, dulu waktu sekolah pernah diajarin tentang siklu
 
 Pasti, ini pasti, dulu waktu sekolah pernah diajarin tentang siklus air, suatu kesatuan sistem ajaib yang bikin bumi kita gak bakal kekurangan air. Tapi, sadar gak sebenarnya gak cuma air yang berputar-putar d[i] [...] O2 dengan CO2 di sistem pernapasan. Makanan dari tanah kembali ke tanah. Manusia juga dari lahir lalu mati, terus begitu.
 
-**\*siklus**/sik-lus/ _n_ putaran waktu yang di dalamnya terdapat rangkaian kejadian yang berulang-ulang secara tetap dan teratur; daur;\*
+***siklus**/sik-lus/ *n* putaran waktu yang di dalamnya terdapat rangkaian kejadian yang berulang-ulang secara tetap dan teratur; daur;*
 *— *estrus* masa kehidupan berkelamin yang terbatas dan timbul secara periodik pada mamalia;*
-_— **hidup** putaran hidup dari lahir sampai mati;_
-_— **kardik** siklus dalam sekali denyut jantung;_
+*— **hidup** putaran hidup dari lahir sampai mati;*
+*— **kardik** siklus dalam sekali denyut jantung;*
 
 "Rangkaian kejadian yang berulang-ulang secara tetap dan teratur." artinya ada konsistensi, persistensi, dan iterasi. Iterasi seperti yang gue bahas di post sebelum-sebelumnya, hidup itu serangkaian iterasi se[...] bisa dibilang bangsa Jepang adalah salah satu diantara banyak negara yang penduduknya bersiklus lebih lama dari yang lainnya.
 
-_IKIGAI_ mungkin adalah salah satu istilah yang mampu menjelaskan fenomena ini. IKIGAI secara sederhana diartikan sebagai alasan mengapa kita bangun pagi hari, tiap orang punya alasan yang beda-bed[a] [...] karena sudah melebur dalam kultur dan sistem sosial. Kalau digambarkan IKIGAI itu perpotongan diantara 4 diagram, mulai dari **apa yang kita suka**, **apa yang kita kuasai**, **apa yang dunia butuhkan**, **apa yang** [...] dan dapat perpotongannya, selamat kamu baru menciptakan IKIGAI sendiri, tapi perlu diketahui, bahwa IKIGAI itu berubah menyesuaikan dengan siklus hidup kita sendiri.
+*IKIGAI* mungkin adalah salah satu istilah yang mampu menjelaskan fenomena ini. IKIGAI secara sederhana diartikan sebagai alasan mengapa kita bangun pagi hari, tiap orang punya alasan yang beda-bed[a] [...] karena sudah melebur dalam kultur dan sistem sosial. Kalau digambarkan IKIGAI itu perpotongan diantara 4 diagram, mulai dari **apa yang kita suka**, **apa yang kita kuasai**, **apa yang dunia butuhkan**, **apa yang** [...] dan dapat perpotongannya, selamat kamu baru menciptakan IKIGAI sendiri, tapi perlu diketahui, bahwa IKIGAI itu berubah menyesuaikan dengan siklus hidup kita sendiri.
 
 Kalau bahas IKIGAI, kita perlu juga membahas satu etos kerja lain yang sudah melebur dan jadi kultur yang membanggakan dari bangsa Jepang, yaitu KODAWARI yang artinya "pengejaran kesempurnaan ta[...] keindahan berbagai karya seni, mulai dari arsitektur, guci, lukisan, bahkan pada makanan, Jiro Ono pendiri Sukiyabashi Jiro, sebuah restoran sushi dengan bintang tiga Michelin, di umurnya yang lebih dari 90 [...] film dokumenter yang menceritakan pengejaran kesempurnaan rasa "Ramen" dari para pemilik kedai ramen seantero Jepang. Masih banyak lagi penerapan KODAWARI, salah satunya menjelma dalam anime.
 
