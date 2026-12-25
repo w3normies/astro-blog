@@ -4,7 +4,7 @@ pubDatetime: 2020-02-20
 title: "MATI"
 slug: mati
 featured: false
-draft: true
+draft: false
 tags:
   - "JOURNAL"
   - "2020"

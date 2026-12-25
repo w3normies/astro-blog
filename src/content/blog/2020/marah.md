@@ -4,7 +4,7 @@ pubDatetime: 2020-06-06
 title: MARAH
 slug: marah
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2020"

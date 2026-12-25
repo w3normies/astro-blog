@@ -4,7 +4,7 @@ pubDatetime: 2020-03-08
 title: "Podcast"
 slug: podcast
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2020"

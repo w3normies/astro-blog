@@ -4,7 +4,7 @@ pubDatetime: 2020-09-04
 title: "PATAH HATI"
 slug: patah-hati
 featured: false
-draft: true
+draft: false
 tags:
   - "TAK BERKATEGORI"
   - "2020"

@@ -4,7 +4,7 @@ pubDatetime: 2020-04-09
 title: "Pergi"
 slug: pergi
 featured: false
-draft: true
+draft: false
 tags:
   - HERO
   - JOURNAL
@@ -31,9 +31,9 @@ Di penghujung surat, aku baru tau nama orang ini. Aku memang tidak berani bertan
 Sampai momen terakhirnya, Glenn Fredly tetap menggaungkan nilai-nilai kemanusiaan dan toleransi. Indonesia sungguh kehilangan sosok ini. Sungguh.
 
 [EMBED Instagram: "View this post on Instagram"]
-*(https://www.instagram.com/p/B-uQ3NwBavV/...)*
+_(https://www.instagram.com/p/B-uQ3NwBavV/...)_
 Semasa hidupnya, Glenn Fredly dikenal sebagai musisi idola dan orang baik. Selain berkarya, Glenn juga aktif melakukan aksi baik untuk menolong sesama dan menyuarakan nilai kemanusiaan. Ia bahkan [...] corona . Hari ini, Glenn Fredly berpulang di usia yang ke-44 tahun . Selamanya, ia akan selalu kita kenang di hati. Terima kasih telah mewarnai dunia musik Tanah Air serta jutaan inspirasi yang telah ka[...]
 
-*[A post shared by Kitabisa](https://www.instagram.com/kitabisacom/?utm_source=ig_embed&utm_campaign=loading) (@kitabisacom) on Apr 8, 202[0]*
+_[A post shared by Kitabisa](https://www.instagram.com/kitabisacom/?utm_source=ig_embed&utm_campaign=loading) (@kitabisacom) on Apr 8, 202[0]_
 
 > [Placeholder media: aset asli belum ditemukan.]

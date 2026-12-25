@@ -4,7 +4,7 @@ pubDatetime: 2020-03-02
 title: "Haikyuu Life Lesson"
 slug: haikyuu-life-lesson
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2020"

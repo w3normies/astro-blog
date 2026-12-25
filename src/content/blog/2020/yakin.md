@@ -4,7 +4,7 @@ pubDatetime: 2020-06-13
 title: YAKIN ?
 slug: yakin
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - REMINDER

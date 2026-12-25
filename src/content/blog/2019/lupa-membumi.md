@@ -4,7 +4,7 @@ pubDatetime: 2019-08-09
 title: "LUPA MEMBUMI"
 slug: lupa-membumi
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

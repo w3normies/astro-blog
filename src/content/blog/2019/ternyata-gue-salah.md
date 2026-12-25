@@ -4,7 +4,7 @@ pubDatetime: 2019-08-09
 title: "TERNYATA GUE SALAH"
 slug: ternyata-gue-salah
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

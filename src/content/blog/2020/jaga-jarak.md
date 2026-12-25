@@ -4,14 +4,14 @@ pubDatetime: 2020-06-01
 title: "Jaga Jarak"
 slug: jaga-jarak
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2020"
 description: Refleksi tentang jarak fisik dan emosional. Bagian terpotong dipertahankan.
 ---
 
-Buat gue penerapan *jaga jarak* penting banget, bukan cuma karena virus, tapi karena berdesakan itu beneran gak enak.
+Buat gue penerapan _jaga jarak_ penting banget, bukan cuma karena virus, tapi karena berdesakan itu beneran gak enak.
 
 Pernah merasa begitu ? kalau belum pernah, mungkin kamu bisa coba nanti naik KRL dari atau menuju Stasiun Bogor di jam sibuk, pagi jam 7 atau sore jam 6. Rasakan sensasinya, kalau sudah pernah artinya ki[ta] [...]
 

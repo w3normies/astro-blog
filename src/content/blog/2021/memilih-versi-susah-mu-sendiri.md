@@ -4,7 +4,7 @@ pubDatetime: 2021-03-31
 title: "Memilih versi “Susah-mu” sendiri"
 slug: memilih-versi-susah-mu-sendiri
 featured: false
-draft: true
+draft: false
 tags:
   - "TAK BERKATEGORI"
   - "2021"

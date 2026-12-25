@@ -4,7 +4,7 @@ pubDatetime: 2020-10-09
 title: "Perihal “Mencari” Kerja"
 slug: perihal-mencari-kerja
 featured: false
-draft: true
+draft: false
 tags:
   - "TAK BERKATEGORI"
   - "2020"

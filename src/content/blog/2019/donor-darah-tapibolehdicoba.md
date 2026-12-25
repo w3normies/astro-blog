@@ -4,7 +4,7 @@ pubDatetime: 2019-12-23
 title: "Donor Darah #tapibolehdicoba"
 slug: donor-darah-tapibolehdicoba
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

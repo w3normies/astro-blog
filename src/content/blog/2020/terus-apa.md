@@ -4,7 +4,7 @@ pubDatetime: 2020-05-22
 title: "Terus apa ?"
 slug: terus-apa
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2020"

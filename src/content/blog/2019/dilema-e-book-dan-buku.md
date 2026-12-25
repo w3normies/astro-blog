@@ -4,7 +4,7 @@ pubDatetime: 2019-09-01
 title: "Dilema E-book dan Buku"
 slug: dilema-e-book-dan-buku
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

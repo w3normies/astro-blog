@@ -4,7 +4,7 @@ pubDatetime: 2020-04-06
 title: "Persisten vs Passion"
 slug: persisten-vs-passion
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2020"

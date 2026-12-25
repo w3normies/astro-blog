@@ -4,7 +4,7 @@ pubDatetime: 2019-08-10
 title: "MELUPAKAN & DILUPAKAN"
 slug: melupakan-dilupakan
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

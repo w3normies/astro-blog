@@ -4,7 +4,7 @@ pubDatetime: 2020-02-29
 title: "Nama"
 slug: nama
 featured: false
-draft: true
+draft: false
 tags:
   - "JOURNAL"
   - "2020"

@@ -4,7 +4,7 @@ pubDatetime: 2019-10-25
 title: "PERJALANAN 1.0 : ARTI SEBUAH NAMA"
 slug: perjalanan-1-0-arti-sebuah-nama
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

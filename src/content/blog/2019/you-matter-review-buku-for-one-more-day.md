@@ -4,7 +4,7 @@ pubDatetime: 2019-03-03
 title: "YOU MATTER – Review Buku : For One More Day"
 slug: you-matter-review-buku-for-one-more-day
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2019"
@@ -55,6 +55,6 @@ Dalam buku, ada beberapa kutipan yang menarik, seperti “Children get embarrass
 
 Kenapa judul postnya “You Matter” ? Sesuai dengan pesan yang gue pahami dari buku ini, di saat Chick ingin mengakhiri hidupnya, ia kembali bertemu dengan ibunya untuk mengingatkannya tentang “You M[TERPOTONG]
 
->I Love You Everyday ! ♥
+> I Love You Everyday ! ♥
 
 ---

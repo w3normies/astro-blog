@@ -4,7 +4,7 @@ pubDatetime: 2020-06-23
 title: "TRIBUTE to SHIHABCORP"
 slug: tribute-to-shihabcorp
 featured: false
-draft: true
+draft: false
 tags:
   - "HERO"
   - "2020"
@@ -19,7 +19,7 @@ Nah dari situ gue jadi punya temen-temen bernama Shihab Corp.
 
 Selesai.
 
-***Becanda.***
+**_Becanda._**
 
 Gue lupa kapan pastinya, karena ini proses panjang. Sebelum masuk departemen, mahasiswa baru itu wajib 1 tahun pelajari mata pelajaran SMA dan terbagi dalam beberapa cluster, manajemen masuk ke dalam cluster R, dan gue masuk ke dalam kelas R03. Ada 7 jurusan di dalam kelas, ada 100an orang, banyak banget, gue gak pernah punya temen sekelas lebih banyak dari 20 orang. Dulu satu angkatan dan sekarang 100 orang itu cuma satu kelas. Gue bahkan gak kenal sama semua temen SMK satu angkatan setelah 3 tahun, dan gue dituntut beradaptasi lebih cepat dengan temen sekelas 100 orang. Pastilah gue gagal.
 

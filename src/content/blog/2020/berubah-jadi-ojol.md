@@ -4,7 +4,7 @@ pubDatetime: 2020-04-02
 title: "Berubah jadi Ojol"
 slug: berubah-jadi-ojol
 featured: false
-draft: true
+draft: false
 tags:
   - TAK-BERKATEGORI
   - "2020"
@@ -13,7 +13,7 @@ description: "Dunia berubah cepat, sangat cepat. Dulu gak pernah berpikir dan me
 
 Dunia berubah cepat, sangat cepat. Dulu gak pernah berpikir dan menyangka kalau akan ada satu strata sosial baru dalam masyarakat. Tulisan ini dibuat murni opini tanpa maksud apapun.
 
-*supaya ojek pangkalannya ga berani macem2, mungkin gojek kudu ganti helm & jacket jd bini. yg penting item ijo kan?* [tautan Twitter]
+_supaya ojek pangkalannya ga berani macem2, mungkin gojek kudu ganti helm & jacket jd bini. yg penting item ijo kan?_ [tautan Twitter]
 
 — Cikenstrip (@cikenstrip), August 4, 2015 [tautan Twitter]
 

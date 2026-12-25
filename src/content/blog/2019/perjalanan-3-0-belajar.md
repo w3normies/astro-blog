@@ -4,7 +4,7 @@ pubDatetime: 2019-11-28
 title: "PERJALANAN 3.0 : Belajar"
 slug: perjalanan-3-0-belajar
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

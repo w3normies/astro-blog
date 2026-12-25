@@ -4,7 +4,7 @@ pubDatetime: 2021-04-27
 title: "Mesin Waktu ATM"
 slug: mesin-waktu-atm
 featured: false
-draft: true
+draft: false
 tags:
   - "TAK BERKATEGORI"
   - "2021"

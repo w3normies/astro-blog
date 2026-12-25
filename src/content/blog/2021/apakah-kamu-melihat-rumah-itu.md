@@ -4,7 +4,7 @@ pubDatetime: 2021-03-31
 title: "Apakah kamu melihat rumah itu ?"
 slug: apakah-kamu-melihat-rumah-itu
 featured: false
-draft: true
+draft: false
 tags:
   - "TAK BERKATEGORI"
   - "2021"

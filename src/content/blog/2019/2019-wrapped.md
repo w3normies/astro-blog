@@ -4,7 +4,7 @@ pubDatetime: 2019-12-27
 title: "2019 Wrapped"
 slug: 2019-wrapped
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

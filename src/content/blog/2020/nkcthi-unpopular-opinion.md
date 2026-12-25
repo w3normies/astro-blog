@@ -4,7 +4,7 @@ pubDatetime: 2020-02-06
 title: "NKCTHI: Unpopular Opinion"
 slug: nkcthi-unpopular-opinion
 featured: false
-draft: true
+draft: false
 tags:
   - "JOURNAL"
   - "2020"

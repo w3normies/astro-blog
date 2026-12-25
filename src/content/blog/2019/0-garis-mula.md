@@ -4,7 +4,7 @@ pubDatetime: 2019-10-19
 title: "0 : Garis Mula"
 slug: 0-garis-mula
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

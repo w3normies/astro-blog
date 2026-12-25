@@ -4,7 +4,7 @@ pubDatetime: 2019-09-17
 title: "Akhirnya"
 slug: akhirnya
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

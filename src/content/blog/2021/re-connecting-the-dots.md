@@ -4,7 +4,7 @@ pubDatetime: 2021-02-09
 title: "Re-connecting the Dots!"
 slug: re-connecting-the-dots
 featured: false
-draft: true
+draft: false
 tags:
   - "JOURNAL"
   - "2021"
@@ -27,7 +27,7 @@ Tapi memang ya memang jalan hidup tidak bisa ditebak. Energi yang gue rasakan wa
 
 BRIGHT CUBE PROGRAM
 
-Harus semakin berhati-hati dalam berdoa, berucap, berpikir. Karena ketika gak terkabul, bukan berarti gak akan terwujud. Trust your guts, percaya sama insting, sadari dan rasakan energi ketika beraktivitas, apakah positif, apakah membuat kita senang atau bahkan sedih. Telaah dan sadari karena kompas hidupnya ya diri kita sendiri. Kita yang mengarahkan jalan cerita hidupnya. ***You do you!*** ***Trust the Process!***
+Harus semakin berhati-hati dalam berdoa, berucap, berpikir. Karena ketika gak terkabul, bukan berarti gak akan terwujud. Trust your guts, percaya sama insting, sadari dan rasakan energi ketika beraktivitas, apakah positif, apakah membuat kita senang atau bahkan sedih. Telaah dan sadari karena kompas hidupnya ya diri kita sendiri. Kita yang mengarahkan jalan cerita hidupnya. **_You do you!_** **_Trust the Process!_**
 
-Terima Kasih   
+Terima Kasih  
 **Peluk hangat ⊂(・▽・⊂)**Mangga

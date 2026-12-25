@@ -4,7 +4,7 @@ pubDatetime: 2020-01-18
 title: "Tidak Sesuai Rencana"
 slug: tidak-sesuai-rencana
 featured: false
-draft: true
+draft: false
 tags:
   - "JOURNAL"
   - "REMINDER"

@@ -4,7 +4,7 @@ pubDatetime: 2019-10-10
 title: "Belajar Move On dari Toy Story 4"
 slug: belajar-move-on-dari-toy-story-4
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"

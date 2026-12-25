@@ -4,7 +4,7 @@ pubDatetime: 2021-06-18
 title: "Baca Manga"
 slug: baca-manga
 featured: false
-draft: true
+draft: false
 tags:
   - "TAK BERKATEGORI"
   - "2021"
