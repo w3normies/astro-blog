@@ -11,6 +11,8 @@ tags:
 description: "Tulisan ini sudah tersimpan sejak 12 Agustus 2018 dalam draft gue. Saat itu gue selalu merasa momentumnya belum ada dan kontennya belum pas. Akhirnya pos…"
 ---
 
+![Header arsip halaman 57?58](/assets/archive-screenshot-rumah.jpg)
+
 > Jurnal
 > RUMAH
 > Ini bukan perihal tempat semata.

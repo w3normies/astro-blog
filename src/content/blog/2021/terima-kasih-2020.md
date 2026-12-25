@@ -11,6 +11,8 @@ tags:
 description: "Tahun 2020 udah penuh kejutan banget. Walau ada beberapa penyesalan, tahun ini mengingatkan bahwa gue sebenarnya masih punya segudang yang perlu"
 ---
 
+![Screenshot header arsip halaman 11?12](/assets/archive-screenshot-terima-kasih-2020.jpg)
+
 Tahun 2020 udah penuh kejutan banget. Walau ada beberapa penyesalan, tahun ini mengingatkan bahwa gue sebenarnya masih punya segudang yang perlu disyukuri. Banyak banget. Terima kasih untuk diri ini yang masih rajin nulis di blog walau tau dan sadar betul bahwa yang baca adalah diri sendiri juga. Terima kasih untuk kamu diriku yang rajin membaca blog ini. Terima kasih untuk teman-teman dan keluarga yang selalu memberikan support.
 
 Terima kasih banyak juga untuk ibu dosen yang memperlancar penulisan skripsi tahun ini dan hobi ngasih projek. Gue gak pernah nyangka sebelumnya kalau penghasilan pertama gue bukan datang karena kemampuan gue sebagai mahasiswa manajemen. Tapi karena gue bisa desain, sesuatu yang gak ada hubungannya sama materi kuliah. Thank you untuk kamu temanku yang sudah pindah alam. Gara-gara ngikutin pilihan dia, gue bisa sampai ke titik ini. ***Surprise***.

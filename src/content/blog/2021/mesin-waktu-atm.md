@@ -11,6 +11,8 @@ tags:
 description: "Time flies so fast, well sometimes too fast when you’re an unemployment adult."
 ---
 
+![Screenshot gambar arsip halaman 7](/assets/archive-screenshot-mesin-waktu-atm.jpg)
+
 Time flies so fast, well sometimes too fast when you’re an unemployment adult.
 
 [Gambar asli 1 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2021/04/57aj15.jpg)
