@@ -17,11 +17,15 @@ Bagi gue kali ini adalah tentang inkubator bisnis. Gue tau ada istilah inkubator
 
 Ide bisnis baru selalu membuat gue tertarik. Apapun bisnisnya. Melihat foundersnya dengan mata menyala menceritakan bisnisnya, sangat menyenangkan. Waktu itu berkesempatan juga interview langsung dengan Pak Dewa dan Pak Fikri selaku pengurus Incubie. Kebetulan banget pas nunggu, kita bisa lihat salah satu tenant yang bawa produk baru presentasi. Keren banget.
 
+![Screenshot arsip halaman 11, foto inkubator bisnis](/assets/archive-screenshot-re-connecting-1.jpg)
+
 [Gambar asli 1 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2021/02/energy.png)
 
 Waktu itu, gue gak pernah kepikiran untuk bisa bergabung dengan inkubator bisnis, mimpi punya bisnis yang bisa masuk Incubie juga enggak. Gue cuma kepikiran ini sangat menarik. Titik.
 
 Tapi memang ya memang jalan hidup tidak bisa ditebak. Energi yang gue rasakan waktu masuk dan interview dengan pihak Incubie gak hilang, berubah wujud dan bikin gue bisa berada di titik sekarang. Jadi salah satu tim yang bantu program inkubator bisnis.
+
+![Screenshot arsip halaman 11, foto Bright Cube Program](/assets/archive-screenshot-re-connecting-2.jpg)
 
 [Gambar asli 2 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2021/02/whatsapp-image-2021-01-13-at-19.03.40.jpeg)
 

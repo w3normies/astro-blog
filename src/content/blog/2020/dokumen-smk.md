@@ -23,9 +23,15 @@ Kalau diingat memang begitu, dulu takut banget ikut lomba fotografi, pas ikutan 
 
 Diantara semua berkas SMK yang dokumentasinya bagus dan cukup lengkap itu waktu PKL karena tuntutan laporan akhir jadi dokumentasi kegiatannya ada. Foto untuk buku tahunan siswa juga lengkap karena menggunakan jasa dan niat banget sampai ada perwakilan tiap kelas buat jadi panitia. Beruntung dan bersyukur gue dulu memilih gabung, ada perasaan takut walau isinya temen-temen sendiri bahkan ada temen SD. Kasusnya sama kaya kuliah sekarang, apatis di awal dan malah aktif di akhir lalu menyesal. Aneh ya.
 
+![Screenshot arsip halaman 14, foto formasi](/assets/archive-screenshot-dokumen-smk-1.jpg)
+
 [Gambar asli 1 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2020/08/1453966789568-1.jpg)
 
+![Screenshot arsip halaman 14, foto jalan](/assets/archive-screenshot-dokumen-smk-2.jpg)
+
 [Gambar asli 2 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2020/08/img_20150906_213633.png)
+
+![Screenshot arsip halaman 14, foto seragam](/assets/archive-screenshot-dokumen-smk-3.jpg)
 
 [Gambar asli 3 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2020/08/dsc_0008-large.jpg)
 
