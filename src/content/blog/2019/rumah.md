@@ -4,7 +4,7 @@ pubDatetime: 2019-05-30
 title: "RUMAH"
 slug: rumah
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
