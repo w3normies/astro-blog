@@ -11,6 +11,8 @@ tags:
 description: Refleksi tentang marah sendirian, menghakimi orang lain, dan bercermin pada diri sendiri.
 ---
 
+![Header arsip halaman 16](/assets/archive-screenshot-marah.jpg)
+
 Sadar gak sih kalau sebenarnya mayoritas "marah" tidak menyelesaikan masalah yang sedang dihadapi, walau sebenarnya juga nih terkadang marah itu ada mantaatnya, kalau diaplikasikan dengan benar. Itu t[...] Manfaat lain dari marah yang gue rasakan adalah refleksi diri. Gue merasa konyol hari ini, kenapa gue harus marah ya. Mulai dari pagi ini, nyokap ngomong, "udah gak usah biar nanti aja dikerjain sama orang[...] melanggar sesuatu, gue malah memilih untuk marah pagi itu. Padahal dah terbiasa.
 
 Sorenya di jalan setelah jemput nyokap pulang dari kantor, ketemu pelanggar lalu lintas yang terobos lampu merah, dan menghalangi jalan yang seharusnya gue lewatin. Gue juga marah, gue klaksomin se[...] sebenarnya gak peduli orang lain juga.

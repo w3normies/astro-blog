@@ -11,6 +11,8 @@ tags:
 description: "Hmmmm bingung mulai dari mana ceritanya."
 ---
 
+![Header arsip halaman 14](/assets/archive-screenshot-tribute-to-shihabcorp.jpg)
+
 Hmmmm bingung mulai dari mana ceritanya.
 
 [Gambar asli 1 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2020/06/f0e365ba15207dc9853b6eca11294f52.jpg)
@@ -19,7 +21,7 @@ Nah dari situ gue jadi punya temen-temen bernama Shihab Corp.
 
 Selesai.
 
-***Becanda.***
+**_Becanda._**
 
 Gue lupa kapan pastinya, karena ini proses panjang. Sebelum masuk departemen, mahasiswa baru itu wajib 1 tahun pelajari mata pelajaran SMA dan terbagi dalam beberapa cluster, manajemen masuk ke dalam cluster R, dan gue masuk ke dalam kelas R03. Ada 7 jurusan di dalam kelas, ada 100an orang, banyak banget, gue gak pernah punya temen sekelas lebih banyak dari 20 orang. Dulu satu angkatan dan sekarang 100 orang itu cuma satu kelas. Gue bahkan gak kenal sama semua temen SMK satu angkatan setelah 3 tahun, dan gue dituntut beradaptasi lebih cepat dengan temen sekelas 100 orang. Pastilah gue gagal.
 
