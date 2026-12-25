@@ -4,7 +4,7 @@ pubDatetime: 2019-05-31
 title: BIASA AJA
 slug: biasa-aja
 featured: false
-draft: true
+draft: false
 tags:
   - JOURNAL
   - "2019"
