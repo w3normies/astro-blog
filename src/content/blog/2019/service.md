@@ -11,6 +11,8 @@ tags:
 description: "“Mas, ini kemungkinan IC Powernya yang rusak. Kalau service kena 400 ribu. Gimana mas ?”"
 ---
 
+![Header dipotong dari screenshot arsip halaman 67](/assets/archive-screenshot-service.jpg)
+
 > Jurnal
 > Service = Memperbaiki
 > Service itu Mahal!
@@ -38,7 +40,7 @@ lalu gue masukin ke dalam freezer kulkas.
 **Gue masukin ke dalam freezer kulkas.**
 Ya, kamu gak salah baca.
 
-*But, It Worked !*
+_But, It Worked !_
 
 Setelah tersiksa karena perubahan suhu yang ekstrem, Gameboy itu akhirnya mati total. Gue jelas diomelin, dan gue tau gue bego saat itu. Gue mencoba mengalihkan perhatian dari Gameboy itu, sampai Imlek[TERPOTONG]
 perjalanan, gue gak merasa jenuh. Pergilah ke beberapa tempat, mulai dari tempat service TV & service HP (yang jelas gak bisa service gameboy). Akhirnya menemukan tempat servicenya dan memakan biaya y[TERPOTONG]

@@ -11,6 +11,8 @@ tags:
 description: "Aku suka cerita, pada isi ceritanya, pada si pencerita, pada ikatan emosi yang hadir, pada momen cerita itu, pada senyum yang hadir, pada tangis dan tawa…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 68](/assets/archive-screenshot-teman-cerita.jpg)
+
 > Jurnal
 > TEMAN CERITA
 > Rangkaian penemuan baru !

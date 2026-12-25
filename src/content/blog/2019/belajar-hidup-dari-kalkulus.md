@@ -11,6 +11,8 @@ tags:
 description: "Kalkulus (n) adalah mata kuliah dengan kesulitan tingkat tinggi bagi kamu yang sudah muak dengan matematika. Khususnya mahasiswa IPergol tingkat satu."
 ---
 
+![Header dipotong dari screenshot arsip halaman 62](/assets/archive-screenshot-belajar-hidup-dari-kalkulus.jpg)
+
 > Jurnal
 > Kalkulus
 > Meskipun susahnya setengah mati,

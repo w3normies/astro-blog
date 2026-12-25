@@ -11,6 +11,8 @@ tags:
 description: "Setelah satu bulan berumur 20 tahun, Gue semakin sadar bahwa “Waktu cepet banget berlalu” Perasaan baru berganti hari Minggu dan sekarang sudah tiba di…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 62](/assets/archive-screenshot-menjadi-20.jpg)
+
 > Jurnal
 > Menjadi 20
 > Semakin bertambah tua, semakin sadar saya kalauu...

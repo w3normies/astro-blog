@@ -11,6 +11,8 @@ tags:
 description: "Belum lama ini gue membaca buku berjudul “For One More Day” karyanya Mitch Albom. Ini adalah buku ketiga karya Mitch Albom yang menjadi suka sama gaya dan…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 66](/assets/archive-screenshot-you-matter.jpg)
+
 > Jurnal
 > YOU MATTER
 > Review Buku : “For One More Day”
@@ -55,6 +57,6 @@ Dalam buku, ada beberapa kutipan yang menarik, seperti “Children get embarrass
 
 Kenapa judul postnya “You Matter” ? Sesuai dengan pesan yang gue pahami dari buku ini, di saat Chick ingin mengakhiri hidupnya, ia kembali bertemu dengan ibunya untuk mengingatkannya tentang “You M[TERPOTONG]
 
->I Love You Everyday ! ♥
+> I Love You Everyday ! ♥
 
 ---

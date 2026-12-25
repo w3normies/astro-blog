@@ -11,6 +11,8 @@ tags:
 description: "Pagi ini tiba-tiba ada yang datang menghampiri dan bertanya"
 ---
 
+![Header dipotong dari screenshot arsip halaman 67](/assets/archive-screenshot-malam-minggu.jpg)
+
 > Jurnal
 > Malam Minggu
 > 130 itu mahal, lalu menyesal !

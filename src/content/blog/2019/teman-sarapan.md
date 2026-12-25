@@ -11,6 +11,8 @@ tags:
 description: "Sarapan menjadi salah satu kebiasaan baik yang sedang gue bangun saat ini. Meskipun menu makanannya tidak bisa dibilang baik untuk kesehatan. Tapi sarapan…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 64](/assets/archive-screenshot-teman-sarapan.jpg)
+
 > Jurnal
 > Teman Sarapan
 > Sarapan tidak harus selalu sendiri!
@@ -44,7 +46,7 @@ pedagang daging, tawa kecil anak SD, dll.
 
 Bangun pagi memberi kita kesempatan lebih, bisa untuk berdoa, ngerjain tugas, main game, nonton anime, cicil belajar, dan bersyukur.
 
-*I suggest you to try it once.*
+_I suggest you to try it once._
 
 > All happiness depends on a leisurely breakfast.
 >

@@ -11,6 +11,8 @@ tags:
 description: "Wajarkah bila merasa hampa di tengah keramaian ? Wajarkah bila merasa sendiri di tengah keramaian ? Wajarkah bila merasa sedih di tengah keramaian ?…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 60](/assets/archive-screenshot-kosong.jpg)
+
 Wajarkah bila merasa hampa di tengah keramaian ?
 Wajarkah bila merasa sendiri di tengah keramaian ?
 Wajarkah bila merasa sedih di tengah keramaian ?

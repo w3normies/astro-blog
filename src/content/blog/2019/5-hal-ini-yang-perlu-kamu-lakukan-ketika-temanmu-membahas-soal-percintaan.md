@@ -11,6 +11,8 @@ tags:
 description: "Percintaan adalah menjadi topik yang selalu hangat dibicarakan, dari jaman Adam dan Hawa sampai saat ini, isu percintaan selalu punya ruangnya tersendiri…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 61](/assets/archive-screenshot-5-hal-ini.jpg)
+
 > Jurnal
 > 5 Hal Wajib
 > YANG PERLU KAMU LAKUKAN KETIKA TEMANMU MEMBAHAS SOAL PERCINTAAN.

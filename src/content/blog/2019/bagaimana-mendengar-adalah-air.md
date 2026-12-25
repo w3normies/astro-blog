@@ -11,6 +11,8 @@ tags:
 description: "DIAM = EMAS, tapi MENDENGARKAN = AIR Masih ingat dengan kata-kata ini ?"
 ---
 
+![Header dipotong dari screenshot arsip halaman 63](/assets/archive-screenshot-bagaimana-mendengar-adalah-air.jpg)
+
 > Jurnal
 > Mendengar = Air
 > Karena Air penting bagi kehidupan.

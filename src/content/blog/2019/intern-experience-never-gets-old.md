@@ -11,6 +11,8 @@ tags:
 description: "“Experience Never Gets Old,” menjadi tagline dalam poster film The Intern yang tayang perdana 25 September 2015. Kalau kamu sedang mencari film yang…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 65](/assets/archive-screenshot-intern-experience.jpg)
+
 > Jurnal
 > Experience Never Gets Old
 > Review Film : “The Intern”
