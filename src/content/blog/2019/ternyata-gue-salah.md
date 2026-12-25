@@ -11,6 +11,8 @@ tags:
 description: "Yang membedakan sekolah dengan kehidupan, kalau di sekolah kita belajar lalu diuji, dalam hidup kita diuji lalu belajar. Ternyata gue salah pikir selama…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 55](/assets/archive-screenshot-ternyata-gue-salah.jpg)
+
 > Jurnal
 > TERNYATA GUE SALAH
 > Gue kira gue harusnya...

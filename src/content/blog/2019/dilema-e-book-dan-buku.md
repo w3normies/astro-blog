@@ -11,6 +11,8 @@ tags:
 description: "Jengjengjengjeng. Waktunya Menyelesaikan Draf-draf pos terbengkalai. (fight) Judulnya sudah ada sejak 26 Agustus 2018. Sudah satu tahun lebih, hehehe."
 ---
 
+![Header dipotong dari screenshot arsip halaman 54](/assets/archive-screenshot-dilema-e-book-dan-buku.jpg)
+
 > Jurnal
 > Dilema
 > E-book & Buku

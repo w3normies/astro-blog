@@ -11,6 +11,8 @@ tags:
 description: "Malam ini pada sebuah acara budaya tahunan orang cina benteng, ada suara dari belakang yang berbunyi"
 ---
 
+![Header dipotong dari screenshot arsip halaman 54](/assets/archive-screenshot-melupakan-dilupakan.jpg)
+
 > Jurnal
 > MELUPAKAN
 > & DILUPAKAN
