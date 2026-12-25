@@ -11,6 +11,8 @@ tags:
 description: "Satu hal yang perlu dimiliki seorang milenial adalah persisten."
 ---
 
+![Screenshot meme Passion/Persistence dari arsip halaman 29](/assets/archive-screenshot-persisten-vs-passion.jpg)
+
 Satu hal yang perlu dimiliki seorang milenial adalah persisten.
 
 Kata “persisten” pertama kali gue denger dari Pandji Pragiwaksono yang menjadikan “persisten” itu guideline dan nilai dia dalam hidupnya. Terlihat dari karyanya, cara dia bersikap dalam menghadapi tanta[...] dengan sabar, “continuing steadfastly”.
