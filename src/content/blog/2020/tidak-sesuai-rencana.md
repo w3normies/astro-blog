@@ -12,6 +12,8 @@ tags:
 description: "Tiba-tiba terlintas pertanyaan saat wawancara organisasi di tahun pertama kuliah. Entah mengapa, rasanya sangat membekas, hanya pertanyaan itu yang gue"
 ---
 
+![Header arsip halaman 41](/assets/archive-screenshot-tidak-sesuai-rencana.jpg)
+
 Tiba-tiba terlintas pertanyaan saat wawancara organisasi di tahun pertama kuliah. Entah mengapa, rasanya sangat membekas, hanya pertanyaan itu yang gue inget sampai sekarang.
 
 Sore menjelang malam gue menunggu giliran wawancara untuk organisasi terkenal di kampus, gue pakai baju putih rapih layaknya wawancara kerja. Kakak yang wawancara namanya kak Shafira, gue lupa da[...]

@@ -11,6 +11,8 @@ tags:
 description: "Kami baru saja selesai mengerjakan quiz mata kuliah pengantar matematika siang ini tepat sebelum istirahat di hari jumat. Baik dia atau saya sama-sama…"
 ---
 
+![Header arsip halaman 50](/assets/archive-screenshot-perjalanan-2-0-simple.jpg)
+
 > Cerita
 > SIMPLE
 > Journey 2.0

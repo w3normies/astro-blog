@@ -11,6 +11,8 @@ tags:
 description: "Siapa yang tidak senang dengan datangnya hari ini ?"
 ---
 
+![Header arsip halaman 59](/assets/archive-screenshot-hari-minggu.jpg)
+
 Siapa yang tidak senang dengan datangnya hari ini ?
 Ketika gue kecil, hari minggu itu berarti nonton kartun sampe siang.
 Ketika gue SMP, hari minggu itu berarti nonton kartun sampe siang.

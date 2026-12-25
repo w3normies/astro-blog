@@ -11,6 +11,8 @@ tags:
 description: "Gimana kalau tiba-tiba kamu mendengar kalimat itu ? Gimana perasaanmu ?"
 ---
 
+![Header arsip halaman 59](/assets/archive-screenshot-selamat-kamu-baru-saja-meninggal.jpg)
+
 > Jurnal
 > SELAMAT !
 > KAMU BARU SAJA MENINGGAL

@@ -11,6 +11,8 @@ tags:
 description: "Perjalanan yang jauh dari rumah menuju kampus sering membuatnya mengeluh karena lelah di perjalanan. Namun, ia juga tidak diperbolehkan untuk kost di…"
 ---
 
+![Header arsip halaman 49](/assets/archive-screenshot-perjalanan-3-0-belajar.jpg)
+
 > Cerita
 > BELAJAR
 > Journey 3.0

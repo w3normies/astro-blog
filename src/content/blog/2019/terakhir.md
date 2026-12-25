@@ -11,6 +11,8 @@ tags:
 description: "Kata “Terakhir” ini semakin bertambah usia, semakin jadi terasa maknanya. Seperti kata “Uang”, semakin bertambah usia, semakin terasa bermaknanya. Apalagi…"
 ---
 
+![Header arsip halaman 57](/assets/archive-screenshot-terakhir.jpg)
+
 > Jurnal
 > TERAKHIR
 > Memang tidak ada yang tidak selesai.
