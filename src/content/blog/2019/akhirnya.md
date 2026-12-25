@@ -11,6 +11,8 @@ tags:
 description: "Akhirnya kembali merasakan tidak tidur malam ini, terasa menyenangkan membuat PPT, eitsss bukan sembarang PPT, katanya sih PPTnya bakal dibawain sama…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 53](/assets/archive-screenshot-akhirnya.jpg)
+
 > Jurnal
 > Akhirnya
 > ku menemukanmu...

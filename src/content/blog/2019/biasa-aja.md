@@ -11,6 +11,8 @@ tags:
 description: "Manusia lahir sebagai makhluk yang menjunjung tinggi perasaan. Sebagian Manusia. Kita suka menggunakan perasaan dalam merespon fenomena sehari-hari. Coba…"
 ---
 
+![Header dipotong dari screenshot arsip halaman 56](/assets/archive-screenshot-biasa-aja.jpg)
+
 > Jurnal
 > biasa aja
 > Kita suka melebih-lebihkan sesuatu.
