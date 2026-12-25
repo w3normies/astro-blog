@@ -4,7 +4,7 @@ pubDatetime: 2019-05-14
 title: "KOSONG"
 slug: kosong
 featured: false
-draft: true
+draft: false
 
 tags:
   - "2019"
