@@ -10,6 +10,7 @@ import { initRailEnter } from './rail-enter';
 import { initTagFilter } from './tag-filter';
 import { initArchive } from './archive';
 import { initRandomPosts } from './random-posts';
+import { initGraph, destroyGraph } from './graph';
 
 type SwupLike = {
   hooks: { before: (hook: string, handler: () => void) => void; on: (hook: string, handler: () => void) => void };
@@ -22,6 +23,7 @@ function initPage(): void {
   initToc();
   initTagFilter();
   initArchive();
+  void initGraph();
 }
 
 initPage();
@@ -33,6 +35,7 @@ const bindSwup = () => {
   const hooks = (window as unknown as { swup?: SwupLike }).swup?.hooks;
   if (!hooks) return;
   hooks.on('page:view', initPage);
+  hooks.before('content:replace', destroyGraph);
   hooks.on('page:view', () => initRandomPosts(true));
   initRailEnter(hooks);
 };

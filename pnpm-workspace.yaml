@@ -1,3 +1,6 @@
+# pnpm 12 reads dependency layout settings here, rather than .npmrc.
+# Astro's prerender bundle needs its transitive dependencies exposed at the root.
+shamefullyHoist: true
 allowBuilds:
   esbuild: true
   sharp: true

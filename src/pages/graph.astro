@@ -1,0 +1,49 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { getSortedPosts } from '../lib/posts';
+import { UI } from '../config/ui';
+import '../styles/graph.css';
+
+const posts = (await getSortedPosts()).filter(p => !p.entry.data.isDraft);
+const categories = [...new Set(posts.map(p => p.category))].sort();
+const t = UI.graph;
+---
+
+<Layout title={t.title} description={t.description} current="graph">
+  <section class="graph-page" data-graph>
+    <header class="graph-heading">
+      <p class="graph-eyebrow">{t.eyebrow}</p>
+      <h1>{t.title}</h1>
+      <p>{t.description}</p>
+    </header>
+    <div class="graph-controls">
+      <label>{t.search}<input type="search" data-graph-search placeholder={t.searchPlaceholder} /></label>
+      <label>{t.category}<select data-graph-category><option value="">{t.allCategories}</option>{categories.map(c => <option value={c}>{c}</option>)}</select></label>
+      <label class="graph-checkbox"><input type="checkbox" data-graph-years checked />{t.showYears}</label>
+    </div>
+    <div class="graph-workspace">
+      <div class="graph-stage">
+        <svg data-graph-svg viewBox="0 0 1000 640" role="group" aria-label={t.canvasLabel} aria-describedby="graph-help"><g data-graph-world /></svg>
+        <div class="graph-zoom" aria-label={t.viewControls}>
+          <button type="button" data-graph-zoom="in" aria-label={t.zoomIn}>+</button>
+          <button type="button" data-graph-zoom="out" aria-label={t.zoomOut}>−</button>
+          <button type="button" data-graph-reset>{t.reset}</button>
+        </div>
+        <p class="graph-status" data-graph-status role="status">{t.loading}</p>
+      </div>
+      <aside class="graph-details" aria-label={t.details}>
+        <p class="graph-eyebrow">{t.details}</p>
+        <h2 data-graph-title>{t.selectNode}</h2>
+        <p data-graph-detail>{t.selectionHelp}</p>
+        <a data-graph-open hidden>{t.readPost}</a>
+        <div class="graph-legend"><span><i class="graph-dot" />{t.post}</span><span><i class="graph-square" />{t.tag}</span></div>
+        <p id="graph-help">{t.help}</p>
+      </aside>
+    </div>
+    <details class="graph-post-list">
+      <summary>{t.postList} ({posts.length})</summary>
+      <ul>{posts.map(p => <li><a href={p.url}>{p.title}</a><span>{p.dateText}</span></li>)}</ul>
+    </details>
+    <noscript><p>{t.noScript}</p></noscript>
+  </section>
+</Layout>
