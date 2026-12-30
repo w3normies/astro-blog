@@ -1,123 +1,299 @@
-import Fuse from "fuse.js";
-import { useEffect, useRef, useState, useMemo } from "react";
-import Card from "@components/Card";
-import type { CollectionEntry } from "astro:content";
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, ReactNode } from 'react';
+import { createPortal } from 'react-dom';
+import { IoSearch } from 'react-icons/io5';
+import '../styles/search.css';
+import { UI } from '../config/ui';
 
-export type SearchItem = {
+/**
+ * Header search: trigger buttons (pill from 1024px, icon below) and a glass command palette.
+ * Instant filtering over title, description, category and tags; ↑↓ to move, Enter to open,
+ * Esc to close; Cmd/Ctrl+K opens it from anywhere. Styles: styles/search.css.
+ */
+interface SearchPost {
+  slug: string;
   title: string;
   description: string;
-  data: CollectionEntry<"blog">["data"];
-  slug: string;
-};
-
-interface Props {
-  searchList: SearchItem[];
+  category: string;
+  tags: string[];
+  pubDate: string;
+  /** YYYY.MM.DD in the site time zone. */
+  date: string;
 }
 
-interface SearchResult {
-  item: SearchItem;
-  refIndex: number;
+interface SearchProps {
+  posts: SearchPost[];
 }
 
-export default function SearchBar({ searchList }: Props) {
-  const inputRef = useRef<HTMLInputElement>(null);
-  const [inputVal, setInputVal] = useState("");
-  const [searchResults, setSearchResults] = useState<SearchResult[] | null>(
-    null
-  );
+const RECENT = 5;
+const CLOSE_MS = 150;
 
-  const handleChange = (e: React.FormEvent<HTMLInputElement>) => {
-    setInputVal(e.currentTarget.value);
+const urlOf = (post: SearchPost) => `/post/${post.slug}/`;
+
+/** Wraps case-insensitive matches of `query` in <mark>. */
+function highlight(text: string, query: string): ReactNode {
+  const q = query.trim();
+  if (!q) return text;
+  const lower = text.toLowerCase();
+  const needle = q.toLowerCase();
+  const parts: ReactNode[] = [];
+  let from = 0;
+  let at = lower.indexOf(needle);
+  while (at !== -1) {
+    if (at > from) parts.push(text.slice(from, at));
+    parts.push(<mark key={at}>{text.slice(at, at + q.length)}</mark>);
+    from = at + q.length;
+    at = lower.indexOf(needle, from);
+  }
+  if (from < text.length) parts.push(text.slice(from));
+  return parts;
+}
+
+/** Title matches first, then tags and category, then description. */
+function rank(posts: SearchPost[], query: string): SearchPost[] {
+  const q = query.trim().toLowerCase();
+  if (!q) return [];
+  const score = (p: SearchPost) => {
+    if (p.title.toLowerCase().includes(q)) return 3;
+    if (p.tags.some((t) => t.toLowerCase().includes(q)) || p.category.toLowerCase().includes(q)) return 2;
+    if (p.description?.toLowerCase().includes(q)) return 1;
+    return 0;
   };
+  return posts
+    .map((p) => ({ p, s: score(p) }))
+    .filter((r) => r.s > 0)
+    .sort((a, b) => b.s - a.s)
+    .map((r) => r.p);
+}
 
-  const fuse = useMemo(
-    () =>
-      new Fuse(searchList, {
-        keys: ["title", "description"],
-        includeMatches: true,
-        minMatchCharLength: 2,
-        threshold: 0.5,
-      }),
-    [searchList]
-  );
+export default function Search({ posts }: SearchProps) {
+  const [open, setOpen] = useState(false);
+  const [closing, setClosing] = useState(false);
+  const [query, setQuery] = useState('');
+  const [active, setActive] = useState(0);
+  const [mounted, setMounted] = useState(false);
+  const [shortcut, setShortcut] = useState('⌘K');
+  const lastTrigger = useRef<HTMLElement | null>(null);
+  const closeTimer = useRef(0);
+  const isOpen = useRef(false);
+  const listRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
-    // if URL has search query,
-    // insert that search query in input field
-    const searchUrl = new URLSearchParams(window.location.search);
-    const searchStr = searchUrl.get("q");
-    if (searchStr) setInputVal(searchStr);
-
-    // put focus cursor at the end of the string
-    setTimeout(function () {
-      inputRef.current!.selectionStart = inputRef.current!.selectionEnd =
-        searchStr?.length || 0;
-    }, 50);
+    setMounted(true);
+    if (!/Mac|iPhone|iPad/.test(navigator.userAgent)) setShortcut('Ctrl K');
   }, []);
 
-  useEffect(() => {
-    // Add search result only if
-    // input value is more than one character
-    let inputResult = inputVal.length > 1 ? fuse.search(inputVal) : [];
-    setSearchResults(inputResult);
+  const results = useMemo(() => rank(posts, query), [posts, query]);
+  const items = query.trim() ? results : posts.slice(0, RECENT);
 
-    // Update search string in URL
-    if (inputVal.length > 0) {
-      const searchParams = new URLSearchParams(window.location.search);
-      searchParams.set("q", inputVal);
-      const newRelativePathQuery =
-        window.location.pathname + "?" + searchParams.toString();
-      history.replaceState(history.state, "", newRelativePathQuery);
-    } else {
-      history.replaceState(history.state, "", window.location.pathname);
+  const openSearch = useCallback(() => {
+    // A close still finishing must not shut the palette that is opening now.
+    window.clearTimeout(closeTimer.current);
+    if (isOpen.current) {
+      // Already open (e.g. Cmd/Ctrl+K again): keep where focus should return, refocus the field.
+      setClosing(false);
+      document.querySelector<HTMLInputElement>('.search-field input')?.focus();
+      return;
     }
-  }, [inputVal]);
+    isOpen.current = true;
+    lastTrigger.current = document.activeElement as HTMLElement | null;
+    setClosing(false);
+    setOpen(true);
+  }, []);
+
+  const closeSearch = useCallback(() => {
+    isOpen.current = false;
+    setClosing(true);
+    window.clearTimeout(closeTimer.current);
+    closeTimer.current = window.setTimeout(() => {
+      setOpen(false);
+      setClosing(false);
+      setQuery('');
+      setActive(0);
+      lastTrigger.current?.focus();
+    }, CLOSE_MS);
+  }, []);
+
+  const go = useCallback(
+    (post: SearchPost | undefined) => {
+      if (!post) return;
+      const url = urlOf(post);
+      const swup = (window as unknown as { swup?: { navigate: (u: string) => void } }).swup;
+      closeSearch();
+      if (swup) swup.navigate(url);
+      else window.location.href = url;
+    },
+    [closeSearch],
+  );
+
+  // Cmd/Ctrl + K opens search from anywhere
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openSearch();
+      }
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [openSearch]);
+
+  // Lock page scroll while open
+  useEffect(() => {
+    if (!open) return;
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.body.style.overflow = previous;
+    };
+  }, [open]);
+
+  // Keep the active option in range and in view
+  useEffect(() => setActive(0), [query]);
+  useEffect(() => {
+    listRef.current?.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest' });
+  }, [active]);
+
+  const onKeyDown = (e: ReactKeyboardEvent) => {
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      closeSearch();
+    } else if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      setActive((i) => (items.length ? (i + 1) % items.length : 0));
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      setActive((i) => (items.length ? (i - 1 + items.length) % items.length : 0));
+    } else if (e.key === 'Enter') {
+      e.preventDefault();
+      go(items[active]);
+    }
+  };
+
+  const optionId = (i: number) => `search-option-${i}`;
+  const hasQuery = query.trim().length > 0;
+
+  const dialog =
+    open && mounted
+      ? createPortal(
+          <div
+            className={`search-scrim${closing ? ' closing' : ''}`}
+            onMouseDown={(e) => {
+              if (e.target === e.currentTarget) closeSearch();
+            }}
+          >
+            <div className="search-panel" role="dialog" aria-modal="true" aria-label={UI.search.open} onKeyDown={onKeyDown}>
+              <div className="search-field">
+                <IoSearch className="h-5 w-5 shrink-0 text-fg-muted" aria-hidden="true" />
+                <input
+                  type="search"
+                  placeholder={UI.search.placeholder}
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  role="combobox"
+                  aria-expanded={items.length > 0}
+                  aria-controls="search-listbox"
+                  aria-activedescendant={items.length ? optionId(active) : undefined}
+                  aria-autocomplete="list"
+                  autoComplete="off"
+                  spellCheck={false}
+                  autoFocus
+                />
+                <span className="search-kbd" aria-hidden="true">
+                  esc
+                </span>
+                <button type="button" className="search-close" onClick={closeSearch}>
+                  {UI.search.cancel}
+                </button>
+              </div>
+
+              <div className="search-body" ref={listRef}>
+                {hasQuery && items.length === 0 ? (
+                  <p className="search-empty">
+                    {UI.search.noResults(query.trim())}
+                  </p>
+                ) : (
+                  <>
+                    <p className="search-section" id="search-listbox-label">
+                      {hasQuery ? UI.search.results(items.length) : UI.search.recent}
+                    </p>
+                    <div id="search-listbox" role="listbox" aria-labelledby="search-listbox-label">
+                      {items.map((post, i) => (
+                        <a
+                          key={post.slug}
+                          id={optionId(i)}
+                          href={urlOf(post)}
+                          role="option"
+                          aria-selected={i === active}
+                          className="search-option"
+                          style={{ '--i': Math.min(i, 8) } as CSSProperties}
+                          onMouseMove={() => i !== active && setActive(i)}
+                          onClick={(e) => {
+                            e.preventDefault();
+                            go(post);
+                          }}
+                        >
+                          <div className="search-option-title">{highlight(post.title, query)}</div>
+                          <div className="search-option-meta">
+                            {highlight(post.category, query)} · {post.date}
+                            {post.tags.length > 0 && (
+                              <> · {highlight(post.tags.slice(0, 3).map((t) => `#${t}`).join(' '), query)}</>
+                            )}
+                          </div>
+                          {post.description && <div className="search-option-desc">{highlight(post.description, query)}</div>}
+                        </a>
+                      ))}
+                    </div>
+                  </>
+                )}
+              </div>
+
+              <div className="search-foot" aria-hidden="true">
+                <span>
+                  <kbd className="search-kbd">↑</kbd>
+                  <kbd className="search-kbd">↓</kbd>
+                  {UI.search.select}
+                </span>
+                <span>
+                  <kbd className="search-kbd">↵</kbd>
+                  {UI.search.openKey}
+                </span>
+                <span>
+                  <kbd className="search-kbd">esc</kbd>
+                  {UI.search.close}
+                </span>
+                <span className="count">{UI.search.total(posts.length)}</span>
+              </div>
+            </div>
+          </div>,
+          document.body,
+        )
+      : null;
 
   return (
     <>
-      <label className="relative block">
-        <span className="absolute inset-y-0 left-0 flex items-center pl-2 opacity-75">
-          <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <path d="M19.023 16.977a35.13 35.13 0 0 1-1.367-1.384c-.372-.378-.596-.653-.596-.653l-2.8-1.337A6.962 6.962 0 0 0 16 9c0-3.859-3.14-7-7-7S2 5.141 2 9s3.14 7 7 7c1.763 0 3.37-.66 4.603-1.739l1.337 2.8s.275.224.653.596c.387.363.896.854 1.384 1.367l1.358 1.392.604.646 2.121-2.121-.646-.604c-.379-.372-.885-.866-1.391-1.36zM9 14c-2.757 0-5-2.243-5-5s2.243-5 5-5 5 2.243 5 5-2.243 5-5 5z"></path>
-          </svg>
-          <span className="sr-only">Search</span>
+      <button
+        type="button"
+        onClick={openSearch}
+        aria-haspopup="dialog"
+        className="hidden lg:flex h-control min-w-[200px] items-center gap-2 rounded-full bg-bg-muted px-3 text-sm text-fg-muted transition-colors duration-fast hover:text-fg"
+      >
+        <IoSearch className="h-3.5 w-3.5" aria-hidden="true" />
+        <span>{UI.search.open}</span>
+        <span className="ml-auto text-xs" aria-hidden="true">
+          {shortcut}
         </span>
-        <input
-          className="block w-full rounded border border-skin-fill 
-        border-opacity-40 bg-skin-fill py-3 pl-10
-        pr-3 placeholder:italic placeholder:text-opacity-75 
-        focus:border-skin-accent focus:outline-none"
-          placeholder="Search for anything..."
-          type="text"
-          name="search"
-          value={inputVal}
-          onChange={handleChange}
-          autoComplete="off"
-          // autoFocus
-          ref={inputRef}
-        />
-      </label>
-
-      {inputVal.length > 1 && (
-        <div className="mt-8">
-          Found {searchResults?.length}
-          {searchResults?.length && searchResults?.length === 1
-            ? " result"
-            : " results"}{" "}
-          for '{inputVal}'
-        </div>
-      )}
-
-      <ul>
-        {searchResults &&
-          searchResults.map(({ item, refIndex }) => (
-            <Card
-              href={`/posts/${item.slug}/`}
-              frontmatter={item.data}
-              key={`${refIndex}-${item.slug}`}
-            />
-          ))}
-      </ul>
+      </button>
+      <button
+        type="button"
+        onClick={openSearch}
+        aria-label={UI.search.open}
+        aria-haspopup="dialog"
+        className="flex lg:hidden h-11 w-11 items-center justify-center rounded-full text-fg transition-colors duration-fast hover:bg-bg-muted"
+      >
+        <IoSearch className="size-icon-sm" aria-hidden="true" />
+      </button>
+      {dialog}
     </>
   );
 }

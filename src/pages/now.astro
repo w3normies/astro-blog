@@ -1,0 +1,28 @@
+---
+/**
+ * Now page: a short "what I'm doing now" note (src/content/now.md), ported from the
+ * previous theme so the old /now/ URL keeps working.
+ */
+import Layout from '../layouts/Layout.astro';
+import NavRail from '../components/rail/NavRail.astro';
+import HomeRightRail from '../components/rail/HomeRightRail.astro';
+import { Content } from '../content/now.md';
+import { AUTHOR } from '../config/site';
+import { UI } from '../config/ui';
+---
+
+<Layout variant="list" current="about" title="Now">
+  <NavRail slot="left" />
+  <article class="px-4 pb-14 lg:px-12">
+    <div class="mx-auto max-w-measure">
+      <header class="pt-6 lg:pt-12">
+        <h1 class="m-0 text-3xl font-bold leading-tight tracking-tight text-fg">Now</h1>
+        <p class="m-0 mt-1 text-base text-fg-muted">{AUTHOR.name}</p>
+      </header>
+      <div class="article-prose mt-8" data-unnumbered>
+        <Content />
+      </div>
+    </div>
+  </article>
+  <HomeRightRail slot="right" />
+</Layout>
