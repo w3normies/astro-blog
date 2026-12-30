@@ -14,15 +14,24 @@ interface PostMeta {
   tags: string[];
 }
 
-/** Reads `category` and the single-line `tags` array from each post's frontmatter. */
+const unquote = (value: string) => value.trim().replace(/^(['"])(.*)\1$/, '$2');
+
+/**
+ * Reads `category` and `tags` from each post's frontmatter. Accepts the YAML a
+ * CMS writes as well as hand-written frontmatter: quoted or bare category, and
+ * flow (`tags: ["A", "B"]`) or block (`tags:\n  - A`) tag lists.
+ */
 function readPosts(): PostMeta[] {
   return readdirSync(blogDir)
     .filter((f) => f.endsWith('.md'))
     .map((file) => {
       const frontmatter = readFileSync(join(blogDir, file), 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/)?.[1] ?? '';
-      const category = frontmatter.match(/^category:\s*['"]([^'"]*)['"]/m)?.[1];
-      const tagList = frontmatter.match(/^tags:\s*\[(.*)\]/m)?.[1] ?? '';
-      const tags = [...tagList.matchAll(/['"]([^'"]*)['"]/g)].map((m) => m[1]);
+      const category = frontmatter.match(/^category:[ \t]*(.+)$/m)?.[1]?.trim().replace(/^(['"])(.*)\1$/, '$2');
+      const flow = frontmatter.match(/^tags:[ \t]*\[(.*)\]/m)?.[1];
+      const block = frontmatter.match(/^tags:[ \t]*\r?\n((?:[ \t]+-[ \t]*.+\r?\n?)+)/m)?.[1] ?? '';
+      const tags = flow !== undefined
+        ? flow.split(',').map(unquote).filter(Boolean)
+        : block.split(/\r?\n/).map((line) => line.replace(/^[ \t]+-[ \t]*/, '')).filter(Boolean).map(unquote);
       return { file, category, tags };
     });
 }
