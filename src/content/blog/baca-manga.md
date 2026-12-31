@@ -31,4 +31,4 @@ Bacaan manga yang baru selesai gue baca punya genre serupa, School &amp; Slice o
 Perlu belajar bahasa Jepang dan kembali menulis cerita sepertinya.
 
 Terima Kasih  
-\*\*Peluk hangat ⊂(・▽・⊂)\*\*Mangga
+<strong>Peluk hangat ⊂(・▽・⊂)</strong>Mangga
