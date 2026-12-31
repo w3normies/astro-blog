@@ -18,15 +18,15 @@ Bisa berbahasa inggris adalah salah satu kuncinya, sangat bersyukur dulu bisa le
 
 Bacaan manga yang baru selesai gue baca punya genre serupa, School &amp; Slice of Life. Memiliki kisah masa sekolah yang menyenangkan dengan teman-teman adalah kesempatan emas yang gue lewatkan, sehingga membaca manga dengan genre itu terasa menyenangkan.
 
+![](/assets/baca-manga-24.jpg)
+
+![](/assets/baca-manga-13.jpg)
+
+![](/assets/baca-manga-15-1.png)
+
+![](/assets/baca-manga-17.png)
+
 ![](/15.jpg)
-
-[Gambar asli 2 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2021/06/13.jpg)
-
-[Gambar asli 3 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2021/06/15-1.png)
-
-[Gambar asli 4 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2021/06/17.png)
-
-[Gambar asli 5 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2021/06/15.jpg)
 
 Perlu belajar bahasa Jepang dan kembali menulis cerita sepertinya.
 
