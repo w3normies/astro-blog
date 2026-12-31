@@ -16,7 +16,11 @@ content:
       - { name: category, label: Category, type: string }
       - { name: tags, label: Tags, type: string, list: true }
       - { name: isDraft, label: Draft, type: boolean }
-      - { name: body, label: Body, type: rich-text }
+      - name: body
+        label: Body
+        type: code
+        options:
+          format: markdown
   - name: about
     label: About page
     type: file
