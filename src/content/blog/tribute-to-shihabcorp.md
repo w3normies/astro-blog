@@ -12,7 +12,7 @@ isDraft: false
 
 Hmmmm bingung mulai dari mana ceritanya.
 
-[Gambar asli 1 belum disalin](https://web.archive.org/web/20220419013308/https://manggatravel.files.wordpress.com/2020/06/f0e365ba15207dc9853b6eca11294f52.jpg)
+![](/assets/tribute-to-shihabcorp.jpg)
 
 Nah dari situ gue jadi punya temen-temen bernama Shihab Corp.
 
@@ -52,4 +52,4 @@ Untuk shihab corp walau mungkin bosen dengernya, atau diulang2 lagi, beneran mas
 
 Kita sejatinya ditunggu, jadi jangan menyerah terus memantaskan diri, dicicil dari sekarang, jangan remehkan hal kecil, fokus pada diri sendiri, sayang dan jaga kesehatan.
 
-**Peluk hangat ⊂(・▽・⊂)**Mangga
+<strong>Peluk hangat ⊂(・▽・⊂)</strong>Mangga
